@@ -5,7 +5,7 @@
  "greeting": "Dobré ráno, Samuel.",
  "intro": "Víkend po americkom Dni vďakyvzdania je v AI pokojný, žiadne veľké nové modely nevyšli. Najpraktickejšia správa je, že Google od utorka 1. decembra zdvojnásobí cenu svojich dvoch najsilnejších modelov Gemini 4 pre vývojárov. Okrem toho pribudol voľne stiahnuteľný prekladový model od Tencentu, ktorý zvláda aj slovenčinu, a nástroje pre programátorov s AI agentmi dostali niekoľko užitočných vylepšení. Bitcoin sa cez víkend drží okolo 59 400 dolárov a burzy sa pripravujú na týždeň, v ktorom rozhodne piatková správa o pracovných miestach v USA.",
  "highlights": [
-  "Google od utorka 1. decembra zdvojnásobí cenu modelov Gemini 4 Argon a Gemini 4 Carbon pre vývojárov: zo 2 na 4 doláre za milión slov na vstupe a z 10 na 20 dolárov na výstupe. Lacnejšie ostávajú Neon a Hydrogen.",
+  "Google od utorka 1. decembra zdvojnásobí cenu modelov Gemini 4 Argon a Gemini 4 Carbon pre vývojárov: zo 2 na 4 doláre za milión tokenov, teda kúskov textu, na vstupe a z 10 na 20 dolárov na výstupe. Lacnejšie ostávajú Neon a Hydrogen.",
   "Tencent zverejnil prekladový model Hy-MT3, ktorý pozná 102 jazykov vrátane slovenčiny a v strednej veľkosti sa zmestí do bežného výkonnejšieho počítača; oficiálne verzie pre program llama.cpp majú od 13 do 33 gigabajtov.",
   "Programátorské nástroje: Google Antigravity vie načítať spoločné zručnosti agentov z jedného priečinka a OpenCode vydal aplikáciu pre iPhone, z ktorej schvaľuješ kroky agenta bežiaceho na počítači.",
   "Bitcoin je na približne 59 400 dolároch, za deň mínus 0,6 percenta, za týždeň takmer bez zmeny, za mesiac mínus 24 percent; index strachu 11, extrémny strach. Akcie stoja na piatkových cenách po najlepšom týždni od jari 2025, Nvidia za týždeň plus 20 percent.",
