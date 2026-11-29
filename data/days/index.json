@@ -1,6 +1,11 @@
 {
  "days": [
   {
+   "date": "2026-11-29",
+   "label": "Nedeľa 29. novembra 2026",
+   "shortLabel": "Ne 29. 11."
+  },
+  {
    "date": "2026-11-28",
    "label": "Sobota 28. novembra 2026",
    "shortLabel": "So 28. 11."
@@ -29,11 +34,6 @@
    "date": "2026-11-23",
    "label": "Pondelok 23. novembra 2026",
    "shortLabel": "Po 23. 11."
-  },
-  {
-   "date": "2026-11-22",
-   "label": "Nedeľa 22. novembra 2026",
-   "shortLabel": "Ne 22. 11."
   }
  ]
 }
