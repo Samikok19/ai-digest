@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-06",
+  "label": "Nedeľa 6. decembra 2026",
+  "shortLabel": "Ne 6. 12.",
+  "greeting": "Dobré ráno, Samuel.",
+  "intro": "Hlavná správa víkendu: Anthropic a OpenAI spoločne priznali, že ich ešte nevydané modely našli slabiny v šifrovaní, ktoré chráni internet, a obe firmy preto urýchľujú prechod na novú, odolnejšiu kryptografiu. Bitcoin sa po piatkovom páde drží okolo 44 tisíc dolárov a burzy budúci týždeň čaká nabitá streda: rozhodnutie americkej centrálnej banky, oneskorená správa Nvidie aj výsledky Broadcomu.",
+  "highlights": [
+    "Anthropic a OpenAI v spoločnom vyhlásení: ich nevydané modely našli slabiny v matematike šifrovania internetu. Nejde o okamžitú hrozbu, no vlastné systémy prevedú na novú kryptografiu už do polovice roka 2027.",
+    "Grok Build pridal šablónu projektu, v ktorej agenti prehľadajú kód, nájdu slabé šifrovanie a pripravia opravy na schválenie.",
+    "Bitcoin stojí na približne 43 800 dolároch, za 24 hodín mínus 2 percentá, za týždeň mínus 26 percent; index strachu ukazuje 8 bodov, extrémny strach.",
+    "Akcie: v piatok Nvidia mínus 7,8 percenta a Nasdaq mínus 2,4 percenta. V stredu 9. decembra čaká trh rozhodnutie Fedu, termín správy Nvidie aj výsledky Broadcomu.",
+    "Rebríček Artificial Analysis bez zmeny v prvej päťke, stále vedie Claude Fable 5.2 so 64,8 bodu."
+  ],
+  "leadId": "crypto-joint-statement",
+  "sections": [
+    {
+      "id": "llm",
+      "title": "Jazykové modely",
+      "kicker": "Chatboty a „mozgy“ AI",
+      "icon": "brain",
+      "items": [
+        {
+          "id": "crypto-joint-statement",
+          "title": "Anthropic a OpenAI priznali, že ich nové modely našli slabiny v šifrovaní, ktoré chráni internet",
+          "dateText": "sobota 5. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Bezpečnosť"
+            },
+            {
+              "kind": "standard",
+              "label": "Spoločné vyhlásenie"
+            }
+          ],
+          "keyFact": {
+            "value": "1. polrok 2027",
+            "label": "do kedy obe firmy prevedú svoje systémy na novú kryptografiu"
+          },
+          "body": [
+            "Anthropic a OpenAI v sobotu 5. decembra zverejnili spoločné vyhlásenie. Výskumníci oboch firiem počas testovania ešte nevydaných modelov nezávisle od seba našli slabiny v časti kryptografie, teda matematického šifrovania, ktoré chráni napríklad bankovníctvo či prihlasovanie na webe. Nejde o chyby v programoch, ale o slabiny v samotnej matematike, ktoré tam boli vždy, len ich doteraz nikto neodhalil.",
+            "Firmy zdôrazňujú, že to nie je okamžitá hrozba pre verejnosť a že sa to netýka nových [[postkvantových štandardov|pqc]] amerického úradu pre normy NIST. Nálezy hneď nahlásili americkej vláde, na ktorú sa odvolávalo stredajšie varovanie agentúry NSA z 2. decembra s výzvou urýchliť prechod na novú kryptografiu. Anthropic a OpenAI preto presúvajú prechod vlastných systémov z horizontu niekoľkých rokov na prvý polrok 2027, metódy nezverejňujú a sprísnili ochranu svojich najsilnejších modelov."
+          ],
+          "whyItMatters": "Je to prvý verejný prípad, keď umelá inteligencia posunula harmonogram zabezpečenia celého internetu. Pre bežného človeka sa zatiaľ nič nemení, ale v najbližších mesiacoch budú banky, prehliadače a aplikácie potichu vymieňať šifrovanie. Rovnaký strach v piatok prispel aj k panike na trhu s bitcoinom.",
+          "terms": [
+            {
+              "key": "pqc",
+              "term": "Postkvantová kryptografia",
+              "explain": "Nové spôsoby šifrovania postavené na inej matematike, ktoré majú odolať aj budúcim kvantovým počítačom. Americký úrad NIST ich schválil ako štandard a teraz sa postupne nasadzujú."
+            }
+          ],
+          "links": [
+            {
+              "label": "Spoločné vyhlásenie na webe Anthropicu",
+              "href": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "label": "Vyhlásenie na webe OpenAI",
+              "href": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            },
+            {
+              "label": "Tlačová správa NSA",
+              "href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+            }
+          ]
+        },
+        {
+          "id": "tinsel-alpha",
+          "title": "Na OpenRouteri sa objavil tajomný bezplatný model Tinsel Alpha, autor sa zatiaľ neprezradil",
+          "dateText": "piatok 4. decembra",
+          "tags": [
+            {
+              "kind": "preview",
+              "label": "Anonymný model"
+            }
+          ],
+          "keyFact": {
+            "value": "1 milión",
+            "label": "tokenov kontextu, zadarmo"
+          },
+          "body": [
+            "Služba OpenRouter, ktorá cez jedno rozhranie sprístupňuje desiatky modelov, ponúka od piatka 4. decembra takzvaný [[stealth model|stealth]] s názvom Tinsel Alpha. Ide o malý model na veľké množstvo jednoduchších úloh: drobné úpravy kódu, volanie nástrojov a vyťahovanie údajov z dokumentov. Prijíma text, obrázky, video, zvuk aj PDF a naraz udrží v pamäti až milión [[tokenov|token]], čo je zhruba niekoľko hrubých kníh.",
+            "Zatiaľ je pomalý, píše asi 13 tokenov za sekundu a na odpoveď sa čaká okolo 18 sekúnd. Poskytovateľ si môže otázky aj odpovede uchovávať, hoci ich podľa podmienok nepoužíva na tréning."
+          ],
+          "whyItMatters": "Takéto anonymné modely bývajú predskokanom ohlásenia od niektorého veľkého laboratória, takže o pár týždňov sa možno dozvieme, kto za ním stojí. Na skúšanie je zadarmo, ale citlivé údaje doň neposielaj.",
+          "terms": [
+            {
+              "key": "stealth",
+              "term": "Stealth model",
+              "explain": "Model, ktorý firma pustí na verejné testovanie pod vymysleným menom, aby získala spätnú väzbu skôr, než ho oficiálne ohlási."
+            }
+          ],
+          "links": [
+            {
+              "label": "Tinsel Alpha na OpenRouteri",
+              "href": "https://openrouter.ai/stealth/tinsel-alpha"
+            }
+          ]
+        },
+        {
+          "id": "minicpm5",
+          "title": "Čínsky MiniCPM5 je malý otvorený model, ktorý beží v telefóne a zvládol zlatú medailu v matematickej olympiáde",
+          "dateText": "štvrtok 3. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorené váhy"
+            },
+            {
+              "kind": "device",
+              "label": "V telefóne"
+            }
+          ],
+          "keyFact": {
+            "value": "15 miliárd",
+            "label": "parametrov, pri každom slove pracuje 2,5 miliardy"
+          },
+          "body": [
+            "Čínske OpenBMB spolu s firmou ModelBest vo štvrtok 3. decembra vydalo model MiniCPM5-15B-A2.5B s [[otvorenými váhami|openw]] pod voľnou licenciou Apache 2.0. Je postavený ako [[zmes expertov|moe]]: má 15 miliárd [[parametrov|params]], no pri každom slove zapojí len 2,5 miliardy, preto je rýchly a nenáročný. Podľa autorov na iPhone beží rýchlosťou okolo 30 tokenov za sekundu pri zhruba 3 gigabajtoch pamäte a dokáže naraz čítať veľmi dlhé texty.",
+            "Je určený pre agentov priamo v zariadení, teda pomocníkov, ktorí robia úlohy bez posielania dát na internet, a dá sa zapojiť aj do nástrojov ako Codex či Claude Code. Na čínskej matematickej olympiáde podľa autorov získal oficiálne zlato a v nezávislom indexe Artificial Analysis má 11 bodov, čo je najviac medzi modelmi do 20 miliárd parametrov."
+          ],
+          "whyItMatters": "Malé modely, ktoré bežia v telefóne či notebooku, znamenajú súkromie a nulové poplatky. Pre porovnanie, špička rebríčka má okolo 65 bodov, takže na náročné veci to nie je, ale na jednoduchších lokálnych pomocníkov áno.",
+          "terms": [
+            {
+              "key": "openw",
+              "term": "Otvorené váhy (open weights)",
+              "explain": "Firma zverejní samotný natrénovaný model, takže si ho ktokoľvek môže stiahnuť a spustiť na vlastnom počítači."
+            },
+            {
+              "key": "moe",
+              "term": "Zmes expertov (MoE)",
+              "explain": "Model zložený z mnohých menších „expertov“, z ktorých sa pri každom slove zapne len pár. Vďaka tomu je rýchlejší a lacnejší, než by naznačovala jeho celková veľkosť."
+            },
+            {
+              "key": "params",
+              "term": "Parametre",
+              "explain": "Čísla, ktoré si model nastavil počas učenia. Zhruba platí, že viac parametrov znamená viac vedomostí, ale aj vyššie nároky na výkon."
+            }
+          ],
+          "links": [
+            {
+              "label": "Karta modelu na Hugging Face",
+              "href": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+            },
+            {
+              "label": "Stránka OpenBMB",
+              "href": "https://openbmb.cn/docs/en/models/minicpm-text/minicpm5-15b-a2.5b"
+            }
+          ]
+        },
+        {
+          "id": "ai-mode-neon",
+          "title": "V AI režime Google vyhľadávania si predplatitelia môžu vybrať silnejší Gemini 4 Neon",
+          "dateText": "sobota 5. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "Google AI Pro a Ultra"
+            }
+          ],
+          "body": [
+            "Google rozšíril AI režim vo vyhľadávaní: predplatitelia Google AI Pro a Ultra si cez tlačidlo plus vyberú model Gemini 4 Neon alebo Gemini 4 Carbon. Predvolene stále beží rýchlejší a lacnejší Gemini 4 Hydrogen. Šéf vyhľadávania Robby Stein opisuje Neon ako rýchlu pomoc pri ťažších otázkach s viacerými krokmi."
+          ],
+          "whyItMatters": "Ak platíš Google AI Pro, na zložitejšie hľadanie už netreba prepínať do aplikácie Gemini. Hranica medzi Googlom a chatbotom sa ďalej stiera.",
+          "links": [
+            {
+              "label": "Chrome Unboxed",
+              "href": "https://chromeunboxed.com/you-can-now-switch-google-searchs-ai-mode-to-gemini-4-neon/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "Agenti a nástroje",
+      "kicker": "AI, ktorá robí veci za teba",
+      "icon": "bot",
+      "items": [
+        {
+          "id": "grok-build-pqc",
+          "title": "Grok Build dostal projekt, v ktorom agenti nájdu v kóde slabé šifrovanie a pripravia opravy",
+          "dateText": "piatok 4. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Bezpečnosť"
+            },
+            {
+              "kind": "closed",
+              "label": "Teams a Enterprise"
+            }
+          ],
+          "keyFact": {
+            "value": "1 000 dolárov",
+            "label": "jednorazový kredit pre firemné tímy"
+          },
+          "body": [
+            "Po varovaní NSA pridal Grok Build šablónu projektu na prechod na [[postkvantovú kryptografiu|pqc]]. Koordinačný agent prejde kód a nastavenia, spíše, kde sa používa šifrovanie a ktoré algoritmy sú slabé, zostaví plán podľa priority a hotové zmeny navrhne ako [[pull requesty|pr]], ktoré ľudia skontrolujú a schvália.",
+            "Agent na kontrolu bezpečnosti teraz upozorní aj na zmenu, ktorá by ochranu oslabila, a agent na opravu zraniteľností prehľadá celé repozitáre. Platené tímy a firmy dostanú pri spustení projektu jednorazovo 1 000 dolárov kreditu na 30 dní, ponuka platí do 31. januára 2027."
+          ],
+          "whyItMatters": "Výmena šifrovania v starých systémoch zvykla trvať roky ručnej práce. Ak ju agenti zvládnu z veľkej časti sami, firmy stihnú prísnejšie termíny. Pre teba je to praktická ukážka, čo Grok Build vie mimo bežného programovania.",
+          "terms": [
+            {
+              "key": "pr",
+              "term": "Pull request",
+              "explain": "Návrh zmeny v kóde, ktorý si iní pred zlúčením do hlavnej verzie prezrú, okomentujú a schvália."
+            }
+          ],
+          "links": [
+            {
+              "label": "Blog Grok Build",
+              "href": "https://grok.com/news/post-quantum-migration-with-grok-build"
+            }
+          ]
+        },
+        {
+          "id": "gemini-system-input",
+          "title": "Gemini API dovolí agentom meniť pravidlá a nástroje uprostred rozhovoru bez zbytočných nákladov",
+          "dateText": "štvrtok 3. decembra",
+          "tags": [
+            {
+              "kind": "preview",
+              "label": "Verejný test"
+            }
+          ],
+          "body": [
+            "Google v [[API|api]] pre Gemini pridal možnosť poslať v ktoromkoľvek kroku konverzácie nové systémové pokyny a zapnúť alebo vypnúť nástroje. Doteraz sa pri takej zmene musel celý doterajší rozhovor spracovať odznova, alebo vývojári pokyny vkladali do bežných správ, kde nemali takú váhu.",
+            "Nová funkcia zachová takzvanú [[vyrovnávaciu pamäť|cache]], takže staršie časti rozhovoru sa účtujú za nižšiu cenu, a nové pokyny majú prednosť pred tým, čo napíše používateľ. Zatiaľ ide o verejný test a funguje s modelmi Gemini 4."
+          ],
+          "whyItMatters": "Dlho bežiaci agenti často menia pravidlá alebo oprávnenia počas práce. Toto ich robí lacnejšími a spoľahlivejšími, čo sa časom prejaví aj v aplikáciách postavených na Gemini.",
+          "terms": [
+            {
+              "key": "api",
+              "term": "API",
+              "explain": "Rozhranie, cez ktoré programy posielajú požiadavky modelu priamo, bez chatovacej aplikácie. Platí sa podľa množstva textu."
+            },
+            {
+              "key": "cache",
+              "term": "Vyrovnávacia pamäť promptu (cache)",
+              "explain": "Model si zapamätá už spracovaný začiatok rozhovoru, takže ho pri ďalšej otázke nemusí čítať znova. Je to rýchlejšie a lacnejšie."
+            }
+          ],
+          "links": [
+            {
+              "label": "Blog Google",
+              "href": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+            },
+            {
+              "label": "Dokumentácia Gemini API",
+              "href": "https://aistudio.google.com/docs/mid-conversation-instructions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech v skratke",
+      "kicker": "Čipy, bezpečnosť a trh",
+      "icon": "chip",
+      "items": [
+        {
+          "id": "tsmc-arizona",
+          "title": "TSMC pridáva do Arizony ďalších 100 miliárd dolárov, celá investícia v USA tak stúpa na 265 miliárd",
+          "dateText": "piatok 4. decembra",
+          "tags": [
+            {
+              "kind": "money",
+              "label": "Investícia"
+            }
+          ],
+          "keyFact": {
+            "value": "265 miliárd $",
+            "label": "celková investícia TSMC v Arizone"
+          },
+          "body": [
+            "Najväčší výrobca čipov na svete TSMC v piatok 4. decembra začal stavať piatu továreň vo Phoenixe a ohlásil ďalších 100 miliárd dolárov. Areál má vytvoriť 18 tisíc priamych pracovných miest. Prezident Trump to nazval najväčšou priemyselnou investíciou v histórii USA a prišli aj šéfovia Apple, AMD, Broadcomu a Qualcommu, šéf Nvidie Jensen Huang chýbal.",
+            "Súčasťou budú aj aspoň dve továrne na [[pokročilé balenie čipov|packaging]], ktoré TSMC zatiaľ robí len v Ázii. Šéf firmy C. C. Wei zažartoval, že zákazníkom už nemá čo rozdať, lebo kapacita je vypredaná."
+          ],
+          "whyItMatters": "Výroba najlepších AI čipov je dnes takmer celá na Taiwane. Viac výroby v USA znižuje riziko, že výpadok na jednom ostrove zastaví celý AI priemysel, aj keď efekt príde až o roky.",
+          "terms": [
+            {
+              "key": "packaging",
+              "term": "Pokročilé balenie čipov",
+              "explain": "Krok po výrobe, keď sa viac čipov spojí do jedného celku, aby spolu rýchlo komunikovali. Pri AI čipoch je to dnes úzke hrdlo výroby."
+            }
+          ],
+          "links": [
+            {
+              "label": "CNBC",
+              "href": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-taiwan-review",
+          "title": "Nvidia preveruje zásielky kontrolovaných čipov cez Taiwan a staršie hodnotenia kontrol už neplatia",
+          "dateText": "sobota 5. decembra",
+          "tags": [
+            {
+              "kind": "money",
+              "label": "Riziko pre akcie"
+            }
+          ],
+          "body": [
+            "Nvidia pri oneskorení štvrťročnej správy pre americký dozor priznala [[závažné slabiny vnútorných kontrol|mw]] a uviedla, že správa audítora PwC o kontrolách k januáru už nie je spoľahlivá. Podľa taiwanského DigiTimes firma zároveň preveruje zásielky takzvaných kontrolovaných produktov, teda čipov podliehajúcich vývozným obmedzeniam, ktoré išli cez Taiwan. Firma tvrdí, že slabiny nespôsobili chyby v doterajších výsledkoch.",
+            "Termín na odovzdanie oneskorenej správy uplynie v stredu 9. decembra, keď má Jensen Huang podľa médií vystúpiť aj na neverejnom vypočutí výboru Snemovne reprezentantov pre spravodajské služby."
+          ],
+          "whyItMatters": "Nvidia je najdôležitejšia akcia celého AI boomu. Ak správa prinesie ďalšie problémy s vývozom do Číny, môže to stiahnuť celý technologický trh, ak bude čistá, trh si vydýchne.",
+          "terms": [
+            {
+              "key": "mw",
+              "term": "Závažná slabina vnútorných kontrol",
+              "explain": "Oficiálne priznanie firmy, že jej postupy nemusia včas zachytiť chyby alebo porušenia pravidiel. Neznamená automaticky, že čísla sú zlé, ale je to vážny varovný signál."
+            }
+          ],
+          "links": [
+            {
+              "label": "DigiTimes",
+              "href": "https://www.digitimes.com/news/a20261205VL202/nvidia-taiwan-investigation-2026-shipments.html"
+            },
+            {
+              "label": "Reuters (cez Investing.com)",
+              "href": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "Vidu Q4 Preview: nejde o novinku, model vyšiel už v stredu 7. októbra.",
+    "Claude Code a Codex: žiadna nová stabilná verzia, len testovacie alfa verzie Codexu bez popisu zmien.",
+    "Údajný Alibaba Wan 4.0, GPT-6.3, Sonnet 5.6 a nové verzie Gemini 4: len fámy a úniky bez oficiálneho oznámenia.",
+    "Pamäť naprieč reláciami v OpenAI Agents API: zdroj sa nepodarilo overiť."
+  ],
+  "finance": {
+    "asOfText": "Kryptomeny z nedele 6. decembra o 6:17 Europe/Bratislava (CoinGecko, alternative.me). Akcie podľa záverečných cien z piatka 4. decembra (Yahoo Finance, AP); percentá sú zmena za piatok. Burzy sú cez víkend zatvorené.",
+    "summary": "Akciové trhy sú zatvorené, takže platia piatkové ceny: Nasdaq stratil 2,37 percenta na 24 187 bodov a S&P 500 1,47 percenta na 7 297 bodov, za celý týždeň bol S&P 500 zhruba na nule. Padali hlavne AI firmy po oneskorenej správe Nvidie a správe, že tržby OpenAI zaostávajú za jej cieľom. Rozhodne streda 9. decembra: o 20:00 nášho času oznámi americká centrálna banka Fed úrokové sadzby a trhy na takmer sto percent čakajú zvýšenie o štvrť percentuálneho bodu, v ten istý deň uplynie termín správy Nvidie a večer zverejní výsledky Broadcom, ktorý ukáže, aký silný je dopyt po AI čipoch. Vo štvrtok príde novembrová inflácia v USA. Celkový trend je skôr [[medvedí|bearish]].",
+    "btc": {
+      "priceUsd": 43791,
+      "priceEur": 40486,
+      "changePct": -1.95,
+      "changePctEur": -1.81,
+      "low24h": 41034,
+      "high24h": 45275,
+      "mood": "bearish",
+      "moodLabel": "Extrémny strach, krehké upokojenie",
+      "comment": "Bitcoin stojí na približne 43 800 dolároch, teda okolo 40 500 eur. Za 24 hodín je nižšie o necelé 2 percentá a za týždeň o zhruba 26 percent, v sobotu na niektorých burzách krátko klesol až k 41 tisícom. Po piatkovej panike, ktorú rozdúchala falošná fáma o prelomení šifrovania bitcoinu a [[nútené likvidácie|liq]], sa cez víkend cena skôr upokojila. Sobotné spoločné vyhlásenie Anthropicu a OpenAI potvrdilo, že nálezy nie sú okamžitou hrozbou a netýkajú sa nových štandardov, no strach z témy šifrovania pretrváva. [[Index strachu a chamtivosti|fng]] ukazuje 8 bodov, extrémny strach, a medvedí trend trvá. Ethereum je na približne 1 380 dolároch, za týždeň mínus 15 percent.",
+      "links": [
+        {
+          "label": "CoinGecko",
+          "href": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "label": "Index strachu a chamtivosti",
+          "href": "https://alternative.me/crypto/fear-and-greed-index/"
+        }
+      ]
+    },
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "close": 138.81,
+        "changePct": -7.81,
+        "comment": "Najväčšia záťaž trhu po oneskorenej správe pre SEC a priznaní zlyhaní vedenia."
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "close": 451.14,
+        "changePct": -8.01,
+        "comment": "Po štvrtkovom raste vrátila zisky spolu s ostatnými čipmi."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "close": 317.18,
+        "changePct": -7.82,
+        "comment": "Ďalší výrobca AI čipov, ktorý padal s Nvidiou."
+      },
+      {
+        "ticker": "TSM",
+        "name": "TSMC",
+        "close": 358.41,
+        "changePct": -4.69,
+        "comment": "Taiwanský výrobca čipov pre Nvidiu aj Apple klesal s celým sektorom."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "close": 450,
+        "changePct": -3.66,
+        "comment": "Najväčší partner OpenAI trpel správou o jej slabších tržbách."
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "close": 285.39,
+        "changePct": -2.17,
+        "comment": "Klesal menej ako výrobcovia čipov."
+      },
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "close": 126,
+        "changePct": 4.1,
+        "comment": "Proti prúdu: piaty rastový deň za sebou."
+      }
+    ],
+    "stocksLinks": [
+      {
+        "label": "AP: prepad AI akcií zmazal týždňový zisk",
+        "href": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+      },
+      {
+        "label": "Investopedia: prehľad piatku",
+        "href": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012"
+      },
+      {
+        "label": "BBC: akcie Nvidie padajú",
+        "href": "https://www.bbc.com/news/articles/cqgm340l8x41o"
+      },
+      {
+        "label": "Market Sunrise: čo čaká trh tento týždeň",
+        "href": "https://marketsunrise.com/stock-market-week-ahead/"
+      }
+    ],
+    "terms": [
+      {
+        "key": "fng",
+        "term": "Index strachu a chamtivosti",
+        "explain": "Číslo od 0 do 100, ktoré z cien, objemov a nálady na internete odhaduje, či na kryptotrhu prevláda strach (nízko) alebo chamtivosť (vysoko)."
+      },
+      {
+        "key": "bearish",
+        "term": "Medvedí trend (bearish)",
+        "explain": "Obdobie, keď ceny dlhodobo klesajú a investori sú pesimistickí. Opak je býčí trend (bullish)."
+      },
+      {
+        "key": "liq",
+        "term": "Nútené likvidácie",
+        "explain": "Keď niekto obchoduje na požičané peniaze a cena ide proti nemu, burza jeho pozíciu automaticky predá. Tieto predaje tlačia cenu ešte nižšie a spúšťajú ďalšie."
+      }
+    ]
+  },
+  "benchmarks": {
+    "snapshot": "data/benchmarks-2026-12-06.json"
+  }
+}
