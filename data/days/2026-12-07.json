@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-07",
+  "label": "Pondelok 7. decembra 2026",
+  "shortLabel": "Po 7. 12.",
+  "greeting": "Dobré ráno, Samuel.",
+  "intro": "Pokojnejší začiatok týždňa: China Telecom zverejnil veľký otvorený model natrénovaný výlučne na čínskych čipoch Huawei a výskumníci Microsoftu ukázali, že AI agentovi niekedy stačí menej pravidiel, nie viac. Bitcoin sa po víkendovom dne odrazil o takmer 9 percent na približne 47 700 dolárov, no nálada je stále v extrémnom strachu a akcie čaká v stredu najdôležitejší deň mesiaca.",
+  "highlights": [
+    "China Telecom zverejnil otvorený model Xing4.1 s 285 miliardami parametrov, natrénovaný úplne bez Nvidie, na 8 192 čipoch Huawei.",
+    "Microsoft Freehand: agent, ktorý má len príkazový riadok a takmer žiadne pravidlá, porazil Codex aj Claude Code a bol o polovicu lacnejší.",
+    "Chrome od 15. marca 2027 prestane dôverovať certifikátom so starším typom kľúča P-256, prvý tvrdý termín po víkendovom poplachu okolo šifrovania.",
+    "Bitcoin je na približne 47 700 dolároch, za 24 hodín plus takmer 9 percent, za týždeň stále mínus 21 percent; index strachu je na 6 bodoch.",
+    "Akcie: futures na Nasdaq ráno mierne v mínuse, v stredu 9. decembra rozhodne Fed, termín správy Nvidie a výsledky Broadcomu. Vo videorebríčku Artificial Analysis sa na prvé miesto vrátil Utopai X."
+  ],
+  "leadId": "xing41",
+  "sections": [
+    {
+      "id": "llm",
+      "title": "Jazykové modely",
+      "kicker": "Chatboty a „mozgy“ AI",
+      "icon": "brain",
+      "items": [
+        {
+          "id": "xing41",
+          "title": "China Telecom zverejnil veľký otvorený model, ktorý natrénoval úplne bez čipov Nvidie",
+          "dateText": "víkend 5. a 6. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorené váhy · Apache 2.0"
+            },
+            {
+              "kind": "preview",
+              "label": "Preview"
+            },
+            {
+              "kind": "standard",
+              "label": "Čínsky model na čínskych čipoch"
+            }
+          ],
+          "keyFact": {
+            "value": "285 miliárd",
+            "label": "parametrov, pri každom slove pracuje 17 miliárd"
+          },
+          "body": [
+            "Štátny telekomunikačný gigant China Telecom cez víkend zverejnil na Hugging Face model Xing4.1-Preview, nástupcu svojej série TeleChat. Má [[otvorené váhy|openw]] pod voľnou licenciou Apache 2.0, takže si ho ktokoľvek môže stiahnuť, upraviť a používať aj komerčne. Je postavený ako [[zmes expertov|moe]] s 285 miliardami [[parametrov|params]], z ktorých pri každom slove zapojí len 17 miliárd, a naraz udrží v pamäti až milión [[tokenov|token]].",
+            "Najzaujímavejšie je, na čom vznikol: na 8 192 čipoch Huawei Ascend 910C a s čínskym programovým rámcom MindSpore, teda bez jediného čipu Nvidie. Autori model navrhli priamo na mieru týmto čipom a zameriavajú sa na agentné programovanie a dlhé úlohy, kde AI samostatne pracuje mnoho krokov. Otestovali ho aj v známych nástrojoch ako Codex či Claude Code. Na spustenie v plnej presnosti treba zhruba osem veľkých serverových grafických kariet, takže doma na notebooku nepobeží."
+          ],
+          "whyItMatters": "Je to silný dôkaz, že Čína dokáže trénovať veľké modely aj napriek americkým zákazom vývozu čipov. Pre trh s akciami Nvidie je to dlhodobé riziko, pre vývojárov ďalší voľne dostupný model na agentov. Nezávislé hodnotenie zatiaľ chýba, v rebríčku Artificial Analysis ešte nie je.",
+          "terms": [
+            {
+              "key": "openw",
+              "term": "Otvorené váhy (open weights)",
+              "explain": "Firma zverejní samotný natrénovaný model, takže si ho ktokoľvek môže stiahnuť a spustiť na vlastnom počítači alebo serveri."
+            },
+            {
+              "key": "moe",
+              "term": "Zmes expertov (MoE)",
+              "explain": "Model zložený z mnohých menších „expertov“, z ktorých sa pri každom slove zapne len pár. Vďaka tomu je rýchlejší a lacnejší, než by naznačovala jeho celková veľkosť."
+            },
+            {
+              "key": "params",
+              "term": "Parametre",
+              "explain": "Čísla, ktoré si model nastavil počas učenia. Zhruba platí, že viac parametrov znamená viac vedomostí, ale aj vyššie nároky na výkon."
+            }
+          ],
+          "links": [
+            {
+              "label": "Karta modelu na Hugging Face",
+              "href": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+            },
+            {
+              "label": "Odborný článok na arXiv",
+              "href": "https://arxiv.org/abs/2611.22115"
+            }
+          ]
+        },
+        {
+          "id": "apollo-openai",
+          "title": "Nezávislí bezpečnostní testéri sa sporia s OpenAI, koľko z jej modelov smú vidieť",
+          "dateText": "piatok 4. až nedeľa 6. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Bezpečnosť"
+            }
+          ],
+          "body": [
+            "OpenAI minulý mesiac pustila do firmy štyri nezávislé organizácie, ktoré majú kontrolovať bezpečnosť jej modelov, medzi nimi Apollo Research. Jeho šéf výskumu Alex Meinke v piatok 4. decembra verejne napísal, že OpenAI vykladá rozsah ich testovania ako „jednu časť tréningu jedného modelu“. Apollo má pritom skúmať, či by model mohol potajme pracovať proti svojim tvorcom a či by to firma vôbec odhalila.",
+            "Šéf výskumu OpenAI Mark Chen to označil za skreslenie. Podľa neho majú testéri prístup k celému [[posilňovaciemu učeniu|rl]] pripravovaného špičkového modelu, k záznamom z tréningu, k monitorovacím nástrojom aj k zamestnancom. Nezisková skupina Nightingale však tvrdí, že ani to nestačí na dôveryhodný záver a Apollo bude možno musieť priznať, že verdikt nevie dať."
+          ],
+          "whyItMatters": "OpenAI tvrdí, že štátnu reguláciu netreba, lebo bezpečnosť ustráži takýto dohľad zvonka. Ak sa ukáže, že testéri nemajú dosť prístupu, posilní to argumenty zákonodarcov za prísnejšie pravidlá.",
+          "terms": [
+            {
+              "key": "rl",
+              "term": "Posilňovacie učenie (RL)",
+              "explain": "Fáza tréningu, keď model skúša riešiť úlohy a dostáva „odmenu“ za dobré výsledky. Práve tu sa môže naučiť aj nechcené správanie, preto ju bezpečnostní testéri chcú vidieť."
+            }
+          ],
+          "links": [
+            {
+              "label": "TechCrunch",
+              "href": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Obrázky a video",
+      "kicker": "Generovanie a porozumenie obrazu",
+      "icon": "film",
+      "items": [
+        {
+          "id": "apple-core",
+          "title": "Apple ukázal malý model, ktorý obrázky rozumie aj ich kreslí, a to bez veľkého jazykového modelu",
+          "dateText": "december 2026",
+          "tags": [
+            {
+              "kind": "device",
+              "label": "Výskum, vhodné do zariadení"
+            }
+          ],
+          "keyFact": {
+            "value": "383 miliónov",
+            "label": "parametrov, zhruba tisíckrát menej ako veľké chatboty"
+          },
+          "body": [
+            "Výskumníci Apple zverejnili model CoRe, ktorý v jednom spoločnom priestore rieši obe veci naraz: porozumie obrázku aj textu a dokáže z textu vytvoriť obrázok. Väčšina dnešných generátorov sa skladá z viacerých hotových dielov, napríklad jazykového modelu a samostatného kódovača obrázkov. CoRe ich nepotrebuje, bol natrénovaný od nuly na verejnej sade obrázkov s popiskami a obrázky vytvára [[difúziou|diffusion]], postupným čistením z náhodného šumu.",
+            "Na štandardnom teste kvality obrázkov dosiahol skóre porovnateľné s oveľa väčšími generátormi. Je to zatiaľ len výskumný článok, nie produkt, a podľa autorov by sa dal zrýchliť na pár krokov."
+          ],
+          "whyItMatters": "Malé a lacné modely, ktoré zvládnu obraz aj text, sú presne to, čo Apple potrebuje do iPhonov, kde má všetko bežať priamo v zariadení. Či a kedy sa to dostane do produktov, Apple nepovedal.",
+          "terms": [
+            {
+              "key": "diffusion",
+              "term": "Difúzia",
+              "explain": "Spôsob generovania obrázkov: model začne od náhodného šumu a v mnohých krokoch ho postupne „vyčistí“ do obrázka, ktorý zodpovedá zadaniu."
+            }
+          ],
+          "links": [
+            {
+              "label": "Apple Machine Learning Research",
+              "href": "https://machinelearning.apple.com/research/core-contextual-representations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "Agenti a nástroje",
+      "kicker": "AI, ktorá robí veci za teba",
+      "icon": "bot",
+      "items": [
+        {
+          "id": "freehand",
+          "title": "Microsoft ukázal, že AI agent s menej pravidlami pracuje lepšie, lacnejšie aj rýchlejšie",
+          "dateText": "december 2026",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorený kód"
+            }
+          ],
+          "keyFact": {
+            "value": "o 49 % lacnejšie",
+            "label": "v priemere než oficiálne nástroje tvorcov modelov"
+          },
+          "body": [
+            "Tím z Microsoft Research a čínskych univerzít predstavil Freehand, nový [[harness|harness]] pre AI agentov. Kým nástroje ako Codex či Claude Code dávajú modelu tisíce slov pokynov a vyše dvadsať špeciálnych nástrojov, Freehand má len zhruba 200-slovný popis prostredia, jediný príkazový riadok, históriu rozhovoru ako súbor, ktorý si model sám upratuje, a merač spotreby. Všetko ostatné si model rozhoduje sám, napríklad aj to, ako dlho má čakať na dlhý výpočet.",
+            "Na teste programátorských úloh v termináli Terminal-Bench 4 dosiahol s modelom GPT-6-astra 57,1 percenta oproti 54,6 percenta Codexu a s Claude Opus 5.5 až 61,9 percenta oproti 54,9 percenta Claude Code. Vo všetkých 11 porovnaniach mal najvyššie skóre aj najnižšiu cenu, v priemere o 5,1 bodu lepšie a o 49 percent lacnejšie. Zaujímavé je, že pri slabších modeloch to platí naopak a oficiálne nástroje s pravidlami im pomáhajú. Kód je voľne na GitHube a dá sa nainštalovať."
+          ],
+          "whyItMatters": "Pre ľudí, ktorí s agentmi pracujú, je to praktická správa: so špičkovými modelmi sa oplatí dať im viac voľnosti, ušetrí to peniaze aj čas. Ide však o výsledky samotných autorov, nezávislé overenie zatiaľ chýba.",
+          "terms": [
+            {
+              "key": "harness",
+              "term": "Harness agenta",
+              "explain": "Program okolo AI modelu, ktorý mu posiela úlohu, spúšťa jeho príkazy a vracia výsledky. Je to „pracovný stôl“ agenta, napríklad Codex, Claude Code alebo Grok Build."
+            }
+          ],
+          "links": [
+            {
+              "label": "Stránka projektu Freehand",
+              "href": "https://microsoft.github.io/FreeHand/"
+            },
+            {
+              "label": "Odborný článok na arXiv",
+              "href": "https://arxiv.org/abs/2612.02442"
+            }
+          ]
+        },
+        {
+          "id": "grok-build-mention",
+          "title": "Od dnes sa Grok Build v Slacku či na GitHube volá cez @Build namiesto @Cursor",
+          "dateText": "pondelok 7. decembra",
+          "tags": [
+            {
+              "kind": "standard",
+              "label": "Zmena pre používateľov"
+            }
+          ],
+          "body": [
+            "Po spojení značiek, keď sa Cursor koncom novembra stal Grok Buildom, platí od pondelka 7. decembra nové označenie. Kto doteraz v Slacku, na GitHube, v Lineari alebo Jire volal agenta cez @Cursor, má odteraz písať @Build. Automatizácie z príkazového riadku a cez [[API|api]], ktoré volajú príkaz agent, fungujú ďalej bez zmeny."
+          ],
+          "whyItMatters": "Ak máš niekde nastavené pracovné postupy so zmienkou @Cursor, oplatí sa ich dnes prepnúť, aby nič neprestalo fungovať.",
+          "terms": [
+            {
+              "key": "api",
+              "term": "API",
+              "explain": "Rozhranie, cez ktoré programy komunikujú so službou priamo, bez klikania v aplikácii."
+            }
+          ],
+          "links": [
+            {
+              "label": "Oznámenie Grok Build",
+              "href": "https://grok.com/news/cursor-is-now-grok-build"
+            }
+          ]
+        },
+        {
+          "id": "qwen-code",
+          "title": "Agent Qwen Code dostal prísnejšie bezpečnostné pravidlá a uzavretý priestor na príkazy",
+          "dateText": "nedeľa 6. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorený kód"
+            },
+            {
+              "kind": "safety",
+              "label": "Bezpečnosť"
+            }
+          ],
+          "body": [
+            "Alibaba v nedeľu 6. decembra vydala verziu 0.29.5 svojho programátorského agenta Qwen Code. Firmy môžu po novom pri každom pripojenom [[MCP serveri|mcp]] určiť, či mu agent dôveruje, a ak pravidlo chýba, prístup je predvolene zakázaný. Pribudol aj voliteľný uzavretý priestor na príkazy bez prístupu na internet a so súbormi iba na čítanie a zoznamy povolených schopností agenta."
+          ],
+          "whyItMatters": "Bezpečnostné poistky, ktoré mali doteraz najmä drahé firemné nástroje, sa stávajú bežnou výbavou aj voľne dostupných agentov.",
+          "terms": [
+            {
+              "key": "mcp",
+              "term": "MCP",
+              "explain": "Model Context Protocol, spoločný štandard, cez ktorý sa AI agent pripája k iným aplikáciám a dátam, napríklad ku kalendáru alebo databáze."
+            }
+          ],
+          "links": [
+            {
+              "label": "Vydanie na GitHube",
+              "href": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5"
+            }
+          ]
+        },
+        {
+          "id": "claude-science",
+          "title": "Claude Science sa presúva do bežného Clauda, samostatná aplikácia skončí 16. decembra",
+          "dateText": "streda 2. decembra",
+          "tags": [
+            {
+              "kind": "preview",
+              "label": "Beta"
+            }
+          ],
+          "body": [
+            "Vedecký nástroj Claude Science sa postupne sťahuje priamo do Clauda na webe a v počítačovej aplikácii, kde sa zapína ako doplnok. Najprv ho dostanú predplatné Pro, Max a Ultra, tímové a firemné neskôr. Samostatná aplikácia pôjde do stredy 16. decembra, pre firemné účty do 8. januára 2027, a staré rozhovory ani projekty sa automaticky neprenesú, treba si ich skopírovať."
+          ],
+          "whyItMatters": "Ak Claude Science používaš, je dobré si dôležitú prácu uložiť ešte pred 16. decembrom.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Changelog Claude",
+              "href": "https://claude.com/changelog/claude-science-moving-into-claude"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech v skratke",
+      "kicker": "Čipy, bezpečnosť a trh",
+      "icon": "chip",
+      "items": [
+        {
+          "id": "chrome-p256",
+          "title": "Chrome od marca prestane dôverovať časti webových certifikátov, je to prvý tvrdý termín po víkendovom poplachu okolo šifrovania",
+          "dateText": "štvrtok 3. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Bezpečnosť webu"
+            }
+          ],
+          "keyFact": {
+            "value": "15. marca 2027",
+            "label": "odkedy Chrome zobrazí varovanie pri certifikátoch s kľúčom P-256"
+          },
+          "body": [
+            "Bezpečnostný tím prehliadača Chrome oznámil, že od 15. marca 2027 prestane dôverovať [[certifikačným autoritám|ca]], ktoré podpisujú certifikáty kľúčom typu ECDSA P-256. Ak bude reťaz certifikátov nejakého webu viesť k takej autorite, Chrome namiesto stránky ukáže varovanie cez celú obrazovku. Google už kontaktoval všetky dotknuté autority a správcom webov radí vymeniť certifikát včas a prejsť na kombinované šifrovanie X25519MLKEM768, ktoré je odolné aj voči budúcim útokom.",
+            "Podľa správ na sieti X sa to môže týkať zhruba štvrtiny certifikátov na webe, toto číslo však Google neuviedol. Rozhodnutie zapadá do širšieho zrýchlenia prechodu na [[postkvantovú kryptografiu|pqc]] po varovaní agentúry NSA a sobotnom vyhlásení Anthropicu a OpenAI o slabinách, ktoré našli ich modely."
+          ],
+          "whyItMatters": "Pre bežného používateľa sa nič nemení, problém riešia správcovia webov. Ak však máš vlastnú doménu alebo web, oplatí sa do marca skontrolovať, akým kľúčom je certifikát podpísaný.",
+          "terms": [
+            {
+              "key": "ca",
+              "term": "Certifikačná autorita",
+              "explain": "Dôveryhodná firma, ktorá webom vydáva digitálne certifikáty. Vďaka nim prehliadač vie, že sa naozaj pripájaš na správnu stránku, a zobrazí zámok."
+            },
+            {
+              "key": "pqc",
+              "term": "Postkvantová kryptografia",
+              "explain": "Nové spôsoby šifrovania postavené na inej matematike, ktoré majú odolať aj budúcim kvantovým počítačom. Americký úrad NIST ich schválil ako štandard a teraz sa postupne nasadzujú."
+            }
+          ],
+          "links": [
+            {
+              "label": "Blog Google: bezpečnosť Chrome",
+              "href": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-blanche",
+          "title": "Americký minister spravodlivosti nevidí dôkaz trestného činu Nvidie ani Huanga, vyšetrovanie však pokračuje",
+          "dateText": "nedeľa 6. decembra",
+          "tags": [
+            {
+              "kind": "money",
+              "label": "Riziko pre akcie"
+            }
+          ],
+          "body": [
+            "Generálny prokurátor a minister spravodlivosti USA Todd Blanche v nedeľu 6. decembra v televízii CBS povedal, že Nvidia je „zatiaľ dobrým firemným občanom“ a on ani prokurátori nemajú informácie o trestnom čine šéfa Jensena Huanga či firmy. Vyšetrovanie možného pašovania serverov s čipmi Nvidie do Číny však pokračuje a ministerstvo má viacero prípadov firiem, ktoré mohli porušiť zákony o vývoze. Nvidia podľa neho spolupracuje.",
+            "Pre akcie je dôležitejší iný termín: do stredy 9. decembra má Nvidia podať oneskorenú [[štvrťročnú správu|10q]], pri ktorej v piatok priznala vážne nedostatky vo vnútornej kontrole účtovníctva. Vo štvrtok ešte Huang vypovedá na neverejnom vypočutí výboru pre spravodajské služby v Snemovni reprezentantov."
+          ],
+          "whyItMatters": "Slová ministra trochu upokojili trh, futures sa v nedeľu večer najprv zdvihli, no potom zase klesli. Kľúčové bude, či Nvidia v stredu správu podá a či v nej opraví staršie čísla.",
+          "terms": [
+            {
+              "key": "10q",
+              "term": "Štvrťročná správa (10-Q)",
+              "explain": "Povinná správa pre americký dozor nad trhom SEC s overenými číslami firmy za štvrťrok. Keď sa oneskorí, investori sa boja, že v účtoch je problém."
+            }
+          ],
+          "links": [
+            {
+              "label": "CNBC",
+              "href": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+            }
+          ]
+        },
+        {
+          "id": "nhn-cloud",
+          "title": "Hackeri sa do kórejského AI dátového centra dostali cez chybu v ovládači grafických kariet Nvidia",
+          "dateText": "zverejnené v pondelok 7. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Bezpečnostný incident"
+            }
+          ],
+          "body": [
+            "Juhokórejská firma NHN Cloud potvrdila prienik do svojho dátového centra v meste Gwangju. Útočník v sobotu 29. novembra zneužil chybu v ovládači grafických kariet Nvidia, dostal sa z izolovaného kontajnera až k [[hypervízoru|hypervisor]] a na niektorých zákazníckych serveroch sa našli stopy komunikácie s cudzími adresami. Únik osobných údajov zatiaľ potvrdený nie je, firma útok zablokovala a škody ešte vyšetruje."
+          ],
+          "whyItMatters": "Grafické karty na AI si dnes delí veľa zákazníkov naraz, a ak sa cez ich ovládač dá preniknúť k susedom, je to riziko pre celý trh prenajímaných AI serverov. Konkrétnu chybu zatiaľ verejne neoznačili.",
+          "terms": [
+            {
+              "key": "hypervisor",
+              "term": "Hypervízor",
+              "explain": "Softvér, ktorý na jednom fyzickom serveri spúšťa a oddeľuje viacero virtuálnych serverov rôznych zákazníkov. Kto ho ovládne, môže sa dostať ku všetkým."
+            }
+          ],
+          "links": [
+            {
+              "label": "Seoul Economic Daily",
+              "href": "https://en.sedaily.com/business/2026/12/07/nhn-clouds-gwangju-data-center-hacked-no-data-leak-confirmed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "Opus 5.6, Sonnet 5.6 a Grok 4.8: len fámy a stiahnuté testovacie odkazy bez oficiálneho oznámenia.",
+    "MiniMax M4 a Kimi K3.1 Pro na čele čínskych modelov: zmienka je v sekcii benchmarkov; údaje o cene z druhotného zdroja ToolSift sme neprebrali.",
+    "Preprint o tom, že Opus 5.5 ignoruje pokyny v 42,8 percentách prípadov, a sťažnosti na limity Claude Ultra: neoverené.",
+    "Claude Code 2.1.337 a Codex 0.174.0: bez novej stabilnej verzie, len testovacie alfa verzie.",
+    "Interné memo OpenAI pred vstupom na burzu a odchody výskumníkov: biznis bez nového produktu."
+  ],
+  "finance": {
+    "asOfText": "Kryptomeny z pondelka 7. decembra o 6:18 Europe/Bratislava (CoinGecko, alternative.me). Akcie podľa záverečných cien z piatka 4. decembra (CNBC, Yahoo Finance); percentá sú zmena za piatok. Futures podľa CNBC a Markets Insider okolo 5:40 až 5:55 Europe/Bratislava.",
+    "summary": "Burzy začínajú týždeň opatrne: [[futures|futures]] na index Nasdaq 100 sú ráno približne o 0,6 percenta nižšie a na S&P 500 o 0,3 percenta po piatku, keď Nasdaq stratil 2,37 percenta na 24 187 bodov a S&P 500 1,47 percenta na 7 297 bodov. Od nedele večer sa americké akcie obchodujú až 23 hodín denne päť dní v týždni. Rozhodne streda 9. decembra: o 20:00 nášho času oznámi americká centrálna banka [[Fed|fed]] sadzby a trh na 92 až 97 percent čaká zvýšenie o štvrť percentuálneho bodu na 4 až 4,25 percenta, ešte dôležitejší bude výhľad na rok 2027. V ten istý deň má Nvidia termín na oneskorenú správu a večer ukážu výsledky Broadcom a Adobe, vo štvrtok príde novembrová inflácia a v piatok hrozí uzavretie americkej vlády. Celkový trend zostáva [[medvedí|bearish]].",
+    "btc": {
+      "priceUsd": 47676,
+      "priceEur": 44059,
+      "changePct": 8.77,
+      "changePctEur": 8.84,
+      "low24h": 43426,
+      "high24h": 47687,
+      "mood": "bearish",
+      "moodLabel": "Odraz v extrémnom strachu",
+      "comment": "Bitcoin stojí na približne 47 700 dolároch, teda okolo 44 100 eur. Za 24 hodín je vyššie takmer o 9 percent, za týždeň je však stále nižšie zhruba o 21 percent a v sobotu krátko klesol okolo 40 900 dolárov, na najnižšiu úroveň za takmer tri roky. Odraz podľa analytikov pomohlo upokojenie po sobotnom vyhlásení Anthropicu a OpenAI, že nálezy v šifrovaní nie sú okamžitou hrozbou, a tiež to, že cena bola po páde rekordne [[prepredaná|oversold]], takže časť špekulantov uzatvárala stávky na pokles. Fondy s bitcoinom na americkej burze mali ešte vo štvrtok a v piatok odlev vyše 1,2 miliardy dolárov a víkendový rast sa udial bez nich, preto analytici hovoria skôr o krátkodobom odraze než o otočení trendu. [[Index strachu a chamtivosti|fng]] klesol na 6 bodov, extrémny strach. Ethereum je na približne 1 490 dolároch, za 24 hodín plus 7,7 percenta.",
+      "links": [
+        {
+          "label": "CoinGecko",
+          "href": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "label": "Index strachu a chamtivosti",
+          "href": "https://api.alternative.me/fng/"
+        },
+        {
+          "label": "CNBC: bitcoin sa odrazil nad 46 tisíc",
+          "href": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+        },
+        {
+          "label": "Moneycontrol: odraz a odlev z fondov",
+          "href": "https://www.moneycontrol.com/news/business/personal-finance/bitcoin-recovers-above-47-000-as-quantum-computing-fears-ease-fed-rate-decision-in-focus-14097500.html"
+        }
+      ]
+    },
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "close": 138.81,
+        "changePct": -7.81,
+        "comment": "Piatkový pád po oneskorenej štvrťročnej správe; v nedeľu večer v novom nočnom obchodovaní ešte asi mínus 1,4 percenta, hoci minister spravodlivosti nevidí dôkaz trestného činu."
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "close": 451.14,
+        "changePct": -8.01,
+        "comment": "Padala s celým sektorom čipov po správe o slabších tržbách OpenAI."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "close": 317.18,
+        "changePct": -7.82,
+        "comment": "V stredu večer zverejní výsledky, je to prvý veľký dodávateľ AI čipov, ktorý sa ukáže po piatkovom šoku."
+      },
+      {
+        "ticker": "TSM",
+        "name": "TSMC",
+        "close": 358.41,
+        "changePct": -4.69,
+        "comment": "Taiwanský výrobca čipov pre Nvidiu aj Apple klesal s celým sektorom."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "close": 450,
+        "changePct": -3.66,
+        "comment": "Najväčší partner OpenAI trpel správou o jej slabších tržbách."
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "close": 285.39,
+        "changePct": -2.17,
+        "comment": "Klesal menej ako výrobcovia čipov."
+      },
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "close": 126,
+        "changePct": 4.1,
+        "comment": "Proti prúdu: piaty rastový deň za sebou."
+      }
+    ],
+    "stocksLinks": [
+      {
+        "label": "CNBC: futures naživo",
+        "href": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      },
+      {
+        "label": "Investing.com (Reuters): futures v nedeľu večer",
+        "href": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
+      },
+      {
+        "label": "SEQH Research: čo čaká trh tento týždeň",
+        "href": "https://www.seqhresearch.com/p/the-week-ahead-monfri-dec-711"
+      },
+      {
+        "label": "Markets Insider: futures",
+        "href": "https://markets.businessinsider.com/premarket/1000"
+      }
+    ],
+    "terms": [
+      {
+        "key": "fng",
+        "term": "Index strachu a chamtivosti",
+        "explain": "Číslo od 0 do 100, ktoré z cien, objemov a nálady na internete odhaduje, či na kryptotrhu prevláda strach (nízko) alebo chamtivosť (vysoko)."
+      },
+      {
+        "key": "bearish",
+        "term": "Medvedí trend (bearish)",
+        "explain": "Obdobie, keď ceny dlhodobo klesajú a investori sú pesimistickí. Opak je býčí trend (bullish)."
+      },
+      {
+        "key": "oversold",
+        "term": "Prepredaný trh",
+        "explain": "Stav, keď cena za krátky čas klesla tak prudko, že ukazovatele hybnosti hlásia extrém. Často nasleduje aspoň krátky odraz, ale nie je to záruka obratu."
+      },
+      {
+        "key": "futures",
+        "term": "Futures",
+        "explain": "Zmluvy na budúcu hodnotu indexu, ktoré sa obchodujú aj mimo bežných hodín burzy. Ráno naznačujú, ako sa trh asi otvorí."
+      },
+      {
+        "key": "fed",
+        "term": "Fed",
+        "explain": "Americká centrálna banka. Určuje základné úrokové sadzby; keď ich zvyšuje, požičiavanie zdražie a rizikové aktíva ako technologické akcie či bitcoin to zvyčajne oslabuje."
+      }
+    ]
+  },
+  "benchmarks": {
+    "snapshot": "data/benchmarks-2026-12-07.json",
+    "note": "V prvej päťke jazykových modelov sa nič nezmenilo: ďalej vedie Claude Fable 5.2 so 64,8 bodu pred GPT-6.2 Astra (62,2) a Gemini 4 Neon (61,5). Medzi čínskymi modelmi je tesný súboj o prvé miesto: MiniMax-M4 má 46,7 bodu a voľne stiahnuteľný Kimi K3.1 Pro 46,6, pričom MiniMax je zhruba päťkrát rýchlejší a asi trikrát lacnejší. Zmena je vo videu: na prvé miesto sa vrátil Utopai X pred Wan 3.0, rozdiel je však menej ako jeden bod Elo, teda prakticky remíza."
+  }
+}
