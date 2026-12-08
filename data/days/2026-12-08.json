@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-08",
+ "label": "Utorok 8. decembra 2026",
+ "shortLabel": "Ut 8. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Nvidia, Microsoft, OpenAI a Notion sa dohodli, že pravidlá, zručnosti a znalosti pre AI agentov sa majú dať prenášať z jedného nástroja do druhého, a čínsky Ant pustil voľne von veľký model, ktorý sa hneď objavil v rebríčku Artificial Analysis. Alibaba ukázala video model, ktorý v jednom kuse natočí 45 sekúnd aj so zvukom. Na trhoch je pred stredajším rozhodnutím Fedu stále nervózne: Nvidia v pondelok stratila takmer 6 percent, bitcoin stojí okolo 47 200 dolárov.",
+ "highlights": [
+  "Nvidia, Microsoft, OpenAI a Notion zakladajú skupinu Interoperable Context: pravidlá, zručnosti a znalosti agentov sa majú dať preniesť medzi rôznymi AI nástrojmi. Anthropic a Google zatiaľ chýbajú.",
+  "Čínsky Ant zverejnil voľne stiahnuteľný model Ling-3.2-flash s 560 miliardami parametrov. V rebríčku Artificial Analysis je nový na 22. mieste, prvá päťka sa nezmenila a vedie Claude Fable 5.2.",
+  "Alibaba HappyWan natočí naraz až 45 sekúnd videa aj s dialógmi a hudbou. Google zároveň zdvojnásobil ceny Gemini 4 Carbon pre vývojárov.",
+  "Bitcoin je na približne 47 200 dolároch, za deň mierne v mínuse a za týždeň stále asi o 22 percent nižšie. Index strachu ukazuje 7 bodov, teda extrémny strach.",
+  "Nasdaq v pondelok klesol o 1,5 percenta, Nvidia o 5,7 percenta a Tesla o 10 percent. Ráno sú futures mierne v pluse a v stredu 9. decembra rozhodne Fed, Nvidia má termín na správu a Broadcom ukáže výsledky."
+ ],
+ "leadId": "interop-context",
+ "sections": [
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "AI, ktorá robí veci za teba",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "interop-context",
+     "title": "Nvidia, Microsoft, OpenAI a Notion chcú, aby si agent so sebou mohol zobrať všetko, čo sa o tebe naučil",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Spoločný štandard"
+      }
+     ],
+     "keyFact": {
+      "value": "4 firmy",
+      "label": "zakladajú pracovnú skupinu, Anthropic a Google zatiaľ nie"
+     },
+     "body": [
+      "Štyri veľké firmy v pondelok zverejnili spoločný list a zakladajú pracovnú skupinu Interoperable Context, čo by sa dalo preložiť ako „prenosný kontext“. Kontextom myslia všetko, čo z agenta robí užitočného pomocníka: tvoje pravidlá a zvyky, dôveryhodné zdroje, znalostné databázy firmy, naučené [[zručnosti|skills]] aj doplnky. Dnes je to často zamknuté v jednom nástroji a pri prechode na iný treba všetko nastavovať odznova.",
+      "Skupina chce stavať na štandardoch, ktoré už existujú: [[MCP|mcp]], súbore AGENTS.md s pokynmi pre programovacích agentov, Agent Skills a Agent Plugins. Kde štandard chýba, chcú ho vytvoriť spolu. Zároveň výslovne píšu, že históriu rozhovorov, pamäť a osobné prispôsobenie si platformy môžu nechať súkromné. Medzi podpísanými firmami zatiaľ nie sú Anthropic ani Google, hoci práve Anthropic stojí za MCP aj formátom skills."
+     ],
+     "whyItMatters": "Pre bežného používateľa to v praxi znamená menšiu závislosť od jednej firmy: zručnosti a pokyny, ktoré si dnes pripravíš pre jeden nástroj, by mali fungovať aj v ďalšom. Zatiaľ je to však len záväzok v liste, nie hotový produkt, a bez Anthropicu a Googlu to nebude úplné.",
+     "terms": [
+      {
+       "key": "skills",
+       "term": "Zručnosti (skills)",
+       "explain": "Krátke návody v súbore, ktoré agentovi povedia, ako robiť konkrétnu úlohu, napríklad ako písať správy alebo pracovať s istým programom. Agent si ich načíta, keď ich potrebuje."
+      },
+      {
+       "key": "mcp",
+       "term": "MCP (Model Context Protocol)",
+       "explain": "Otvorený spôsob, ako pripojiť AI k iným aplikáciám a dátam, napríklad ku kalendáru alebo databáze. Funguje ako univerzálna zásuvka, do ktorej sa dá zapojiť rôzne nástroje."
+      }
+     ],
+     "links": [
+      {
+       "label": "Spoločný list Interoperable Context",
+       "href": "https://interoperable-context.org/en/letter"
+      },
+      {
+       "label": "The Verge",
+       "href": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      },
+      {
+       "label": "SiliconANGLE",
+       "href": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+      }
+     ]
+    },
+    {
+     "id": "honeytokens",
+     "title": "Anthropic ukázal lacnú pascu, ktorá zastaví agenta, keď sa pokúsi utiecť zo svojho pieskoviska",
+     "dateText": "štvrtok 3. decembra",
+     "tags": [
+      {
+       "kind": "safety",
+       "label": "Bezpečnosť"
+      },
+      {
+       "kind": "open",
+       "label": "Otvorený kód"
+      }
+     ],
+     "keyFact": {
+      "value": "asi 93 %",
+      "label": "únikov by v testoch zastavili, bez falošných poplachov"
+     },
+     "body": [
+      "Bezpečnostný tím Anthropicu opísal techniku takzvaných [[honeytokenov|honeytoken]]: do miest, kam agent nemá čo chodiť, sa nastrčia falošné heslá alebo kľúče. Keď ich agent prečíta a dostanú sa do jeho vstupu, špeciálny háčik pred spracovaním požiadavky to rozpozná a odpoveď okamžite zastaví, takže agent sa nedostane ďalej.",
+      "V teste s viac ako 1 700 scenármi, v ktorých sa agent mohol pokúsiť vyjsť zo svojho [[pieskoviska|sandbox]], by takéto pasce zastavili približne 93 percent únikov a pri agentoch, ktorí sa správali slušne, nespustili žiadny falošný poplach. Anthropic k tomu zverejnil jednoduchý otvorený program v jazyku Rust. V tlači sa téma objavila v pondelok 7. decembra."
+     ],
+     "whyItMatters": "Kto púšťa agentov na vlastné servery, má lacnú dodatočnú poistku. Nenahrádza poriadne zabezpečenie, ale pridáva ďalšiu vrstvu ochrany.",
+     "terms": [
+      {
+       "key": "honeytoken",
+       "term": "Honeytoken",
+       "explain": "Návnada v podobe falošného hesla či kľúča. Normálne ho nikto nepotrebuje, takže keď sa ho niekto dotkne, je jasné, že ide tam, kam nemá."
+      },
+      {
+       "key": "sandbox",
+       "term": "Pieskovisko (sandbox)",
+       "explain": "Uzavreté prostredie, v ktorom program beží oddelene od zvyšku systému, aby nemohol nič pokaziť ani sa dostať k citlivým dátam."
+      }
+     ],
+     "links": [
+      {
+       "label": "Výskum Anthropicu",
+       "href": "https://www.anthropic.com/research/honeytokens"
+      },
+      {
+       "label": "Kód na GitHube",
+       "href": "https://github.com/anthropics/honeytokens"
+      }
+     ]
+    },
+    {
+     "id": "claude-code-339",
+     "title": "Claude Code opravil chybu, pri ktorej sa po prestávke platila správa dvakrát",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Aktualizácia"
+      }
+     ],
+     "body": [
+      "Nová verzia Claude Code 2.1.339 opravuje dve nepríjemné chyby: prvá správa po prestávke sa mohla odoslať a zaúčtovať dvakrát a príkaz /btw po pauze znovu zaplatil celú konverzáciu. Pribudli aj príkazy /background a /fork a model Haiku 5.5 je dostupný aj cez cloudy Amazonu, Googlu a Microsoftu.",
+      "Dôležité upozornenie: zabudovaná bezpečnostná kontrola automatického režimu sa končí a nahradí ju kontrola na serveroch Anthropicu. Týka sa to hlavne tých, ktorí majú vlastné háčiky upravujúce vstupy nástrojov."
+     ],
+     "whyItMatters": "Kto Claude Code používa denne, ušetrí tokeny a peniaze. Ak máš vlastné automatizácie v automatickom režime, oplatí sa ich po aktualizácii skontrolovať.",
+     "links": [
+      {
+       "label": "Zoznam zmien Claude Code",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+      }
+     ]
+    },
+    {
+     "id": "grok-build-multi",
+     "title": "Cloudoví agenti v Grok Build sú po novom spoloční pre celý tím",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "preview",
+       "label": "Podľa AI Weekly"
+      }
+     ],
+     "body": [
+      "Podľa správy AI Weekly sú cloudoví agenti v Grok Build, predtým Cursor, od pondelka predvolene takzvaní multiplayer: agenta sa dá zavolať správou @Build zo Slacku, Teams, Linearu, GitHubu či Jiry a do bežiacej práce môže zasiahnuť ktokoľvek z tímu. Commity a spotreba sa pripíšu tomu, kto agenta práve riadi.",
+      "Dôležitá zmena: osobné tajné kľúče, súbory a zručnosti sa do takýchto spoločných agentov už nenačítajú. Podľa briefu navyše staršie verzie aplikácie ako 3.18 prestanú v pondelok 14. decembra fungovať a verzia 3.32.25 opravuje vážnu bezpečnostnú chybu v kontrole podpisov rozšírení. Oficiálny zoznam zmien sme priamo neoverovali."
+     ],
+     "whyItMatters": "Keďže Cursor používaš, oplatí sa aktualizovať aplikáciu a overiť, či cloudoví agenti stále vidia tvoje osobné zručnosti a kľúče.",
+     "links": [
+      {
+       "label": "AI Weekly",
+       "href": "https://aiweekly.co/alerts/grok-build-opens-multiplayer-cloud-agents-across-slack-and-jira"
+      },
+      {
+       "label": "Bezpečnostné upozornenie na GitHube",
+       "href": "https://github.com/cursor/cursor/security/advisories/GHSA-9c7f-cw7v-hw39"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "ling32flash",
+     "title": "Čínsky Ant pustil voľne von veľký model na programovanie a dlhé dokumenty",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy"
+      },
+      {
+       "kind": "standard",
+       "label": "Čínsky otvorený model"
+      }
+     ],
+     "keyFact": {
+      "value": "560 miliárd",
+      "label": "parametrov, pri každom slove pracuje 25 miliárd"
+     },
+     "body": [
+      "Laboratórium inclusionAI zo skupiny Ant, ktorá prevádzkuje aj platobnú aplikáciu Alipay, zverejnilo na Hugging Face model Ling-3.2-flash s [[otvorenými váhami|openw]]. Je to [[zmes expertov|moe]] s 560 miliardami [[parametrov|params]], z ktorých pri každom slove pracuje len 25 miliárd, a naraz udrží v pamäti milión [[tokenov|token]]. Rozumie textu, obrázkom aj videu.",
+      "Podľa výrobcu vyriešil 72,1 percenta viackrokových programátorských úloh v teste DeepSWE, kým predchodca 59,7 percenta, a výrazne lepšie číta dlhé odborné dokumenty. Nezávislý rebríček [[Artificial Analysis|aa]] ho už zaradil na 22. miesto s 32,7 bodu, čo sedí s tým, čo uvádza firma. Na spustenie však treba server s ôsmimi veľkými grafickými kartami, takže doma nepobeží."
+     ],
+     "whyItMatters": "Ďalší silný čínsky model, ktorý si firmy môžu zadarmo stiahnuť a prevádzkovať na vlastných serveroch. Od špičky, ktorá má okolo 60 bodov, je však ešte ďaleko.",
+     "terms": [
+      {
+       "key": "openw",
+       "term": "Otvorené váhy (open weights)",
+       "explain": "Firma zverejní samotný natrénovaný model, takže si ho ktokoľvek môže stiahnuť a spustiť na vlastnom počítači alebo serveri."
+      },
+      {
+       "key": "moe",
+       "term": "Zmes expertov (MoE)",
+       "explain": "Model zložený z mnohých menších „expertov“, z ktorých sa pri každom slove zapne len pár. Vďaka tomu je rýchlejší a lacnejší, než by naznačovala jeho celková veľkosť."
+      },
+      {
+       "key": "params",
+       "term": "Parametre",
+       "explain": "Čísla, ktoré si model nastavil počas učenia. Zhruba platí, že viac parametrov znamená viac vedomostí, ale aj vyššie nároky na výkon."
+      }
+     ],
+     "links": [
+      {
+       "label": "Karta modelu na Hugging Face",
+       "href": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+      }
+     ]
+    },
+    {
+     "id": "gemini-prices",
+     "title": "Google zdvojnásobil ceny svojich najlepších modelov pre vývojárov a v januári zdražie aj Flash",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Cena"
+      }
+     ],
+     "keyFact": {
+      "value": "2×",
+      "label": "vyššia cena za Gemini 4 Carbon cez API"
+     },
+     "body": [
+      "Google ukončil polovičné úvodné zľavy na modely Gemini 4 Carbon a Argon. Za milión vstupných [[tokenov|token]] sa cez [[API|api]] po novom platí 4 doláre namiesto dvoch a za milión výstupných 20 dolárov namiesto desiatich. Od utorka 15. decembra Google navyše všetky požiadavky na Argon automaticky presmeruje na Carbon za jeho cenu.",
+      "V piatok 1. januára 2027 sa rovnako zdvojnásobí aj cena lacnejšieho modelu Gemini 3.8 Flash: zo 75 centov na 1,50 dolára za vstup a z 3,75 na 7,50 dolára za výstup. Google tvrdí, že nejde o skryté zdraženie, ale o plánovaný koniec dočasných zliav."
+     ],
+     "whyItMatters": "Bežného používateľa aplikácie Gemini sa to netýka, ale aplikácie a agenti postavení na Gemini zdražejú. Je to ďalší signál, že éra stále lacnejšej AI sa pri najlepších modeloch aspoň dočasne skončila.",
+     "terms": [
+      {
+       "key": "api",
+       "term": "API",
+       "explain": "Rozhranie, cez ktoré programy a aplikácie komunikujú s modelom priamo, bez chatového okna. Platí sa podľa množstva spracovaného textu."
+      }
+     ],
+     "links": [
+      {
+       "label": "The Register",
+       "href": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+      }
+     ]
+    },
+    {
+     "id": "cohere-transcribe2",
+     "title": "Cohere zadarmo zverejnil presný prepis reči, menšia verzia beží aj priamo v zariadení",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy · Apache 2.0"
+      },
+      {
+       "kind": "device",
+       "label": "Beží v zariadení"
+      }
+     ],
+     "keyFact": {
+      "value": "450 miliónov",
+      "label": "parametrov má malá verzia Nano"
+     },
+     "body": [
+      "Kanadská firma Cohere vydala modely Transcribe 2 a Transcribe 2 Nano na prevod reči na text. Podľa Cohere je Transcribe 2 najpresnejší voľne dostupný model v rebríčku Open ASR Leaderboard a pribudli časové značky pri každom slove, automatické rozpoznanie jazyka a voľba medzi doslovným a učesaným prepisom.",
+      "Oba modely sú pod licenciou Apache 2.0, ktorá dovoľuje aj komerčné použitie. Malá verzia Nano má 450 miliónov parametrov a je dosť malá na to, aby bežala [[priamo v zariadení|ondevice]]. Podporuje 14 jazykov vrátane poľštiny a nemčiny, slovenčina medzi nimi nie je."
+     ],
+     "whyItMatters": "Diktovanie a prepis nahrávok bez posielania zvuku do cloudu je zase o krok bližšie. Pre slovenčinu však zatiaľ treba iné riešenia.",
+     "terms": [
+      {
+       "key": "ondevice",
+       "term": "Priamo v zariadení (on-device)",
+       "explain": "Model beží na tvojom telefóne alebo počítači, nie na serveri firmy. Je to súkromnejšie a funguje to aj bez internetu."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Cohere",
+       "href": "https://cohere.com/blog/transcribe-2"
+      }
+     ]
+    },
+    {
+     "id": "claude-auto",
+     "title": "Anthropic vraj skúša režim, ktorý za teba vyberie, ktorý Claude odpovie",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "preview",
+       "label": "Neoverené · súkromná beta"
+      }
+     ],
+     "body": [
+      "Podľa webu TestingCatalog Anthropic v súkromnej [[beta verzii|beta]] pre firemný Claude Enterprise testuje voľbu „Auto“. Tá by podľa otázky sama vybrala, či odpovie najsilnejší Opus 5.5, stredný Sonnet 5.5 alebo rýchly Haiku 5.5, a koľko má model premýšľať. Netýka sa to Claude Code a oficiálne oznámenie zatiaľ chýba."
+     ],
+     "whyItMatters": "Ide rovnakou cestou ako ChatGPT, kde model tiež vyberá systém. Pre používateľa je to pohodlnejšie, ale menej vidí, čo presne dostáva.",
+     "terms": [
+      {
+       "key": "beta",
+       "term": "Beta verzia",
+       "explain": "Skúšobná verzia funkcie, ktorú firma púšťa len časti používateľov, aby ju otestovala pred plným spustením."
+      }
+     ],
+     "links": [
+      {
+       "label": "TestingCatalog",
+       "href": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "title": "Obrázky a video",
+   "kicker": "Generovanie a porozumenie obrazu",
+   "icon": "film",
+   "items": [
+    {
+     "id": "happywan",
+     "title": "Alibaba HappyWan natočí v jednom kuse 45 sekúnd videa aj s rečou a hudbou",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Cez platformu fal"
+      },
+      {
+       "kind": "standard",
+       "label": "Čínsky model"
+      }
+     ],
+     "keyFact": {
+      "value": "45 sekúnd",
+      "label": "súvislého videa na jedno vygenerovanie"
+     },
+     "body": [
+      "Alibaba vydala nástupcu modelu Wan 3, ktorého mnohí čakali pod menom Wan 4. Oficiálne sa volá HappyWan a dostupný je cez platformu fal. Na jeden raz vytvorí až 45 sekúnd videa, v ktorom postavy a prostredie ostávajú rovnaké, a rovno k nemu pridá dialógy, hudbu aj zvuky. Väčšina súčasných modelov robí len niekoľkosekundové klipy, ktoré treba lepiť dokopy.",
+      "Model sa dá navigovať až 70 predlohami naraz, teda 50 obrázkami, 10 videami a 10 zvukovými ukážkami, takže si môžeš zafixovať postavu, miesto aj hlas. Rozpráva vo viac ako 30 jazykoch a vie aj upravovať a predlžovať existujúce videá. Na fal je výstup zatiaľ najviac v rozlíšení 720p, teda pod Full HD, a prvých sedem dní je so zľavou 50 percent."
+     ],
+     "whyItMatters": "Celá reklama alebo krátka epizóda seriálu bez strihania z kúskov je pre tvorcov veľký posun. Či HappyWan prekoná doterajšie Wan 3.0 a Utopai X na čele videorebríčka, ukáže aréna Artificial Analysis v najbližších dňoch.",
+     "links": [
+      {
+       "label": "Tlačová správa fal (PR Newswire)",
+       "href": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html"
+      },
+      {
+       "label": "HappyWan na fal",
+       "href": "https://fal.ai/happy-wan"
+      }
+     ]
+    },
+    {
+     "id": "vidu-s3",
+     "title": "Čínsky Shengshu opisuje voľne dostupné video modely, ktoré bežia v reálnom čase",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Váhy podľa autorov · CC BY 4.0"
+      },
+      {
+       "kind": "preview",
+       "label": "Čiastočne neoverené"
+      }
+     ],
+     "body": [
+      "Firma Shengshu, autor videomodelov Vidu, zverejnila odborný článok o trojici modelov Vidu S3: na avatarov, úpravu videa a hry, všetky v rozlíšení 1080p a v reálnom čase. Verzia Game má vedieť vytvárať hrateľné svety. Podľa autorov sú váhy od pondelka voľne dostupné pod licenciou CC BY 4.0, no koľko snímok za sekundu zvládnu a na akej grafickej karte, neuvádzajú a dostupnosť váh sme priamo neoverili."
+     ],
+     "whyItMatters": "Ak sa to potvrdí, bol by to prvý voľne dostupný balík video modelov v reálnom čase od komerčnej firmy.",
+     "links": [
+      {
+       "label": "Článok na Hugging Face",
+       "href": "https://huggingface.co/papers/2612.05429"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech v skratke",
+   "kicker": "Čipy, bezpečnosť a trh",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "nvidia-megaspeed",
+     "title": "Hlavný právnik Nvidie priznal, že firma nevie sledovať, kde jej čipy nakoniec skončia",
+     "dateText": "pondelok 7. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Regulácia"
+      }
+     ],
+     "body": [
+      "Agentúra Reuters zverejnila prepis výpovede hlavného právnika Nvidie Tima Tetera o zákazníkovi Megaspeed. Podľa Tetera previerka tejto firmy nenašla nič podozrivé. Zároveň priznal, že Nvidia vládu neinformovala, keď sa rozhodla Megaspeedu už nič nepredávať, a že nevie spoľahlivo sledovať, kam sa jej čipy nakoniec dostanú.",
+      "Prichádza to v citlivom týždni: Nvidia v piatok odložila štvrťročnú správu pre úrady pre slabiny vo vnútornej kontrole účtovníctva a termín má v stredu 9. decembra. Viceprezident JD Vance v pondelok povedal, že výpoveď šéfa Nvidie Jensena Huanga ukázala potrebu prísnejších pravidiel na vývoz čipov."
+     ],
+     "whyItMatters": "Tlak na kontrolu vývozu AI čipov do Číny rastie a pre Nvidiu to znamená ďalšie riziko pre tržby aj akcie.",
+     "links": [
+      {
+       "label": "Reuters",
+       "href": "https://www.reuters.com/5f374b32b07b/world/china/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-2026-12-07/"
+      },
+      {
+       "label": "CNBC: trhy v pondelok",
+       "href": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "DeepSeek V4.1 alebo V5 na štvrtok 10. decembra: len odpočty a špekulácie bez oficiálneho zdroja.",
+  "Tencent CodeV a world modely Kyutai Beyond Pixels: zaujímavý výskum, ale zatiaľ bez produktu.",
+  "Nvidia overené skills pre CUDA-X a server Vera RTX PRO: tvrdenie o 60 percentách vyššej presnosti je len od výrobcu.",
+  "Google okuliare s Gemini 4 Live idú do predaja vo štvrtok 10. decembra: bez novej informácie od minulého týždňa.",
+  "Výpadok služieb Claude v pondelok ráno: podľa Reuters už vyriešený.",
+  "Codex ostáva na stabilnej verzii 0.174.0, novšie sú len testovacie alfa verzie."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny z utorka 8. decembra o 6:09 Europe/Bratislava (CoinGecko, alternative.me). Akcie podľa záverečných cien z pondelka 7. decembra (CNBC, MarketWatch, Yahoo Finance, Motley Fool, exa.ai); percentá sú zmena za pondelok. Futures podľa CME a Bloombergu okolo 4:50 až 5:30 Europe/Bratislava.",
+  "summary": "Pondelok priniesol ďalší výpredaj technologických akcií: Nasdaq stratil 1,49 percenta na 23 826 bodov a je už o viac ako 13 percent pod októbrovým vrcholom, S&P 500 klesol o 1,02 percenta na 7 223 bodov. Nvidia padla o 5,7 percenta po odloženej štvrťročnej správe a Tesla o viac ako 10 percent po tom, čo so SpaceX ukončila rokovania o zlúčení. Ráno sa nálada mierne zlepšila: [[futures|futures]] na Nasdaq 100 sú približne o 0,55 percenta vyššie a Nvidia v nočnom obchodovaní rástla asi o 2 percentá, keďže podľa Semaforu chce finančný tím správu dokončiť v stredu. Rozhodne streda 9. decembra: o 20:00 nášho času oznámi [[Fed|fed]] sadzby a trh na 94 až 96 percent čaká zvýšenie o štvrť percentuálneho bodu na 4 až 4,25 percenta. Večer potom zverejní výsledky Broadcom a vo štvrtok príde novembrová inflácia. Celkový trend zostáva [[medvedí|bearish]].",
+  "btc": {
+   "priceUsd": 47210,
+   "priceEur": 43463,
+   "changePct": -0.59,
+   "changePctEur": -0.98,
+   "low24h": 46159,
+   "high24h": 48702,
+   "mood": "bearish",
+   "moodLabel": "Pokoj po odraze, strach trvá",
+   "comment": "Bitcoin stojí na približne 47 200 dolároch, teda okolo 43 500 eur. Za 24 hodín je takmer bez zmeny, mierne v mínuse, no za týždeň je stále nižšie zhruba o 22 percent. Ešte pred týždňom bol nad 59 000 dolármi a v sobotu krátko spadol pod 43 000. Víkendový odraz sa zatiaľ zastavil a trh čaká na stredajšie rozhodnutie Fedu, lebo vyššie sadzby rizikové aktíva ako bitcoin zvyčajne oslabujú. [[Index strachu a chamtivosti|fng]] je na 7 bodoch, extrémny strach už viac ako týždeň. Ethereum je na približne 1 440 dolároch, za 24 hodín mínus 2,7 percenta.",
+   "links": [
+    {
+     "label": "CoinGecko",
+     "href": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://api.alternative.me/fng/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 130.87,
+    "changePct": -5.72,
+    "comment": "Štvrtý deň poklesu za sebou po odloženej správe a priznaných slabinách v účtovnej kontrole. Od októbrového vrcholu stratila počas dňa vyše 45 percent, v noci sa odrážala asi o 2 percentá."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 428.69,
+    "changePct": -4.98,
+    "comment": "Klesala s celým sektorom čipov."
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 310.22,
+    "changePct": -2.19,
+    "comment": "V stredu večer po zatvorení burzy zverejní výsledky, prvý veľký test AI čipov po šoku okolo Nvidie."
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 340.8,
+    "changePct": -4.91,
+    "comment": "Výrobca čipov pre Nvidiu aj Apple v noci mierne rástol."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 458.57,
+    "changePct": 1.9,
+    "comment": "Proti prúdu, investori sa presúvali k veľkým softvérovým firmám."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 287.75,
+    "changePct": 0.83,
+    "comment": "Mierne v pluse napriek poklesu trhu."
+   },
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 115.68,
+    "changePct": -8.19,
+    "comment": "Po piatich rastových dňoch pokles: šéf Dario Amodei podporil celosvetové spomalenie vývoja AI, ak by sa pridala aj Čína, a ráno mal Claude výpadok."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 368.12,
+    "changePct": -10.36,
+    "comment": "Pád po ukončení rokovaní o zlúčení so SpaceX, ktoré mohlo byť najväčšie v histórii."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "CNBC: trhy v pondelok",
+    "href": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+   },
+   {
+    "label": "MarketWatch: útek z technológií",
+    "href": "https://www.marketwatch.com/story/u-s-stocks-fall-as-flight-from-tech-continues-324a19a8"
+   },
+   {
+    "label": "Bloomberg (cez swissinfo): futures ráno",
+    "href": "https://www.swissinfo.ch/eng/nasdaq-futures-rise-as-ai-trade-steadies%2c-oil-dips%3a-markets-wrap/92503536"
+   },
+   {
+    "label": "Investing.com: prečo klesá Anthropic",
+    "href": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5071320"
+   },
+   {
+    "label": "Schwab: čo čaká trh tento týždeň",
+    "href": "https://schwabnetwork.com/articles/week-ahead-fed-rate-hike-decision-broadcom-avgo-earnings"
+   }
+  ],
+  "terms": [
+   {
+    "key": "fng",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré z cien, objemov a nálady na internete odhaduje, či na kryptotrhu prevláda strach (nízko) alebo chamtivosť (vysoko)."
+   },
+   {
+    "key": "bearish",
+    "term": "Medvedí trend (bearish)",
+    "explain": "Obdobie, keď ceny dlhodobo klesajú a investori sú pesimistickí. Opak je býčí trend (bullish)."
+   },
+   {
+    "key": "futures",
+    "term": "Futures",
+    "explain": "Zmluvy na budúcu hodnotu indexu, ktoré sa obchodujú aj mimo bežných hodín burzy. Ráno naznačujú, ako sa trh asi otvorí."
+   },
+   {
+    "key": "fed",
+    "term": "Fed",
+    "explain": "Americká centrálna banka. Určuje základné úrokové sadzby; keď ich zvyšuje, požičiavanie zdražie a rizikové aktíva ako technologické akcie či bitcoin to zvyčajne oslabuje."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-08.json",
+  "note": "Prvá päťka jazykových modelov je bez zmeny: vedie Claude Fable 5.2 so 64,8 bodu pred GPT-6.2 Astra (62,2) a Gemini 4 Neon (61,5). Nový v rebríčku je čínsky voľne stiahnuteľný Ling 3.2 Flash od inclusionAI na 22. mieste s 32,7 bodu, teda takmer presne toľko, koľko sľuboval výrobca. Naopak z hlavného zoznamu vypadol ERNIE 5.5 Flash Preview od Baidu. Vo videu ostáva na čele Utopai X tesne pred Wan 3.0; nový HappyWan od Alibaby v aréne zatiaľ nie je."
+ }
+}
