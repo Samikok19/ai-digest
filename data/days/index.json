@@ -1,6 +1,11 @@
 {
  "days": [
   {
+   "date": "2026-12-09",
+   "label": "Streda 9. decembra 2026",
+   "shortLabel": "St 9. 12."
+  },
+  {
    "date": "2026-12-08",
    "label": "Utorok 8. decembra 2026",
    "shortLabel": "Ut 8. 12."
@@ -29,11 +34,6 @@
    "date": "2026-12-03",
    "label": "Štvrtok 3. decembra 2026",
    "shortLabel": "Št 3. 12."
-  },
-  {
-   "date": "2026-12-02",
-   "label": "Streda 2. decembra 2026",
-   "shortLabel": "St 2. 12."
   }
  ]
 }

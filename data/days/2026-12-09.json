@@ -1,0 +1,443 @@
+{
+ "date": "2026-12-09",
+ "label": "Streda 9. decembra 2026",
+ "shortLabel": "St 9. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Google vydal Nano Banana 3, obrázkový model, ktorý vie upravovať jednotlivé objekty v obrázku a pracovať vo vrstvách ako grafik. Meta zlacnila a zlepšila svoj malý model Muse Ember a GitHub pustil pre všetkých Copilot Fusion, ktorý sám vyberá model pre každý krok úlohy. Na trhoch je dnes rozhodujúci deň: termín pre správu Nvidie a večer rozhodnutie Fedu o sadzbách.",
+ "highlights": [
+  "Google Nano Banana 3 upravuje obrázky po objektoch a vo vrstvách, hneď sa dostal do top 5 obrázkovej arény.",
+  "Meta Muse Ember 1.1: lepší a o tretinu lacnejší malý model, prvý týždeň v API zadarmo.",
+  "GitHub Copilot Fusion je pre všetkých: pre každý krok úlohy sám vyberie vhodný model.",
+  "Bitcoin stojí okolo 47 500 dolárov, nálada na trhu je na historickom dne (index strachu 5).",
+  "Dnes Nvidia musí podať oneskorenú štvrťročnú správu a o 20:00 nášho času rozhodne Fed o sadzbách."
+ ],
+ "leadId": "nano-banana-3",
+ "sections": [
+  {
+   "id": "media",
+   "title": "Obrázky a video",
+   "kicker": "Generovanie obrázkov a videa",
+   "icon": "film",
+   "items": [
+    {
+     "id": "nano-banana-3",
+     "title": "Google vydal Nano Banana 3: obrázok sa dá upravovať po jednotlivých objektoch a vo vrstvách",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Platený cez API, aj v Gemini aplikácii"
+      }
+     ],
+     "keyFact": {
+      "value": "4.",
+      "label": "miesto v obrázkovej aréne Artificial Analysis hneď po vydaní"
+     },
+     "body": [
+      "Google v utorok 8. decembra predstavil tretiu generáciu svojho obrázkového modelu Nano Banana. Hlavná novinka je, že model v obrázku rozpozná jednotlivé objekty a dovolí meniť ich po jednom, napríklad vymeniť nadpis na plagáte bez toho, aby sa rozbilo rozloženie, alebo prefarbiť vec presne podľa farebného kódu.",
+      "Vie pracovať s [[vrstvami|vrstvy]] podobne ako Photoshop, exportovať logo na priehľadnom pozadí a udržať rovnakú postavu cez viac obrázkov aj viac kôl úprav. Je dostupný v aplikácii Gemini, ktorá dostala novú galériu a vlastné štýly, a pre vývojárov cez [[API|api]].",
+      "Podľa cenníka v Google AI Studio, ktorý sme priamo neoverili, má stáť približne 3,4 centa za obrázok v bežnom rozlíšení a približne 11 centov za obrázok v rozlíšení 4K. V rebríčku Artificial Analysis sa hneď zaradil na štvrté miesto za tri modely od OpenAI."
+     ],
+     "whyItMatters": "Doteraz sa obrázky z AI väčšinou generovali nanovo a každá oprava mohla pokaziť zvyšok. Úpravy po objektoch a vrstvy posúvajú AI od „vygeneruj mi niečo pekné“ k reálnej grafickej práci, napríklad na plagáty, letáky či logá.",
+     "terms": [
+      {
+       "key": "vrstvy",
+       "term": "Vrstvy",
+       "explain": "Obrázok rozdelený na samostatné časti položené na sebe (pozadie, text, postava). Každú časť možno upraviť alebo posunúť bez zásahu do ostatných."
+      },
+      {
+       "key": "api",
+       "term": "API",
+       "explain": "Programové rozhranie: spôsob, akým si iné aplikácie a programátori môžu model zavolať priamo zo svojho kódu a platia podľa použitia."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Google",
+       "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      }
+     ]
+    },
+    {
+     "id": "happywan-alibaba",
+     "title": "Videomodel HappyWan od Alibaby je už oficiálne v jej cloude",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Čínsky model"
+      }
+     ],
+     "body": [
+      "Videomodel HappyWan, o ktorom sme písali včera, je od utorka 8. decembra dostupný priamo v cloudovej službe Alibaba Cloud Model Studio, nielen cez sprostredkovateľov. K dispozícii je v dvoch verziách, bežnej a rýchlejšej „prime“.",
+      "Jedným spustením vytvorí až 45 sekúnd videa a ako predlohu môže dostať až 70 podkladov: 50 obrázkov, 10 videí a 10 zvukových nahrávok."
+     ],
+     "whyItMatters": "Firmy, ktoré už používajú Alibaba Cloud, ho môžu nasadiť priamo. Pre bežného človeka je to skôr signál, že dlhšie a konzistentnejšie AI videá sa rýchlo stávajú štandardom.",
+     "links": [
+      {
+       "label": "Blog Alibaba Cloud",
+       "href": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "muse-ember-1-1",
+     "title": "Meta vylepšila malý model Muse Ember a zároveň ho o tretinu zlacnila",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Prvý týždeň zadarmo"
+      }
+     ],
+     "keyFact": {
+      "value": "40,8",
+      "label": "bodu v Intelligence Indexe Artificial Analysis (16. miesto)"
+     },
+     "body": [
+      "Meta v utorok 8. decembra vydala Muse Ember 1.1, novú verziu svojho malého a lacného jazykového modelu. V [[Intelligence Indexe|aa-index]] od Artificial Analysis má 40,8 bodu, kým predchádzajúca verzia mala približne 36, a v rebríčku sa zaradil na 16. miesto.",
+      "Podľa Mety vyjde jedna úloha priemerne na menej ako 8 centov, kým predtým to bolo 12 až 14 centov. Prvý týždeň je v API Mety zadarmo, potom bude stáť 7 centov za milión vstupných a 35 centov za milión výstupných [[tokenov|token]], čo je o 30 percent menej ako doteraz.",
+      "Meta zároveň podľa VentureBeatu zrušila trojnásobný príplatok za veľmi dlhé vstupy nad 200 tisíc tokenov."
+     ],
+     "whyItMatters": "Malé lacné modely robia v AI agentoch väčšinu drobnej práce, napríklad triedenie, zhrnutia či vyhľadávanie. Podľa testov Mety je Muse Ember 1.1 lepší aj lacnejší ako Claude Haiku 5.5 od Anthropicu, čo tlačí ceny dole pre všetkých.",
+     "links": [
+      {
+       "label": "Blog Meta",
+       "href": "https://research.meta.ai/blog/muse-ember-1-1"
+      },
+      {
+       "label": "Artificial Analysis",
+       "href": "https://artificialanalysis.ai/articles/muse-ember-1-1"
+      }
+     ]
+    },
+    {
+     "id": "chinese-open-models",
+     "title": "Dva čínske laboratóriá zverejnili otvorené modely vrátane časti tréningových dát",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy · Čína"
+      }
+     ],
+     "body": [
+      "Shanghai Innovation Institute zverejnil Nex N3, veľký základný model s 266 miliardami parametrov, z ktorých pri každej odpovedi pracuje len necelých 14 miliárd (takzvaný [[MoE|moe]]). Nezvyčajné je, že spolu s ním dali verejne aj približne 514 miliárd tokenov tréningových dát a technickú správu.",
+      "Ide o [[základný model|base]], ktorý ešte nevie slušne chatovať, takže je určený pre výskumníkov a firmy, ktoré si ho chcú doladiť samy. Druhé laboratórium, Shanghai AI Lab, vydalo menší model Sage-Evolve so 35 miliardami parametrov pod voľnou licenciou MIT, ktorý doladili AI agenti v automatickej slučke. Jeho výsledky zatiaľ nikto nezávisle neoveril."
+     ],
+     "whyItMatters": "Otvorené váhy spolu s dátami sú vzácne aj medzi otvorenými modelmi a pomáhajú výskumu mimo veľkých amerických firiem. Bežný používateľ to priamo nevyužije, ale z takýchto modelov vznikajú lacné lokálne alternatívy.",
+     "terms": [
+      {
+       "key": "moe",
+       "term": "MoE (zmes expertov)",
+       "explain": "Model zložený z mnohých menších „expertov“, z ktorých sa pri každom slove zapne len niekoľko. Je tak veľký a schopný, no beží rýchlejšie a lacnejšie."
+      },
+      {
+       "key": "base",
+       "term": "Základný (base) model",
+       "explain": "Surový model po prvom tréningu na textoch, ešte bez doladenia na konverzáciu a bezpečnosť. Dopĺňa text, ale ako chatbot ešte nefunguje dobre."
+      }
+     ],
+     "links": [
+      {
+       "label": "Hugging Face: Nex N3",
+       "href": "https://huggingface.co/nex-agi/Nex-N3-266B-Base"
+      },
+      {
+       "label": "Hugging Face: Sage-Evolve",
+       "href": "https://huggingface.co/internlm/Sage-Evolve-35B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "AI, ktorá robí prácu za vás",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "copilot-fusion",
+     "title": "GitHub Copilot Fusion pre každý krok úlohy sám vyberie najvhodnejší model",
+     "dateText": "pondelok 7. decembra večer",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Všetky plány Copilotu"
+      }
+     ],
+     "body": [
+      "GitHub od pondelka 7. decembra večer sprístupnil Copilot Fusion na všetkých plánoch Copilotu. Pri programovacej úlohe rozloženej na kroky sám rozhodne, ktorý model použije, ako veľmi má premýšľať a či úlohu rieši jeden model, alebo viac modelov, z ktorých jeden kontroluje ostatných.",
+      "K dispozícii sú tri úrovne: Standard, High a Max. Podľa vlastných čísel GitHubu je verzia Max na prvom mieste v hodnotení programovacích agentov od Artificial Analysis a stojí asi tretinu toho, čo Claude Code s najsilnejším modelom Opus 5.5."
+     ],
+     "whyItMatters": "Programovacie nástroje už nesúťažia len tým, aký model používajú, ale aj tým, ako šikovne medzi modelmi prepínajú. Pre používateľa to znamená lacnejšiu prácu, lebo jednoduché kroky robí lacný model a ťažké drahý.",
+     "links": [
+      {
+       "label": "Blog GitHub",
+       "href": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      }
+     ]
+    },
+    {
+     "id": "codex-capture",
+     "title": "Codex od OpenAI vie k zmene v kóde sám pridať screenshoty a krátke video",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "safety",
+       "label": "Pozor na súkromný kód"
+      }
+     ],
+     "body": [
+      "OpenAI pridalo do programovacieho agenta Codex doplnok Capture. Keď Codex upraví vzhľad aplikácie, vie urobiť screenshoty pred zmenou a po nej alebo krátke demo video a priložiť ich k [[pull requestu|pr]] na GitHube či GitLabe.",
+      "OpenAI samo upozorňuje, že odkaz na takúto prílohu môže byť dostupný aj ľuďom mimo súkromného repozitára."
+     ],
+     "whyItMatters": "Kontrola zmien vo vzhľade je rýchlejšia, keď ich človek vidí, a nemusí si aplikáciu spúšťať. Pri súkromných projektoch však treba sledovať, čo sa takto nahrá.",
+     "terms": [
+      {
+       "key": "pr",
+       "term": "Pull request",
+       "explain": "Návrh zmeny v kóde, ktorý si pred zlúčením do hlavného projektu prezrú a schvália ďalší ľudia."
+      }
+     ],
+     "links": [
+      {
+       "label": "Pomocník OpenAI",
+       "href": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex"
+      }
+     ]
+    },
+    {
+     "id": "dots-email",
+     "title": "Asistenti Dots v ChatGPT dostali vlastnú e-mailovú adresu",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "preview",
+       "label": "Pro a Business, Plus čoskoro"
+      }
+     ],
+     "body": [
+      "OpenAI dalo svojim asistentom Dots vlastnú e-mailovú adresu. Dotu môžete poslať úlohu e-mailom, preposlať mu správu alebo ho pridať do kópie vo vlákne a on úlohu spraví a odpovie zo svojej adresy, bez toho, aby ste mu pripájali vlastnú schránku.",
+      "Funkcia je dostupná pre predplatné Pro a Business, pre firemné Enterprise v skúšobnej verzii a pre Plus „čoskoro“."
+     ],
+     "whyItMatters": "Asistent s vlastnou schránkou, akú má napríklad aj Grok Bot, sa stáva štandardom. Výhoda je, že mu netreba dávať prístup k celej svojej pošte.",
+     "links": [
+      {
+       "label": "Fórum OpenAI",
+       "href": "https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782"
+      }
+     ]
+    },
+    {
+     "id": "claude-code-2-1-340",
+     "title": "Claude Code opravuje chybu, pri ktorej po aktualizácii zmizli doplnky",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Verzia 2.1.340"
+      }
+     ],
+     "body": [
+      "Anthropic vydal Claude Code vo verzii 2.1.340. Opravuje chybu z predchádzajúcej verzie, po ktorej aktualizácia vypla doplnky, a problém, keď automatický režim odmietal akcie upravené vlastnými skriptami.",
+      "Firmy dostali nové nastavenie, ktorým môžu zamknúť, ako veľmi má model premýšľať, a vlastné nástroje teraz majú na odpoveď päť minút namiesto dvadsiatich sekúnd."
+     ],
+     "whyItMatters": "Ak vám po minulej aktualizácii prestali fungovať doplnky v Claude Code, oplatí sa aktualizovať.",
+     "links": [
+      {
+       "label": "Zoznam zmien Claude Code",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech v skratke",
+   "kicker": "Čo sa deje okolo",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "nvidia-10q-deadline",
+     "title": "Nvidii dnes vyprší termín na oneskorenú štvrťročnú správu",
+     "dateText": "streda 9. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Dôležité pre trh"
+      }
+     ],
+     "body": [
+      "Nvidia v piatok 4. decembra oznámila americkému regulátorovi burzy, že štvrťročnú finančnú správu podá neskôr, a predĺžený termín jej vyprší dnes, v stredu 9. decembra. Do zatvorenia burzy v utorok ju ešte nepodala a podľa Semaforu a Reuters vedenie zvažuje ďalší odklad.",
+      "Podľa Bloomberg Law je v hre aj to, či si Nvidia udrží možnosť rýchlo vydávať nové akcie a dlhopisy. Celá vec súvisí so slabinami vo vnútornej účtovnej kontrole a s vyšetrovaním exportu čipov.",
+      "Zároveň CNBC v utorok napísala, že predajcovia serverov s čipmi Nvidia pre zdržania pri exportných kontrolách uprednostňujú americké dátové centrá."
+     ],
+     "whyItMatters": "Nvidia je najdôležitejšia firma celej AI vlny. Ak správu dnes nepodá, môže to znovu potiahnuť nadol technologické akcie aj fondy, ktoré ich držia.",
+     "links": [
+      {
+       "label": "Oznámenie Nvidie pre SEC",
+       "href": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      },
+      {
+       "label": "Reuters (cez Investing.com)",
+       "href": "https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356"
+      },
+      {
+       "label": "CNBC",
+       "href": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "Grok 4.8: termín z neoficiálneho teasera, xAI ho zatiaľ neoznámilo.",
+  "GPT-6.3: len únik názvov z testovacích verzií, OpenAI to nekomentovalo.",
+  "DeepSeek V4.2 alebo V5: firma popiera, že vyjde čoskoro.",
+  "OpenAI a Codex pri riešení bezpečnostných chýb: zaujímavý postup, nie nový produkt.",
+  "Nová verzia štandardu MCP sa presúva na 30. marca 2027."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny zo stredy 9. decembra okolo 6:15 Europe/Bratislava (Coinbase, Kraken, alternative.me); zmena je oproti včerajšiemu digestu. Akcie podľa záverečných cien z utorka 8. decembra (CNBC, AP, Stooq); percentá sú zmena za utorok. Futures podľa investingLive okolo 4:50 Europe/Bratislava.",
+  "summary": "Utorok priniesol krátky oddych: Nasdaq stúpol o 0,84 percenta na 24 026 bodov a S&P 500 o 0,48 percenta na 7 257 bodov, ťahali hlavne softvérové firmy na čele s Microsoftom, ktorý pridal takmer 4 percentá. Čipy sa však neodrazili, Nvidia klesla piaty deň za sebou a AMD o ďalšie 2,3 percenta. Ráno sa odraz rozpadá: [[futures|futures]] na S&P 500 sú asi o 0,6 percenta nižšie a na Nasdaq zhruba o 1 percento. Dnešok je pre trh kľúčový: Nvidii vyprší termín na štvrťročnú správu, o 20:00 nášho času oznámi [[Fed|fed]] sadzby a trh takmer s istotou čaká zvýšenie o štvrť percentuálneho bodu, večer po zatvorení burzy zverejnia výsledky Broadcom a Adobe. Celkový trend zostáva [[medvedí|bearish]].",
+  "btc": {
+   "priceUsd": 47460,
+   "priceEur": 43703,
+   "changePct": 0.53,
+   "changePctEur": 0.55,
+   "low24h": 46180,
+   "high24h": 48144,
+   "mood": "bearish",
+   "moodLabel": "Bočný pohyb, extrémny strach",
+   "comment": "Bitcoin stojí na približne 47 460 dolároch, teda okolo 43 700 eur, čo je oproti včerajšiemu ránu len o pol percenta viac. Za posledných 24 hodín sa držal v pásme medzi zhruba 46 200 a 48 100 dolármi, teda bez jasného smeru. Trh čaká na večerné rozhodnutie Fedu, lebo vyššie sadzby rizikové aktíva ako bitcoin zvyčajne oslabujú. [[Index strachu a chamtivosti|fng]] klesol zo 7 na 5 bodov, čo je takmer najnižšia možná hodnota a extrémny strach trvá už druhý týždeň. Ethereum je na približne 1 420 dolároch, oproti včerajšiemu ránu asi o 1,5 percenta nižšie.",
+   "links": [
+    {
+     "label": "Coinbase",
+     "href": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+     "label": "Kraken",
+     "href": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://api.alternative.me/fng/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 129.86,
+    "changePct": -0.77,
+    "comment": "Piaty deň poklesu za sebou, dnes jej vyprší termín na oneskorenú štvrťročnú správu. Za posledný rok je nižšie asi o 30 percent."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 418.96,
+    "changePct": -2.27,
+    "comment": "Čipy ostali pod tlakom aj v deň, keď zvyšok trhu rástol."
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 312.04,
+    "changePct": 0.59,
+    "comment": "Dnes večer po zatvorení burzy zverejní výsledky, investori budú sledovať dopyt po AI čipoch a výhľad na budúci rok."
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 337.64,
+    "changePct": -0.93,
+    "comment": "Výrobca čipov pre Nvidiu aj Apple mierne klesol spolu so sektorom."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 476.88,
+    "changePct": 3.99,
+    "comment": "Najväčší ťahúň dňa, investori sa presúvajú od čipov k veľkým softvérovým firmám."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 284.55,
+    "changePct": -1.11,
+    "comment": "Mierny pokles v deň vydania Nano Banana 3."
+   },
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 116.8,
+    "changePct": 0.97,
+    "comment": "Po pondelňajšom páde o 8 percent mierny odraz."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 364.7,
+    "changePct": -0.93,
+    "comment": "Ďalší pokles po pondelňajšom páde o 10 percent, keď so SpaceX ukončila rokovania o zlúčení."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "CNBC: trhy v utorok",
+    "href": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+   },
+   {
+    "label": "AP: ako skončili indexy",
+    "href": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+   },
+   {
+    "label": "Stooq: záverečné ceny",
+    "href": "https://stooq.com/t/?d=20261208&i=518&o=12&v=3"
+   },
+   {
+    "label": "investingLive: futures ráno",
+    "href": "https://investinglive.com/stocks/us-futures-stumble-as-traders-brace-for-a-high-stakes-wednesday/"
+   }
+  ],
+  "terms": [
+   {
+    "key": "fng",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré z cien, objemov a nálady na internete odhaduje, či na kryptotrhu prevláda strach (nízko) alebo chamtivosť (vysoko)."
+   },
+   {
+    "key": "bearish",
+    "term": "Medvedí trend (bearish)",
+    "explain": "Obdobie, keď ceny dlhodobo klesajú a investori sú pesimistickí. Opak je býčí trend (bullish)."
+   },
+   {
+    "key": "futures",
+    "term": "Futures",
+    "explain": "Zmluvy na budúcu hodnotu indexu, ktoré sa obchodujú aj mimo bežných hodín burzy. Ráno naznačujú, ako sa trh asi otvorí."
+   },
+   {
+    "key": "fed",
+    "term": "Fed",
+    "explain": "Americká centrálna banka. Určuje základné úrokové sadzby; keď ich zvyšuje, požičiavanie zdražie a rizikové aktíva ako technologické akcie či bitcoin to zvyčajne oslabuje."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-09.json",
+  "note": "Prvá päťka jazykových modelov sa nezmenila, vedie Claude Fable 5.2 pred GPT-6.2 Astra a Gemini 4 Neon. Nová je Meta Muse Ember 1.1 na 16. mieste so 40,8 bodu, ktorá nahradila svoju staršiu verziu a odpovedá rýchlosťou asi 350 tokenov za sekundu, a kórejský Solar Mini 4.5 od firmy Upstage na 27. mieste. V aréne obrázkov sa Google Nano Banana 3 hneď dostal na štvrté miesto a vo videu sa na prvé miesto postavil nový Agnes Video 3.0 Preview od Sapiens AI."
+ }
+}
