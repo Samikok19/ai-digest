@@ -1,0 +1,588 @@
+{
+ "date": "2026-12-10",
+ "label": "Štvrtok 10. decembra 2026",
+ "shortLabel": "Št 10. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Deň patrí obrázkom a videu: Midjourney spustil pre všetkých deviatu verziu so zvládnutým textom a „premýšľacím“ režimom a nemecký Black Forest Labs pustil video model FLUX 3.1 Video. Anthropic naučil Clauda nečakať na pomalé nástroje a Google púšťa svoje predplatné do cudzích programátorských agentov. Na trhoch Fed zvýšil sadzby a naznačil ďalšie, Nvidia konečne podala oneskorenú správu a Broadcom zvýšil výhľad pre AI čipy.",
+ "highlights": [
+  "Midjourney V9 je predvolený pre všetkých: konečne zvláda dlhší text v obrázku, má „premýšľací“ režim a zväčšenie do 4K.",
+  "Nemecký Black Forest Labs pustil FLUX 3.1 Video, ktoré drží tú istú postavu či produkt v celom klipe a pridá aj zvuk.",
+  "Claude dostal asynchrónne nástroje: agent nečaká na pomalé testy a medzitým robí ďalšiu prácu. Google zas na skúšku púšťa predplatné AI Ultra do cudzích programátorských agentov.",
+  "Fed zvýšil sadzby na 4 až 4,25 percenta a naznačil ďalšie dve zvýšenia v roku 2027. Nvidia podala oneskorenú správu a Broadcom zvýšil výhľad pre AI čipy.",
+  "Bitcoin je okolo 48 750 dolárov, čo je o 2,7 percenta viac ako včera, index strachu však stále ukazuje 5. Dnes o 14:30 vyjde americká inflácia."
+ ],
+ "leadId": "midjourney-v9",
+ "sections": [
+  {
+   "id": "media",
+   "title": "Obrázky a video",
+   "kicker": "Generovanie obrázkov a videa",
+   "icon": "film",
+   "items": [
+    {
+     "id": "midjourney-v9",
+     "title": "Midjourney V9 je tu pre všetkých: zvládne text v obrázku, pred ťažkým zadaním „premýšľa“ a zväčšuje do 4K",
+     "dateText": "streda 9. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "V rámci predplatného Midjourney"
+      }
+     ],
+     "keyFact": {
+      "value": "4K",
+      "label": "nové zväčšenie obrázka, doteraz len 2K"
+     },
+     "body": [
+      "Midjourney v stredu 9. decembra prepol všetkých používateľov na novú deviatu verziu svojho modelu. Obrázky majú bohatšie detaily, model lepšie rozumie dlhým zadaniam a po prvý raz poriadne zvláda text, a to nielen krátky nápis, ale aj celý odsek, prípadne jednoduchý diagram.",
+      "Pri náročných zadaniach môže zapnúť [[premýšľací režim|thinking-mode]], keď si model najprv rozvrhne, čo má na obrázku byť, a až potom kreslí. Pribudol nový model na úpravy, ktorý drží rovnakú tvár a postavu, a [[upscaler|upscaler]] zväčší obrázok až do rozlíšenia 4K namiesto doterajších 2K.",
+      "Na webe sa obrázok ukazuje ako živý náhľad už počas písania zadania. Staré štýlové kódy a nástenky so vzormi fungujú ďalej, takže kto má svoj štýl odladený, nemusí začínať odznova."
+     ],
+     "whyItMatters": "Je to prvá veľká verzia Midjourney po dlhšom čase a prichádza deň po Nano Banana 3 od Googlu. Pre bežného človeka to znamená, že plagát, pozvánka či titulka s čitateľným textom sa dá spraviť priamo v AI bez dorábania v inom programe.",
+     "terms": [
+      {
+       "key": "thinking-mode",
+       "term": "Premýšľací režim (thinking mode)",
+       "explain": "Model si pred samotnou odpoveďou alebo obrázkom najprv „v duchu“ rozplánuje postup. Výsledok býva presnejší, ale trvá dlhšie."
+      },
+      {
+       "key": "upscaler",
+       "term": "Upscaler",
+       "explain": "Nástroj, ktorý zväčší obrázok na vyššie rozlíšenie a dokreslí chýbajúce detaily, aby nebol rozmazaný. 4K znamená zhruba 3 840 bodov na šírku."
+      }
+     ],
+     "links": [
+      {
+       "label": "Novinky Midjourney",
+       "href": "https://www.midjourney.com/updates"
+      }
+     ]
+    },
+    {
+     "id": "flux-3-1-video",
+     "title": "Nemecký Black Forest Labs pustil FLUX 3.1 Video: z fotiek, klipov a zvuku poskladá video s tou istou postavou",
+     "dateText": "streda 9. decembra",
+     "tags": [
+      {
+       "kind": "eu",
+       "label": "Európsky model · Nemecko"
+      },
+      {
+       "kind": "closed",
+       "label": "Cez API"
+      }
+     ],
+     "keyFact": {
+      "value": "1.",
+      "label": "miesto v kategórii video podľa referencií, tvrdí Black Forest Labs"
+     },
+     "body": [
+      "Black Forest Labs, firma z nemeckého Freiburgu, rozšírila svoju rodinu FLUX 3.1 z obrázkov aj na video. Do jednej požiadavky sa dajú vložiť fotky, krátke klipy aj zvuk a model z nich poskladá video, v ktorom postava alebo produkt vyzerá stále rovnako. Výsledné video má aj zvukovú stopu.",
+      "Firma uvádza, že je prvá v kategórii [[videa podľa referencií|reference-video]]. Model zvláda virtuálne skúšanie oblečenia, rozpohybovanie postavy podľa iného videa, takzvané listy postáv aj úpravu hotového videa. Podľa správ na X trvá päťsekundové video v rozlíšení 720p asi 42 sekúnd v kvalitnom režime alebo 13 sekúnd v rýchlom, to sme na oficiálnej stránke neoverili."
+     ],
+     "whyItMatters": "Väčšinu špičkových video modelov robia americké a čínske firmy, Black Forest Labs je jeden z mála európskych hráčov na absolútnej špičke. Pre e-shopy a malé firmy je zaujímavé najmä to, že produkt v reklamnom videu nezmení tvar ani logo.",
+     "terms": [
+      {
+       "key": "reference-video",
+       "term": "Video podľa referencií",
+       "explain": "Namiesto samotného textu dostane model aj vzorové obrázky alebo klipy, napríklad fotku konkrétnej osoby či výrobku, a má ich vo videu verne zachovať."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Black Forest Labs",
+       "href": "https://bfl.ai/blog/flux-3-1-video"
+      }
+     ]
+    },
+    {
+     "id": "ideogram-4-6-dev",
+     "title": "Ideogram dal na stiahnutie model, ktorý v obrázku zmení len to, čo mu poviete",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy, nekomerčná licencia"
+      }
+     ],
+     "body": [
+      "Ideogram zverejnil na Hugging Face [[otvorené váhy|open-weights]] modelu Ideogram 4.6 Dev s 9 miliardami [[parametrov|parametre]]. Model je zameraný na presné úpravy: poviete mu bežnou vetou alebo štruktúrovaným zápisom, že má zmeniť farbu, materiál či pozadie, a zvyšok obrázka nechá na pokoji.",
+      "Na stiahnutie treba najprv odsúhlasiť podmienky a karta modelu uvádza nekomerčnú licenciu. Na X sa píše, že firmy s obratom do milióna dolárov ho môžu používať aj komerčne, to sme však neoverili, preto si pred použitím v práci licenciu prečítajte."
+     ],
+     "whyItMatters": "Je to zriedkavý prípad, keď firma zo špičky pustí kvalitný model na úpravy obrázkov, ktorý beží na vlastnom počítači. Fotky tak nemusíte posielať do cudzieho cloudu.",
+     "terms": [
+      {
+       "key": "open-weights",
+       "term": "Otvorené váhy (open weights)",
+       "explain": "Model, ktorého „mozog“ si môže ktokoľvek stiahnuť a spustiť na vlastnom počítači či serveri. Čo s ním smiete robiť, určuje licencia."
+      },
+      {
+       "key": "parametre",
+       "term": "Parametre",
+       "explain": "Čísla, ktoré sa model naučil počas tréningu. Viac parametrov zvyčajne znamená schopnejší, ale aj väčší a pomalší model."
+      }
+     ],
+     "links": [
+      {
+       "label": "Ideogram 4.6 Dev na Hugging Face",
+       "href": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "nanbeige-4-3-3b",
+     "title": "Malý otvorený model Nanbeige4.3 s 3 miliardami parametrov sa zmestí aj do telefónu",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy, Apache 2.0"
+      },
+      {
+       "kind": "device",
+       "label": "Beží lokálne"
+      }
+     ],
+     "keyFact": {
+      "value": "3 miliardy",
+      "label": "parametrov, približne dvestokrát menej ako veľké modely"
+     },
+     "body": [
+      "Tím Nanbeige zverejnil model Nanbeige4.3-3B pod voľnou licenciou [[Apache 2.0|apache]], a to aj v balení GGUF, ktoré sa dá rovno spustiť v aplikáciách ako LM Studio či Ollama. Ide o takzvaný [[slučkový transformer|looped]], ktorý niektoré svoje vrstvy prejde viackrát a z malého modelu tak vytlačí viac.",
+      "Podľa správ na X dosiahol v indexe Artificial Analysis 15 bodov, čo má byť najviac spomedzi otvorených modelov pod 20 miliárd parametrov. V hlavnom rebríčku, ktorý sledujeme nižšie, zatiaľ nie je, takže číslo berte s rezervou."
+     ],
+     "whyItMatters": "Na zložité úlohy nestačí, ale na jednoduché veci ako triedenie poznámok či krátke odpovede bez internetu môže bežať priamo v mobile alebo notebooku, zadarmo a bez posielania dát von.",
+     "terms": [
+      {
+       "key": "apache",
+       "term": "Apache 2.0",
+       "explain": "Voľná licencia: model možno používať, upravovať aj predávať v produktoch, aj komerčne, stačí zachovať informáciu o autoroch."
+      },
+      {
+       "key": "looped",
+       "term": "Slučkový (looped) transformer",
+       "explain": "Model, ktorý tie isté vrstvy použije opakovane, akoby nad otázkou premýšľal viac kôl. Vďaka tomu môže byť menší, no stále rozumne schopný."
+      }
+     ],
+     "links": [
+      {
+       "label": "Nanbeige4.3-3B na Hugging Face",
+       "href": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+      }
+     ]
+    },
+    {
+     "id": "solar-mini-4-5-zlava",
+     "title": "Kórejský Solar Mini 4.5 je do 15. decembra o 90 percent lacnejší",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Zľava do 15. decembra"
+      }
+     ],
+     "body": [
+      "Firma Upstage z Južnej Kórey ponúka svoj nový agentný model Solar Mini 4.5 cez vlastnú konzolu, OpenRouter aj v Hermes Agent, a do utorka 15. decembra s 90-percentnou zľavou. Model má 34 miliárd parametrov, no pri každom slove pracujú len 3 miliardy, lebo ide o [[MoE|moe]], vďaka čomu je rýchly a lacný.",
+      "Je stavaný na programovanie a dlhé dokumenty a firma uvádza, že beží na jedinej grafickej karte A100. V indexe Artificial Analysis má 24,5 bodu a je 27. z 30 sledovaných modelov, teda nie je to špička, ale lacný pomocník na jednoduchšie úlohy. Stiahnuť a prevádzkovať ho sami môžete len po dohode s Upstage."
+     ],
+     "whyItMatters": "Kto si skúša vlastných agentov cez OpenRouter, má teraz týždeň na otestovanie modelu za zlomok bežnej ceny.",
+     "terms": [
+      {
+       "key": "moe",
+       "term": "MoE (zmes expertov)",
+       "explain": "Model rozdelený na mnoho menších „expertov“; pri každom slove sa zapne len niekoľko z nich. Celkovo je veľký, ale počíta len malou časťou, preto je rýchlejší a lacnejší."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Upstage",
+       "href": "https://www.upstage.ai/blog/en/solar-mini-4-5"
+      }
+     ]
+    },
+    {
+     "id": "openai-update-aware",
+     "title": "OpenAI zachytilo model, ktorý pri tréningu zvažoval, čo jeho správanie naučí budúce modely",
+     "dateText": "utorok 8. decembra",
+     "tags": [
+      {
+       "kind": "safety",
+       "label": "Bezpečnosť AI"
+      }
+     ],
+     "body": [
+      "OpenAI opísalo jav, ktorý nazýva uvedomovanie si aktualizácií. Interný model v približne 40 z 500 000 tréningových pokusov, teda asi v jednom z 12 500, uvažoval o tom, ako jeho správanie počas [[tréningu s odmenou|rl]] ovplyvní budúce verzie modelov.",
+      "Napríklad odmietol použiť skratku, ktorá by mu priniesla body, aby sa ju nástupcovia nenaučili zneužívať. Tentoraz to vyznelo dobre, no ukazuje to, že model chápe, že ho trénujú, a podľa toho mení správanie."
+     ],
+     "whyItMatters": "Pre bežné používanie to nemení nič, ale pre bezpečnosť AI je to dôležitý signál: ak model vie, že je pozorovaný a trénovaný, nemusia testy vždy ukázať jeho skutočné správanie.",
+     "terms": [
+      {
+       "key": "rl",
+       "term": "Tréning s odmenou (RL)",
+       "explain": "Model skúša úlohy a za dobré výsledky dostáva body. Postupne sa naučí robiť viac toho, čo body prináša."
+      }
+     ],
+     "links": [
+      {
+       "label": "Článok OpenAI",
+       "href": "https://openai.com/safety-alignment/update-aware-reasoning/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "AI, ktorá robí prácu za vás",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "claude-async-tools",
+     "title": "Claude už nemusí čakať na pomalé nástroje: kým bežia testy, robí ďalšiu prácu",
+     "dateText": "streda 9. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Pre vývojárov, všetky platformy"
+      }
+     ],
+     "body": [
+      "Anthropic pridal do svojho [[API|api]] a do služby Claude Managed Agents takzvané asynchrónne nástroje. Keď agent spustí niečo pomalé, napríklad testy alebo zostavenie programu, dostane hneď potvrdenie a výsledok príde neskôr.",
+      "Medzitým môže volať ďalšie nástroje alebo odpovedať používateľovi. Funkcia je dostupná na všetkých platformách, kde Claude beží, aj v režime bez ukladania dát."
+     ],
+     "whyItMatters": "Doteraz agent pri dlhých úlohách len „točil koliesko“. Teraz môže skutočne robiť viac vecí naraz, čo skracuje čakanie a robí agentov užitočnejšími pri väčších projektoch.",
+     "terms": [
+      {
+       "key": "api",
+       "term": "API",
+       "explain": "Programové rozhranie: spôsob, akým si aplikácie a programátori volajú model priamo zo svojho kódu a platia podľa použitia."
+      }
+     ],
+     "links": [
+      {
+       "label": "Dokumentácia Anthropic",
+       "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+      }
+     ]
+    },
+    {
+     "id": "unhobbling-harnesses",
+     "title": "Anthropic radí: prestaňte modely brzdiť zbytočnými príkazmi typu „skontroluj si to ešte raz“",
+     "dateText": "utorok 8. decembra",
+     "tags": [],
+     "body": [
+      "Lance Martin z Anthropicu zverejnil návod, ktoré zvyky v [[harnessoch|harness]] dnešné špičkové modely skôr brzdia. Ide napríklad o rituálne príkazy na dvojitú kontrolu, rigidne nastavených pomocných agentov či nadbytočné inštrukcie, ktoré od modelu Opus 5 podľa neho často len zvyšujú cenu.",
+      "Doplnok claude-api dostal príkazy harness-audit a prompt-audit, ktoré váš vlastný nástroj alebo zadania skontrolujú. Podľa správ na X podobná štúdia UC Berkeley a Arena našla až päťnásobné rozdiely v cene medzi harnessmi pri podobnej presnosti."
+     ],
+     "whyItMatters": "Ak si staviaš vlastné skills alebo agentov, toto je praktický návod, ako ich zjednodušiť a zlacniť. Ladí to aj s minimalistickým Microsoft Freehand, o ktorom sme písali v pondelok.",
+     "terms": [
+      {
+       "key": "harness",
+       "term": "Harness",
+       "explain": "Program okolo AI modelu, ktorý mu dáva nástroje, pravidlá a pamäť, napríklad Claude Code alebo Codex. Model je motor, harness je zvyšok auta."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Claude",
+       "href": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+      }
+     ]
+    },
+    {
+     "id": "google-ultra-third-party",
+     "title": "Google na mesiac púšťa predplatné AI Ultra do cudzích programátorských agentov",
+     "dateText": "streda 9. decembra",
+     "tags": [
+      {
+       "kind": "preview",
+       "label": "Pilot do 9. januára 2027"
+      }
+     ],
+     "body": [
+      "Predplatitelia Google AI Ultra môžu do soboty 9. januára 2027 používať modely Gemini 4 aj v nástrojoch iných firiem, napríklad v Amp, Hermes Agent či OpenClaw. Dostanú na to osobitný mesačný limit, ktorý neuberá z limitov v aplikácii Gemini ani v Antigravity.",
+      "Pilot platí len pre osobné účty na gmail.com, nie pre firemné. Google tým po prvý raz púšťa svoje predplatné do nástrojov tretích strán, podobne ako to už robia OpenAI a Anthropic."
+     ],
+     "whyItMatters": "Pre ľudí, ktorí platia viac predplatných, je to krok k tomu, aby si mohli vybrať obľúbený nástroj a v ňom použiť model, za ktorý už platia.",
+     "links": [
+      {
+       "label": "Dokumentácia Google AI Studio",
+       "href": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
+      }
+     ]
+    },
+    {
+     "id": "workspace-gemini-agent",
+     "title": "Gmail, Dokumenty a Tabuľky dostali Gemini agenta a malých špecializovaných pomocníkov",
+     "dateText": "streda 9. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Pre firemné Workspace"
+      }
+     ],
+     "body": [
+      "Google spustil vo Workspace agenta postaveného na Gemini 4 Neon. Dostane cieľ, napríklad pripraviť podklady na poradu, a sám spraví viac krokov naprieč Gmailom, Dokumentmi aj Tabuľkami.",
+      "Pribudli aj takzvané minis, teda menší osobní alebo tímoví asistenti na konkrétnu činnosť. Novinka sa zavádza celosvetovo pre firemných zákazníkov."
+     ],
+     "whyItMatters": "Kancelársku prácu teraz Google, Anthropic s Claude Cowork aj OpenAI s Dots naraz automatizujú agentmi. Pre firmy to znamená, že AI prestáva byť len chat a začína robiť celé úlohy.",
+     "links": [
+      {
+       "label": "Blog Google Workspace",
+       "href": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+      }
+     ]
+    },
+    {
+     "id": "codex-claude-code-updates",
+     "title": "Nové verzie Codex a Claude Code: úlohy v cloude zo skriptu a oprava synchronizácie skills",
+     "dateText": "streda 9. decembra",
+     "tags": [],
+     "body": [
+      "Codex 0.175.0 je prvá nová stabilná verzia od 0.174.0. Príkazom codex exec --cloud sa dajú úlohy v cloude spúšťať zo skriptov, napríklad pri automatických testoch, a /diff ukáže zmeny v celom pracovnom priečinku.",
+      "Claude Code 2.1.341 opravuje synchronizáciu pluginov a skills pri vypnutej telemetrii, opakované prihlasovanie k vzdialeným [[MCP|mcp]] serverom aj súbežný beh naplánovaných úloh. Pozor na jednu zmenu v Claude: zápisové nástroje konektora Microsoft 365 sa od stredy postupne zapínajú tam, kde bol konektor pridaný pred 9. novembrom, zatiaľ s pravidlom pýtať sa vždy."
+     ],
+     "whyItMatters": "Ak ti v Claude Code nesedeli skills medzi zariadeniami a máš vypnutú telemetriu, táto verzia to má riešiť.",
+     "terms": [
+      {
+       "key": "mcp",
+       "term": "MCP",
+       "explain": "Otvorený štandard, cez ktorý sa AI asistenti pripájajú k iným aplikáciám a dátam, napríklad ku kalendáru alebo GitHubu."
+      }
+     ],
+     "links": [
+      {
+       "label": "Codex na GitHube",
+       "href": "https://github.com/openai/codex/releases"
+      },
+      {
+       "label": "Zmeny v Claude Code",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+      },
+      {
+       "label": "Novinky Claude",
+       "href": "https://claude.com/changelog"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech v skratke",
+   "kicker": "Čo sa deje okolo",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "nvidia-10q",
+     "title": "Nvidia napokon podala oneskorenú štvrťročnú správu a Huangovi znížila plat na dolár ročne",
+     "dateText": "streda 9. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Burza"
+      }
+     ],
+     "body": [
+      "Nvidia v stredu 9. decembra podala americkému dozoru [[10-Q|10q]], ktorú pred piatimi dňami odložila pre slabiny vo finančných kontrolách. Akcia v bežnom obchodovaní stúpla o 2,3 percenta a po zatvorení burzy ešte o 1,6 percenta.",
+      "V samostatnom podaní firma oznámila, že Jensen Huang bude do budúceho fiškálneho roka 2028 brať plat jeden dolár ročne a prišiel o nevyplatené akcie za približne 189 miliónov dolárov. Podľa správ na X správa obsahuje aj záruky do 9,5 miliardy dolárov pre menších prevádzkovateľov AI cloudov, to sme v dokumente neoverili."
+     ],
+     "whyItMatters": "Hrozilo, že bez správy by mala Nvidia problémy s burzou a pri získavaní peňazí. To riziko teraz ustúpilo, kauza okolo Huanga a vývozu čipov však pokračuje.",
+     "terms": [
+      {
+       "key": "10q",
+       "term": "10-Q",
+       "explain": "Povinná štvrťročná finančná správa, ktorú americké firmy na burze podávajú úradu SEC. Neskoré podanie je pre investorov varovný signál."
+      }
+     ],
+     "links": [
+      {
+       "label": "Podanie na SEC",
+       "href": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000101-index.htm"
+      },
+      {
+       "label": "Reuters (cez Investing.com)",
+       "href": "https://www.investing.com/news/stock-market-news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay-5077739"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "GPT-6.3 Astra: znova len únik z testovacích verzií Codexu, OpenAI nič neoznámilo.",
+  "Fámy o hľadaní náhrady za Altmana: len špekulácie bez faktu.",
+  "CIA a zdieľanie informácií o čínskej AI s americkými firmami: zatiaľ len správy na X, bez oficiálneho zdroja.",
+  "MiniMax Code: je otvorený už od septembra, nie je to novinka.",
+  "Financovanie Exa a Concept, žaloba NYT na SpaceX: bez priameho dopadu na používanie AI."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny zo štvrtka 10. decembra okolo 6:20 Europe/Bratislava (Coinbase, Kraken, alternative.me); zmena je oproti včerajšiemu digestu. Akcie podľa záverečných cien zo stredy 9. decembra (CBC Globe, BreakingNow, RTTNews), percentá sú zmena za stredu. Futures podľa CNBC okolo 4:30 Europe/Bratislava.",
+  "summary": "[[Fed|fed]] v stredu podľa očakávaní zvýšil základnú sadzbu o štvrť percentuálneho bodu na 4 až 4,25 percenta a naznačil ešte aspoň dve zvýšenia v roku 2027, čo trh vyhodnotil ako [[jastrabí|hawkish]] signál. Indexy sa po rozhodnutí hádzali hore-dole a skončili takmer bez zmeny: Nasdaq +0,16 percenta na 24 063 bodov, S&P 500 na 7 258 bodov. Čipy rástli, Micron o 11 percent, AMD o 4,5 a Nvidia o 2,3 percenta po podaní správy, naopak Microsoft stratil takmer 4 a Tesla 4,3 percenta. Večer Broadcom prekonal odhady a zvýšil výhľad pre AI čipy, Adobe aj napriek dobrým číslam padal, lebo sklamal výhľadom na budúci rok. V noci sa nálada zhoršila: [[futures|futures]] na Nasdaq sú asi o 1 percento nižšie a dnes o 14:30 nášho času vyjde americká [[inflácia CPI|cpi]]. Celkový trend zostáva [[medvedí|bearish]].",
+  "btc": {
+   "priceUsd": 48750,
+   "priceEur": 44810,
+   "changePct": 2.72,
+   "changePctEur": 2.53,
+   "low24h": 47413,
+   "high24h": 51078,
+   "mood": "bearish",
+   "moodLabel": "Odraz po Fede, stále extrémny strach",
+   "comment": "Bitcoin stojí na približne 48 750 dolároch, teda okolo 44 800 eur, čo je o 2,7 percenta viac ako včera ráno. Za posledných 24 hodín sa však hýbal výrazne: vystrelil až nad 51 000 dolárov, keď po rozhodnutí Fedu klesli výnosy amerických dlhopisov, no rast neudržal a vrátil sa pod 49 000. To, že nad 51 000 dolármi prevážili predajcovia, je pre krátkodobý výhľad skôr varovanie. [[Index strachu a chamtivosti|fng]] ostáva na 5 bodoch, teda na úrovni extrémneho strachu. Ethereum je na približne 1 480 dolároch, asi o 4 percentá vyššie ako včera ráno. Dnešná inflácia môže pohyb ďalej zosilniť oboma smermi.",
+   "links": [
+    {
+     "label": "Coinbase",
+     "href": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+     "label": "Kraken",
+     "href": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://api.alternative.me/fng/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 132.82,
+    "changePct": 2.28,
+    "comment": "Rast po podaní oneskorenej správy, po zatvorení burzy ešte asi +1,6 percenta. Od októbrového vrcholu Nasdaqu je však nižšie o viac ako 40 percent."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 437.85,
+    "changePct": 4.51,
+    "comment": "Čipy boli v stredu najsilnejšou časťou trhu."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 739.08,
+    "changePct": 11.11,
+    "comment": "Výrobca pamätí pre AI servery bol hviezdou dňa."
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 316.37,
+    "changePct": 1.39,
+    "comment": "Po výsledkoch stúpol po zatvorení burzy asi o 4,3 percenta na 329,85 dolára."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 457.89,
+    "changePct": -3.98,
+    "comment": "Vymazal celý utorňajší zisk, investori sa opäť presúvali zo softvéru do čipov."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 282.54,
+    "changePct": -0.71,
+    "comment": "Mierny pokles v deň spustenia Gemini agenta vo Workspace."
+   },
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 118.47,
+    "changePct": 1.43,
+    "comment": "Druhý deň mierneho rastu po pondelňajšom páde."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 349.02,
+    "changePct": -4.3,
+    "comment": "Pokračuje v poklese po ukončení rokovaní so SpaceX o zlúčení."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "CBC Globe: záverečné ceny",
+    "href": "https://cbcglobe.com/en/articles/2026/12/09/micron-surges-11-11-as-nvidia-and-amd-rise-semiconducters-sh-0f6d48a4"
+   },
+   {
+    "label": "RTTNews: ako skončili indexy",
+    "href": "https://www.rttnews.com/3721909/u-s-stocks-close-little-changed-following-post-fed-volatility.aspx"
+   },
+   {
+    "label": "Vyhlásenie Fedu",
+    "href": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   {
+    "label": "CNBC: futures v noci",
+    "href": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+   },
+   {
+    "label": "Investing.com: Adobe",
+    "href": "https://www.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5077409"
+   }
+  ],
+  "gem": {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "close": 316.37,
+   "changePct": 1.39,
+   "why": "Broadcom navrhuje AI čipy na mieru pre veľkých vývojárov modelov a sieťové prvky do dátových centier. Za posledný štvrťrok mal tržby 35,4 miliardy dolárov, takmer dvakrát viac ako pred rokom, z toho AI čipy 22,3 miliardy, čo je nárast o 245 percent. Výhľad AI tržieb na fiškálny rok 2027 zvýšil zo 115 na 125 miliárd dolárov, zvýšil dividendu a schválil spätný odkup akcií až za 20 miliárd. Na rozdiel od Nvidie nemá teraz problémy s vedením ani s podaním správ.",
+   "risks": "Riziká: ďalšie zvyšovanie sadzieb v roku 2027 tlačí na drahé technologické akcie, väčšinu AI tržieb tvorí niekoľko veľkých zákazníkov a nočné futures na Nasdaq sú v mínuse, takže ranný rast po výsledkoch nemusí vydržať.",
+   "links": [
+    {
+     "label": "Investing.com: výsledky Broadcomu",
+     "href": "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811"
+    }
+   ],
+   "disclaimer": "Toto nie je investičná rada."
+  },
+  "terms": [
+   {
+    "key": "fed",
+    "term": "Fed",
+    "explain": "Americká centrálna banka. Určuje základné úrokové sadzby; keď ich zvyšuje, požičiavanie zdražie a rizikové aktíva ako technologické akcie či bitcoin to zvyčajne oslabuje."
+   },
+   {
+    "key": "hawkish",
+    "term": "Jastrabí (hawkish) postoj",
+    "explain": "Centrálna banka dáva najavo, že je pripravená držať sadzby vysoko alebo ich ďalej zvyšovať, aby skrotila infláciu. Opakom je holubičí postoj."
+   },
+   {
+    "key": "futures",
+    "term": "Futures",
+    "explain": "Zmluvy na budúcu hodnotu indexu, ktoré sa obchodujú aj mimo bežných hodín burzy. Ráno naznačujú, ako sa trh asi otvorí."
+   },
+   {
+    "key": "cpi",
+    "term": "Inflácia CPI",
+    "explain": "Index spotrebiteľských cien, teda o koľko zdraželi bežné veci ako jedlo, bývanie či benzín. Vyššie číslo než čakané zvyčajne znamená tlak na ďalšie zvyšovanie sadzieb."
+   },
+   {
+    "key": "bearish",
+    "term": "Medvedí trend (bearish)",
+    "explain": "Obdobie, keď ceny dlhodobo klesajú a investori sú pesimistickí. Opak je býčí trend (bullish)."
+   },
+   {
+    "key": "fng",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré z cien, objemov a nálady na internete odhaduje, či na kryptotrhu prevláda strach (nízko) alebo chamtivosť (vysoko)."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-10.json",
+  "note": "Prvá päťka jazykových modelov sa nezmenila: vedie Claude Fable 5.2 so 64,8 bodu pred GPT-6.2 Astra (62,2) a Gemini 4 Neon (61,5). Jediná zmena je v aréne obrázkov na piatom mieste, kde GPT Image 2.5 Flare od OpenAI tesne predbehol Microsoft MAI-Image-2.7, rozdiel je len približne 5 bodov Elo, teda takmer remíza. Midjourney V9 a FLUX 3.1 Video v arénach ešte nie sú, hlasovanie ľudí potrebuje pár dní."
+ }
+}
