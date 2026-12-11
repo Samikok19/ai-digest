@@ -11,6 +11,24 @@
   "Americká inflácia za november bola 3,7 percenta a trh sa zľakol ďalších zvýšení sadzieb: Nasdaq klesol o 3 percentá, Nvidia o 5,5 a AMD o 6,9 percenta, jediný Broadcom rástol.",
   "Bitcoin klesol na približne 46 700 dolárov, asi o 4 percentá menej ako včera ráno, a index strachu ostáva na 5 bodoch."
  ],
+ "weekHighlights": [
+  {
+   "date": "sobota 5. decembra",
+   "text": "Anthropic a OpenAI spoločne priznali, že ich ešte nevydané modely našli slabiny v matematike, na ktorej stojí šifrovanie internetu. Okamžitá hrozba to podľa nich nie je, no vlastné systémy chcú na novú kryptografiu previesť už do prvého polroka 2027."
+  },
+  {
+   "date": "piatok 4. decembra až streda 9. decembra",
+   "text": "Nvidia nestihla povinnú štvrťročnú správu pre úrady a priznala zlyhania svojho vedenia, v stredu 9. decembra ju napokon podala. Jej šéf Jensen Huang bude do fiškálneho roka 2028 brať plat jeden dolár ročne a vyšetrovanie okolo neho pokračuje."
+  },
+  {
+   "date": "streda 9. a štvrtok 10. decembra",
+   "text": "Fed zvýšil základnú sadzbu na 4 až 4,25 percenta a naznačil ešte aspoň dve zvýšenia v roku 2027. Vo štvrtok prišla americká inflácia za november na úrovni 3,7 percenta: Nasdaq stratil 3 percentá a Nvidia 5,5 percenta."
+  },
+  {
+   "date": "piatok 4. decembra až dnes",
+   "text": "Bitcoin zažil prudký prepad: v sobotu ráno stál okolo 43 800 dolárov a za týždeň stratil asi 26 percent, v sobotu sa krátko dostal až k 41 tisícom. Potom sa odrazil, dnes je okolo 46 700 dolárov a index strachu ostáva na 5 bodoch, teda v pásme extrémneho strachu."
+  }
+ ],
  "leadId": "claude-duet",
  "sections": [
   {

@@ -283,6 +283,38 @@
       uniq.map(function (t) { return '<div class="gloss__item" id="g-' + esc(t.key) + '"><dt>' + esc(t.term) + "</dt><dd>" + esc(t.explain) + "</dd></div>"; }).join("") + "</dl></section>";
   }
 
+  /* ---------- hlavné za posledné dni (voliteľné weekHighlights) ---------- */
+  /* Položka môže byť reťazec alebo objekt {"date": "...", "text": "..."}.
+     Chýbajúce, prázdne alebo nesprávne pole sa jednoducho nezobrazí (staršie dni). */
+  function weekItems(raw) {
+    if (!raw) return [];
+    var list = Array.isArray(raw) ? raw : Array.isArray(raw.items) ? raw.items : [];
+    return list.map(function (x) {
+      if (x == null) return null;
+      if (typeof x === "string") return x.trim() ? { date: "", text: x.trim() } : null;
+      if (typeof x === "object") {
+        var text = x.text || x.title || x.summary || "";
+        if (!String(text).trim()) return null;
+        return { date: String(x.date || x.dateText || x.when || "").trim(), text: String(text).trim() };
+      }
+      return null;
+    }).filter(Boolean);
+  }
+  function weekHighlights(day) {
+    var items = weekItems(day.weekHighlights);
+    if (!items.length) return "";
+    var note = (!Array.isArray(day.weekHighlights) && day.weekHighlights && day.weekHighlights.note) || "Najdôležitejšie správy zhruba za posledný týždeň, aby ti nič neušlo, aj keď si niektorý deň preskočil.";
+    return '<section class="week" id="sec-week" aria-labelledby="week-title">' +
+      '<div class="week__head"><p class="week__kicker">' + icon("spark") + 'Prehľad</p>' +
+      '<h2 class="week__title" id="week-title">Hlavné za posledné dni</h2>' +
+      '<p class="week__note">' + esc(note) + "</p></div>" +
+      '<ol class="week__list">' + items.map(function (it, i) {
+        return '<li class="week__item"><span class="week__num" aria-hidden="true">' + (i + 1) + "</span>" +
+          '<div class="week__body">' + (it.date ? '<span class="week__date">' + esc(it.date) + "</span>" : "") +
+          '<p class="week__text">' + rich(it.text) + "</p></div></li>";
+      }).join("") + "</ol></section>";
+  }
+
   /* ---------- celý deň ---------- */
   function renderDay(day, snap, snapErr) {
     TERMS = {};
@@ -296,6 +328,7 @@
     (day.sections || []).forEach(function (s) { (s.items || []).forEach(function (it) { if (it.id === day.leadId) { lead = it; leadSec = s; } }); });
 
     var h = "";
+    h += weekHighlights(day);
     h += '<section class="intro"><div class="intro__text"><p class="intro__date">' + esc(day.label) + "</p>" +
       (day.greeting ? '<h1 class="intro__greet">' + esc(day.greeting) + "</h1>" : "") + '<p class="intro__lede">' + rich(day.intro || "") + "</p></div>" +
       (day.highlights && day.highlights.length ? '<div class="intro__box"><h2>Dnes v skratke</h2><ul>' + day.highlights.map(function (x) { return "<li>" + rich(x) + "</li>"; }).join("") + "</ul></div>" : "") + "</section>";
@@ -311,6 +344,7 @@
     var nav = document.getElementById("jump-nav");
     if (!nav) return;
     var items = (day.sections || []).map(function (s) { return '<a href="#sec-' + esc(s.id) + '">' + esc(s.title) + "</a>"; });
+    if (weekItems(day.weekHighlights).length) items.unshift('<a href="#sec-week">Hlavné za posledné dni</a>');
     items.push('<a href="#sec-finance">Financie</a>', '<a href="#sec-bench">Benchmarky</a>', '<a href="#sec-gloss">Slovníček</a>');
     nav.innerHTML = '<div class="jump__inner">' + items.join("") + "</div>";
   }

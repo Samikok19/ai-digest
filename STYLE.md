@@ -40,10 +40,25 @@ Staršie dni cez dropdown „Vydanie“ (`?d=YYYY-MM-DD`).
 3. Skopíruj predošlý `data/days/<včera>.json` ako šablónu a prepíš obsah (schéma nižšie).
    - `benchmarks.snapshot` = `"data/benchmarks-<dnes>.json"`.
    - `benchmarks.note` = 1–3 vety po ľudsky o tom, čo je v rebríčku nové (z výstupu skriptu: `changes.items`, `changes.recentReleases`). Ak sa nič nezmenilo, `note` vynechaj – sekcia sa sama zbalí.
+   - `weekHighlights` = kĺzavý prehľad „Hlavné za posledné dni“ (zobrazí sa hore na stránke a v rannej správe). **Nadväzuj na `weekHighlights` z predošlého dňa**: prevezmi body, ktoré sú stále dôležité, doplň nové veľké správy, a vyhoď tie, ktoré sú staršie ako zhruba 7 dní alebo už prekonané (napr. očakávaná udalosť, ktorá medzitým nastala – vtedy bod prepíš na výsledok). Drž **3–4 body**, len skutočne najväčšie udalosti, každý 1–2 krátke ľudské vety s dátumom slovami. Fakty ber len z vydaní `data/days/*.json` za posledných 7 dní a z dnešného briefu. Ak predošlý deň `weekHighlights` nemá, zostav ho z vydaní za posledných 7 dní.
 4. `python3 scripts/update_days.py` (zmaže dni staršie ako 7 najnovších, prepíše index.json).
 5. Kontrola: `node --check app.js` + `python3 -m json.tool data/days/<dnes>.json > /dev/null`; ideálne otvoriť lokálne `python3 -m http.server`.
 6. `git add -A && git commit -m "Digest YYYY-MM-DD" && git push origin master`; po ~1 min overiť, že stránka vráti 200 a v `data/days/index.json` je nový deň.
-7. Samuelovi **jedna správa**: link + voliteľne 3–5 bodov (rovnaké ako `highlights`). Nič iné.
+7. Samuelovi **jedna správa** (formát nižšie). Nič iné – žiadne statusy ani pozdravy.
+
+   Samuel celé HTML otvára len zriedka a číta hlavne správu v chate, preto je správa obsažnejšia a má hore kĺzavý prehľad:
+
+   ```
+   [Dnešný AI Digest (deň dátum)](https://samikok19.github.io/ai-digest/?d=YYYY-MM-DD)
+
+   **Hlavné za posledné dni**
+   - 3–4 kĺzavé body = `weekHighlights` (každý 1–2 vety, s dátumom slovami)
+
+   **Dnes**
+   - 5–6 bodov, každý 2–3 krátke ľudské vety (AI, nástroje, tech, financie)
+   ```
+
+   Body „Dnes“ vychádzajú z `highlights` a dnešných správ, ale sú dlhšie: čo sa stalo, čo to znamená a dôležité číslo. Odborné pojmy vysvetli, citlivé tvrdenia prisúď („podľa firmy“, „podľa správ“). Časy uvádzaj ako SEČ.
 
 ## 4. Schéma dňa (`data/days/YYYY-MM-DD.json`)
 
@@ -54,7 +69,11 @@ Staršie dni cez dropdown „Vydanie“ (`?d=YYYY-MM-DD`).
   "shortLabel": "St 7. 10.",
   "greeting": "Dobré ráno, Samuel.",
   "intro": "2–3 vety: čo je dnes hlavné, ľudsky.",
-  "highlights": ["3–5 krátkych bodov = to isté, čo ide do rannej správy"],
+  "highlights": ["3–5 krátkych bodov dňa (základ pre časť „Dnes“ v rannej správe)"],
+  "weekHighlights": [                          // voliteľné; kĺzavý prehľad 3–4 najväčších správ za ~7 dní, hore na stránke
+    {"date": "sobota 5. decembra", "text": "1–2 krátke ľudské vety o veľkej správe."},
+    "…prípadne aj ako obyčajný reťazec bez dátumu"
+  ],                                           // staršie dni bez tohto poľa fungujú ďalej, blok sa jednoducho nezobrazí
   "leadId": "mistral-large-4",               // id položky, ktorá bude veľká hore
   "sections": [
     { "id": "llm", "title": "Jazykové modely", "kicker": "Chatboty a „mozgy“ AI", "icon": "brain",
