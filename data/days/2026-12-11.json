@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-11",
+ "label": "Piatok 11. decembra 2026",
+ "shortLabel": "Pi 11. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Anthropic pustil medzi ľudí Clauda Duet, agenta, ktorý sám sleduje e-mail a kalendár a preberá úlohy, na Slovensku však zatiaľ nie je dostupný. Google vydal lacnejší a presnejší prepis reči a Zyphra dala zadarmo malý model, ktorý píše až 2,1-krát rýchlejšie. Na burze bol štvrtok nepríjemný: inflácia sklamala, Nvidia stratila viac ako 5 percent a Nasdaq klesol o 3 percentá.",
+ "highlights": [
+  "Claude Duet vyšiel zo skúšobnej prevádzky bez čakacej listiny: sám kontroluje e-mail, kalendár a ďalšie nástroje, ale v Európskom hospodárskom priestore, Británii a Švajčiarsku zatiaľ nie je.",
+  "Google vydal Gemini Transcribe 1 a Transcribe Live 1 na prepis reči: sú presnejšie a o 37 percent lacnejšie ako predchodca, zvládnu nahrávku až do 8 hodín.",
+  "Zyphra dala zadarmo na stiahnutie malý model ZAYA1.5-8B-Diffusion, ktorý vďaka difúzii píše až 2,1-krát rýchlejšie bez straty kvality.",
+  "Americká inflácia za november bola 3,7 percenta a trh sa zľakol ďalších zvýšení sadzieb: Nasdaq klesol o 3 percentá, Nvidia o 5,5 a AMD o 6,9 percenta, jediný Broadcom rástol.",
+  "Bitcoin klesol na približne 46 700 dolárov, asi o 4 percentá menej ako včera ráno, a index strachu ostáva na 5 bodoch."
+ ],
+ "leadId": "claude-duet",
+ "sections": [
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "AI, ktorá robí prácu za vás",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "claude-duet",
+     "title": "Claude Duet vyšiel zo skúšobnej prevádzky: sám sleduje e-mail a kalendár a preberá úlohy, na Slovensku však zatiaľ nie",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Pro, Max, Ultra a Team"
+      }
+     ],
+     "body": [
+      "Anthropic vo štvrtok 10. decembra ukončil skúšobnú prevádzku Clauda Duet a otvoril ho bez čakacej listiny. Ide o [[proaktívneho agenta|proaktivny]]: sám pravidelne kontroluje pripojený e-mail, kalendár a ďalšie nástroje a preberá úlohy, namiesto toho, aby čakal, kým mu niečo napíšete.",
+      "Funguje na iPhone, Androide, Macu aj na webe pre predplatné Pro, Max, Ultra a Team, pričom na tímových plánoch sa zapne vo štvrtok 17. decembra. Dôležité pre nás je, že zatiaľ nie je dostupný v Európskom hospodárskom priestore, vo Veľkej Británii a vo Švajčiarsku, takže na Slovensku ho zatiaľ nezapnete.",
+      "Pred dôležitými krokmi, ako je odoslanie e-mailu alebo nákup, by sa mal Duet najprv opýtať. Anthropic však priznáva, že to nerobí vždy, napríklad pri úlohe, ktorá bola naplánovaná vopred."
+     ],
+     "whyItMatters": "Anthropic tak má vlastného stále zapnutého osobného agenta, podobne ako OpenAI so svojimi Dots. Pre nás je najzaujímavejšie sledovať, kedy ho pustí aj do Európy, kde platia prísnejšie pravidlá ochrany súkromia.",
+     "terms": [
+      {
+       "key": "proaktivny",
+       "term": "Proaktívny agent",
+       "explain": "AI pomocník, ktorý nečaká na vašu otázku, ale sám sleduje vaše nástroje a navrhuje alebo robí ďalšie kroky, napríklad pripraví odpoveď na e-mail alebo presunie stretnutie."
+      }
+     ],
+     "links": [
+      {
+       "label": "Novinky Claude: Claude Duet",
+       "href": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+      }
+     ]
+    },
+    {
+     "id": "dexter-1",
+     "title": "Drobný otvorený model Dexter-1 ovláda počítač namiesto vás a slúži ako „ruky“ pre väčšiu AI",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy, Apache 2.0"
+      }
+     ],
+     "keyFact": {
+      "value": "800 miliónov",
+      "label": "parametrov, teda veľmi malý model"
+     },
+     "body": [
+      "Steelman Labs zverejnil pod voľnou licenciou [[Apache 2.0|apache]] model Dexter-1 s približne 800 miliónmi [[parametrov|parametre]]. Dostane krátku inštrukciu, napríklad „klikni na Apply“, obrazovku sleduje ako video a sám pohybuje kurzorom a kliká.",
+      "Je myslený ako [[model na ovládanie počítača|vla]], teda „ruky“ pre väčší jazykový model, ktorý plánuje, čo treba urobiť. Podľa autorov je na ťažkom teste HardBench kombinácia GPT-6.2 Sol a Dexter-1 prvá s úspešnosťou 92,1 percenta za 0,80 dolára a 120 sekúnd na úlohu, tesne pred Claude Code s modelom Fable 5.2 (92,0 percenta, 1,24 dolára a 378 sekúnd). Výsledky sú zatiaľ len od autorov.",
+      "Na Macu s čipom Apple trvá jeden krok najmenej 700 milisekúnd a kvalita podľa autorov klesá."
+     ],
+     "whyItMatters": "Ak sa výsledky potvrdia, agenti, ktorí klikajú v prehliadači a na ploche, by mohli byť lacnejší a rýchlejší, a časť práce by bežala priamo na vašom počítači.",
+     "terms": [
+      {
+       "key": "apache",
+       "term": "Apache 2.0",
+       "explain": "Voľná licencia: model možno používať, upravovať aj predávať v produktoch, aj komerčne, stačí zachovať informáciu o autoroch."
+      },
+      {
+       "key": "parametre",
+       "term": "Parametre",
+       "explain": "Čísla, ktoré sa model naučil počas tréningu. Viac parametrov zvyčajne znamená schopnejší, ale aj väčší a pomalší model."
+      },
+      {
+       "key": "vla",
+       "term": "Model na ovládanie počítača (vision-language-action)",
+       "explain": "Model, ktorý vidí obrazovku, rozumie krátkemu pokynu a sám vykoná akciu, napríklad kliknutie alebo napísanie textu."
+      }
+     ],
+     "links": [
+      {
+       "label": "Dexter-1 na Hugging Face",
+       "href": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+      }
+     ]
+    },
+    {
+     "id": "codex-claude-code",
+     "title": "Nové verzie Codex a Claude Code: schvaľovanie sa vracia k vám a npm na staršom Node inštaloval pol roka starú verziu",
+     "dateText": "štvrtok 10. decembra a piatok 11. decembra",
+     "tags": [],
+     "body": [
+      "OpenAI vydal stabilné verzie Codex 0.176.0 a 0.177.0. V prvej z nich idú žiadosti o schválenie akcie predvolene priamo vám, automatickú kontrolu si treba zapnúť zvlášť, čo môže zmeniť správanie pri automatických behoch bez dozoru. Pribudla aj obnova archivovaných chatov, vloženie viacerých obrázkov naraz a vyhľadávanie nainštalovaných pluginov ChatGPT.",
+      "Claude Code 2.1.345 vie klávesom obnoviť zlyhaný alebo zastavený pracovný postup a upozorní, že rýchly režim čerpá platený kredit. Opravil aj chybu, pri ktorej inštalácia cez npm na starších verziách Node.js 18 a 20 nainštalovala starú verziu z júna.",
+      "Novinkou je aj to, že správy, ktoré bezpečnostné filtre označia ako kryptoanalýzu, Claude Code automaticky prepne na starší model, čo súvisí so sprísnením pravidiel používania z utorka 8. decembra."
+     ],
+     "whyItMatters": "Ak si Claude Code inštaluješ cez npm na staršom Node, mohol si mať pol roka starú verziu bez toho, aby si o tom vedel. Oplatí sa skontrolovať číslo verzie.",
+     "links": [
+      {
+       "label": "Codex na GitHube",
+       "href": "https://github.com/openai/codex/releases"
+      },
+      {
+       "label": "Zmeny v Claude Code",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+      }
+     ]
+    },
+    {
+     "id": "chrome-skills",
+     "title": "Gemini v Chrome dostal skills, ktoré si môžete vytvoriť aj obyčajným chatom",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Otvorený formát SKILL.md"
+      }
+     ],
+     "body": [
+      "Google rozšíril [[skills|skills]] v prehliadači Chrome. Môžu teraz obsahovať referenčné súbory, dajú sa vytvoriť priamo rozhovorom s Gemini a Gemini ich potom použije automaticky, keď sa hodia.",
+      "Skills sa dajú importovať a stiahnuť v otvorenom formáte SKILL.md a pred uložením ich služba VirusTotal skontroluje, či neobsahujú skryté pokyny pre AI alebo škodlivý kód. Novinka prichádza postupne do Chrome na počítači."
+     ],
+     "whyItMatters": "Skills, teda uložené postupy pre AI, sa tak šíria z programátorských nástrojov do bežného prehliadača, kde ich môžu používať aj ľudia, ktorí neprogramujú.",
+     "terms": [
+      {
+       "key": "skills",
+       "term": "Skills",
+       "explain": "Uložené návody a postupy, ktoré AI asistent načíta, keď rieši určitý typ úlohy, aby ju robil vždy rovnako a správne."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Google: skills v Chrome",
+       "href": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+      }
+     ]
+    },
+    {
+     "id": "agent-memory-infra",
+     "title": "AWS a Cloudflare pridali agentom spoločnú pamäť a vlastné úložisko",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "AWS: otvorený kód, Apache 2.0"
+      }
+     ],
+     "body": [
+      "AWS zverejnil NeptuneMemory, otvorený server [[MCP|mcp]], ktorý ukladá dlhodobú pamäť agentov do grafovej databázy Neptune: rozhodnutia aj s odôvodnením, pravidlá a postupy. Funguje s Claude Code, Codexom, Cursorom aj Kiro a podľa interného testu AWS potrebuje až 80-krát menej textu v kontexte ako pamäť v bežných súboroch. Vyžaduje však účet na AWS a niekoľko jeho služieb.",
+      "Cloudflare zas sprístupnil svoje Git úložisko pre agentov Artifacts aj v bezplatnom pláne: 1 000 operácií denne, 100 megabajtov spolu a až 1 000 repozitárov."
+     ],
+     "whyItMatters": "Agenti si tak môžu pamätať, čo už rozhodli, a ukladať výsledky práce aj naprieč rôznymi nástrojmi, hoci pri AWS je to viazané na platený cloud.",
+     "terms": [
+      {
+       "key": "mcp",
+       "term": "MCP",
+       "explain": "Otvorený štandard, cez ktorý sa AI asistenti pripájajú k iným aplikáciám a dátam, napríklad ku kalendáru alebo GitHubu."
+      }
+     ],
+     "links": [
+      {
+       "label": "NeptuneMemory na GitHube",
+       "href": "https://github.com/aws/neptune-memory"
+      },
+      {
+       "label": "Novinky Cloudflare",
+       "href": "https://developers.cloudflare.com/changelog/post/2026-12-10-artifacts-ga/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "zaya-diffusion",
+     "title": "Zyphra dala zadarmo malý otvorený model, ktorý vďaka difúzii píše až 2,1-krát rýchlejšie",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy, Apache 2.0"
+      }
+     ],
+     "keyFact": {
+      "value": "2,1×",
+      "label": "rýchlejšie písanie bez straty kvality, tvrdí Zyphra"
+     },
+     "body": [
+      "Americká Zyphra zverejnila pod licenciou Apache 2.0 model ZAYA1.5-8B-Diffusion. Má 8,8 miliardy parametrov, no pri práci používa naraz len 1,3 miliardy, lebo je to [[MoE|moe]], takže je malý a nenáročný.",
+      "Bežný jazykový model píše slovo po slove. Tento model najprv [[difúziou|difuzia]] naraz navrhne celý blok slov a v tom istom kroku ho skontroluje bežným spôsobom, takže výsledok má rovnakú kvalitu, len vznikne rýchlejšie.",
+      "Podľa Zyphry vyrieši 61,1 percenta úloh v teste programovania SWE-bench Verified a v priemere 16 testov je na úrovni modelu Nemotron 3.5 Lightning, hoci je menej ako tretinový. Program vLLM ho podporuje od prvého dňa, a to aj na kartách AMD."
+     ],
+     "whyItMatters": "Rýchly a malý model sa hodí na množstvo drobných úloh, ktoré si agenti rozdeľujú medzi pomocníkov, a dá sa spustiť aj na vlastnom serveri. Zaujímavé je aj to, že difúzia textu sa stáva samostatným smerom.",
+     "terms": [
+      {
+       "key": "moe",
+       "term": "MoE (zmes expertov)",
+       "explain": "Model rozdelený na mnoho menších „expertov“; pri každom slove sa zapne len niekoľko z nich. Celkovo je veľký, ale počíta len malou časťou, preto je rýchlejší a lacnejší."
+      },
+      {
+       "key": "difuzia",
+       "term": "Difúzia pri texte",
+       "explain": "Postup známy z generovania obrázkov: model začne od „šumu“ a postupne ho spresňuje. Pri texte tak môže naraz doplniť viac slov namiesto písania po jednom."
+      }
+     ],
+     "links": [
+      {
+       "label": "Oznámenie Zyphry",
+       "href": "https://zyphra.com/our-work/zaya1.5-8b-diffusion"
+      },
+      {
+       "label": "Blog vLLM",
+       "href": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion"
+      }
+     ]
+    },
+    {
+     "id": "gemini-transcribe",
+     "title": "Google vydal presnejší prepis reči Gemini Transcribe 1, ktorý je o 37 percent lacnejší",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Lacnejší prepis"
+      }
+     ],
+     "keyFact": {
+      "value": "8 hodín",
+      "label": "najdlhšia nahrávka, ktorú spracuje naraz"
+     },
+     "body": [
+      "Google predstavil dva nové modely na [[prevod reči na text|stt]]. Gemini Transcribe 1 spracuje nahrávky až do 8 hodín, pridá časové značky ku každému slovu a pri nahrávkach do 15 minút rozlíši až 8 hovoriacich.",
+      "Gemini Transcribe Live 1 je určený na priebežný prepis počas hovoru, napríklad pre hlasových agentov a telefonáty, a zvláda 88 jazykov. Podľa Googlu je v priebežnom prepise prvý v rebríčku Voice Arena. Oba modely prijmú až 1 000 vlastných odborných výrazov, aby správne zapísali mená a termíny.",
+      "Sú priamou náhradou za predchádzajúce modely Gemini 3.5 Transcribe. Cena je 1,25 dolára za milión jednotiek zvukového vstupu a 7,50 dolára za milión jednotiek textového výstupu, čo vychádza približne na 0,0032 dolára za minútu."
+     ],
+     "whyItMatters": "Prepis porád, rozhovorov či telefonátov bude lacnejší a presnejší, najmä tam, kde treba rozlíšiť, kto čo povedal.",
+     "terms": [
+      {
+       "key": "stt",
+       "term": "Prevod reči na text (speech-to-text)",
+       "explain": "Technológia, ktorá z nahrávky alebo hovoru spraví písaný text, napríklad prepis porady alebo titulky."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Google: Gemini Transcribe 1",
+       "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      {
+       "label": "Zmeny v Gemini API",
+       "href": "https://aistudio.google.com/docs/changelog"
+      }
+     ]
+    },
+    {
+     "id": "olmo-tpu-flung",
+     "title": "Ai2 ukázal ďalší plne otvorený model Olmo natrénovaný na čipoch Googlu a Black Forest Labs skúša difúzny text",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Plne otvorený model, vyjde začiatkom 2027"
+      }
+     ],
+     "body": [
+      "Výskumný inštitút Ai2 na konferencii NeurIPS ukázal ukážku ďalšieho modelu z rodiny Olmo. Je to MoE so 72,6 miliardy parametrov, z ktorých naraz pracuje 4,1 miliardy, a natrénovali ho na 3 072 čipoch Google TPU za 17,8 dňa.",
+      "Podľa predbežných testov je na úrovni alebo lepší ako Olmo 3 s 32 miliardami parametrov, pričom tréning spotreboval asi o 70 percent menej výpočtového výkonu. Váhy, tréningové dáta aj kód majú vyjsť začiatkom roka 2027.",
+      "Nemecký Black Forest Labs, známy obrázkami FLUX, medzitým zverejnil svoj prvý jazykový model Flung 8B. Píše difúzne, naraz celé bloky textu, no je len na nekomerčný výskum."
+     ],
+     "whyItMatters": "Plne otvorené modely, pri ktorých sú známe aj dáta a postup tréningu, pomáhajú nezávislým výskumníkom pochopiť, ako sa AI učí. Flung je zatiaľ skôr výskumná kuriozita, ale ukazuje, že difúzny text skúšajú viaceré tímy.",
+     "links": [
+      {
+       "label": "Blog Ai2",
+       "href": "https://allenai.org/blog/google-cloud-neurips"
+      },
+      {
+       "label": "Flung 8B na Hugging Face",
+       "href": "https://huggingface.co/black-forest-labs/flung-8b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech v skratke",
+   "kicker": "Čo sa deje okolo",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "meta-vera-rubin",
+     "title": "Meta ako prvá ukázala produkčné čísla nových čipov Nvidia Vera Rubin: až štvornásobný výkon na čip",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [],
+     "body": [
+      "Meta oznámila, že v produkcii už používa prvé celé stojany NVIDIA Vera Rubin NVL72, teda novú generáciu čipov po GB300. Spolu s Nvidiou vyladila nástroje PyTorch a na záťaži podobnej tréningu modelu Muse Spark Open hlási až štvornásobne vyšší výkon na jeden čip oproti počiatočnému stavu na GB300.",
+      "Približne dvojnásobok z toho podľa Mety priniesol samotný softvér, nie nový hardvér."
+     ],
+     "whyItMatters": "Sú to prvé verejné čísla novej generácie čipov od veľkej firmy, ktorá ich reálne používa. Rýchlejší tréning znamená lacnejšie a schopnejšie modely v budúcnosti.",
+     "links": [
+      {
+       "label": "Blog PyTorch: Meta a Nvidia",
+       "href": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/"
+      }
+     ]
+    },
+    {
+     "id": "gemini-api-retire",
+     "title": "Google vypol starší model Gemini Omni 1.1 Flash a 15. decembra vypne aj hudbu v reálnom čase Lyria",
+     "dateText": "štvrtok 10. decembra",
+     "tags": [],
+     "body": [
+      "V Gemini [[API|api-tech]] bol vo štvrtok 10. decembra vyradený model gemini-omni-1.1-flash a požiadavky sa automaticky presmerujú na verziu 1.2 za jej ceny. Služba Lyria RealTime na generovanie hudby v reálnom čase sa vypne v utorok 15. decembra a náhradu v reálnom čase Google neponúka.",
+      "Grok Bot pribudol aj na Apple Watch, kde sa dá s botmi hovoriť hlasom zo zápästia, vyžaduje však watchOS 26 a iPhone."
+     ],
+     "whyItMatters": "Kto má tieto modely zapojené vo vlastnej aplikácii, mal by skontrolovať nastavenia, inak sa môžu zmeniť ceny alebo služba prestane fungovať.",
+     "terms": [
+      {
+       "key": "api-tech",
+       "term": "API",
+       "explain": "Programové rozhranie: spôsob, akým si aplikácie a programátori volajú model priamo zo svojho kódu a platia podľa použitia."
+      }
+     ],
+     "links": [
+      {
+       "label": "Zmeny v Gemini API",
+       "href": "https://aistudio.google.com/docs/changelog"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "GPT-6.3 a Grok 4.8: opäť len úniky a špekulácie, oficiálne nič nevyšlo.",
+  "Claude Approvals: prezentované ako novinka, ale v skúšobnej verzii existuje už od 23. novembra.",
+  "Čínske firmy si podľa správ prenajímajú čipy Nvidia v amerických dátových centrách: len správy z X, bez oficiálneho potvrdenia.",
+  "Výskumné články (zarovnanie Mythos 5.2, Qwen-SVG) a okrajové nástroje: bez praktického dopadu."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny z piatka 11. decembra okolo 6:13 Europe/Bratislava (Coinbase, alternative.me); zmena je oproti včerajšiemu digestu. Akcie podľa záverečných cien zo štvrtka 10. decembra (Yahoo Finance, Watt Street, MarketWatch). Futures podľa Investing.com zo štvrtka 19:43 newyorského času, teda 1:43 v piatok nášho času.",
+  "summary": "Vo štvrtok 10. decembra prišla americká [[inflácia CPI|cpi]] za november na úrovni 3,7 percenta. Je to mierne menej ako v októbri, no trh dúfal, že ochladenie bude výraznejšie, a analytici Bank of America hovoria o stále „lepivej“ inflácii. To posilnilo očakávanie, že [[Fed|fed]] bude v roku 2027 ďalej zvyšovať sadzby. K tomu sa pridali obavy o financovanie AI: britský prevádzkovateľ dátových centier Nscale, do ktorého investovala Nvidia, zastavil stavbu svojho hlavného projektu v Západnej Virgínii pre nedostatok peňazí. Nvidia navyše klesla aj pre pokračujúce vyšetrovanie a ďalšie vypočúvanie Jensena Huanga v Kongrese. Nasdaq stratil 3,03 percenta na 23 334 bodov, čo je jeho najväčší denný pokles od 20. novembra, a S&P 500 klesol o 2,91 percenta na 7 047 bodov. Jediným ziskovým veľkým technologickým menom bol Broadcom po dobrých výsledkoch. V noci [[futures|futures]] na Nasdaq 100 mierne klesali, asi o pol percenta. Trend zostáva [[medvedí|bearish]].",
+  "btc": {
+   "priceUsd": 46705,
+   "priceEur": 43369,
+   "changePct": -4.19,
+   "changePctEur": -3.22,
+   "low24h": 46293,
+   "high24h": 48862,
+   "mood": "bearish",
+   "moodLabel": "Pokles po inflácii, extrémny strach",
+   "comment": "Bitcoin stojí na približne 46 700 dolároch, teda okolo 43 400 eur, čo je o 4,2 percenta menej ako včera ráno. Za posledných 24 hodín sa pohyboval medzi zhruba 46 300 a 48 900 dolármi, pričom najvyššie bol ešte pred zverejnením americkej inflácie. Silnejší dolár a obavy z ďalšieho zvyšovania sadzieb tlačia na rizikové aktíva a bitcoin nie je výnimkou. [[Index strachu a chamtivosti|fng]] ostáva na 5 bodoch, teda na úrovni extrémneho strachu, už tretí deň po sebe. Ethereum je na približne 1 450 dolároch, asi o 2 percentá nižšie ako včera ráno.",
+   "links": [
+    {
+     "label": "Coinbase",
+     "href": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://api.alternative.me/fng/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 125.57,
+    "changePct": -5.46,
+    "comment": "Vymazala celý rast po návrate Jensena Huanga koncom novembra a dotkla sa najnižšej ceny tohto roka; za štvrtý štvrťrok je nižšie asi o 45 percent."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 407.45,
+    "changePct": -6.94,
+    "comment": "Stratila celý stredajší zisk a ešte viac, čipy patrili k najslabším."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 709.77,
+    "changePct": -3.97,
+    "comment": "Po stredajšom raste o 11 percent časť zisku odovzdal, hoci oznámil spätný odkup akcií za 35 miliárd dolárov."
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 322.66,
+    "changePct": 1.99,
+    "comment": "Jediný veľký technologický titul v pluse, po výsledkoch a zvýšenom výhľade pre AI čipy."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 441.6,
+    "changePct": -3.56,
+    "comment": "Klesol spolu so softvérovými firmami v rámci širokého výpredaja technológií."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 271.98,
+    "changePct": -3.74,
+    "comment": "Stratil viac ako trh, hoci Google v ten deň vydal nové modely na prepis reči."
+   },
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 116.2,
+    "changePct": -1.92,
+    "comment": "Klesol menej ako väčšina technologických akcií."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 347.87,
+    "changePct": -0.33,
+    "comment": "Takmer bez zmeny po niekoľkých dňoch poklesu."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "MarketWatch: akcie klesli pre infláciu a obavy o Nvidiu",
+    "href": "https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941"
+   },
+   {
+    "label": "CNBC: Nvidia vymazala rast po návrate Huanga",
+    "href": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+   },
+   {
+    "label": "Watt Street: technologické akcie 10. decembra",
+    "href": "https://thewattstreet.com/news/tech-stocks-today-2026-12-10/"
+   },
+   {
+    "label": "Investing.com: futures v noci",
+    "href": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820"
+   }
+  ],
+  "gem": {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "close": 322.66,
+   "changePct": 1.99,
+   "why": "Broadcom bol vo štvrtok jediný veľký technologický titul, ktorý v deň takmer trojpercentného pádu trhu rástol. Deň predtým zverejnil výsledky: tržby z AI čipov za posledný štvrťrok vzrástli o 245 percent na 22,3 miliardy dolárov, výhľad AI tržieb na fiškálny rok 2027 zvýšil na 125 miliárd a na najbližší štvrťrok čaká celkové tržby okolo 38,7 miliardy, teda dvojnásobok oproti minulému roku. Oznámil aj dividendu a spätný odkup akcií až za 20 miliárd dolárov. Výsledky naznačujú, že dopyt po AI čipoch na mieru zatiaľ nepoľavuje.",
+   "risks": "Riziká: Bank of America aj Morgan Stanley vo štvrtok znížili cieľové ceny pre obavy, že rast výdavkov na AI infraštruktúru sa môže spomaliť, vyššie sadzby sťažujú financovanie dátových centier, čo ukázal aj prípad Nscale, a akcia je stále hlboko pod svojím ročným maximom 495 dolárov.",
+   "links": [
+    {
+     "label": "The Motley Fool: Broadcom 10. decembra",
+     "href": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/"
+    }
+   ],
+   "disclaimer": "Toto nie je investičná rada."
+  },
+  "terms": [
+   {
+    "key": "fed",
+    "term": "Fed",
+    "explain": "Americká centrálna banka. Určuje základné úrokové sadzby; keď ich zvyšuje, požičiavanie zdražie a rizikové aktíva ako technologické akcie či bitcoin to zvyčajne oslabuje."
+   },
+   {
+    "key": "cpi",
+    "term": "Inflácia CPI",
+    "explain": "Index spotrebiteľských cien, teda o koľko zdraželi bežné veci ako jedlo, bývanie či benzín. Vyššie číslo než čakané zvyčajne znamená tlak na ďalšie zvyšovanie sadzieb."
+   },
+   {
+    "key": "futures",
+    "term": "Futures",
+    "explain": "Zmluvy na budúcu hodnotu indexu, ktoré sa obchodujú aj mimo bežných hodín burzy. Ráno naznačujú, ako sa trh asi otvorí."
+   },
+   {
+    "key": "bearish",
+    "term": "Medvedí trend (bearish)",
+    "explain": "Obdobie, keď ceny dlhodobo klesajú a investori sú pesimistickí. Opak je býčí trend (bullish)."
+   },
+   {
+    "key": "fng",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré z cien, objemov a nálady na internete odhaduje, či na kryptotrhu prevláda strach (nízko) alebo chamtivosť (vysoko)."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-11.json",
+  "note": "Prvá päťka jazykových modelov sa nezmenila: vedie Claude Fable 5.2 so 64,8 bodu pred GPT-6.2 Astra (62,2) a Gemini 4 Neon (61,5). V aréne obrázkov si štvrté a piate miesto opäť vymenili GPT Image 2.5 Flare a Google Nano Banana 3, tentoraz je Flare štvrtý. Rozdiel je však len 0,6 bodu Elo, takže ide prakticky o remízu a bežné kolísanie hlasovania."
+ }
+}
