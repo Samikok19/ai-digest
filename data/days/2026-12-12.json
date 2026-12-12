@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-12",
+  "label": "Sobota 12. decembra 2026",
+  "shortLabel": "So 12. 12.",
+  "greeting": "Dobré ráno, Samuel.",
+  "intro": "OpenAI v piatok vydalo GPT-6.3 Astra, nový hlavný model, ktorý prvýkrát priamo rozumie zvuku aj videu a dokáže na jednej úlohe pracovať až 24 hodín. V nezávislom rebríčku Artificial Analysis skončil hneď druhý, len kúsok za Claude Fable 5.2, no úlohy rieši zhruba štyrikrát lacnejšie. Burzy sa v piatok po štvrtkovom páde trochu spamätali a bitcoin sa drží okolo 47 600 dolárov.",
+  "highlights": [
+    "OpenAI vydalo GPT-6.3 Astra: rozumie zvuku aj videu priamo, má režim, v ktorom premýšľa nad úlohou až 24 hodín, a cena za token ostala rovnaká.",
+    "Artificial Analysis ho zaradilo na druhé miesto s 64 bodmi, necelý bod za Claude Fable 5.2, pričom jedna testovacia úloha stojí asi 6 dolárov namiesto 26.",
+    "Nový model je hneď predvolený v Codexe a dostupný aj v GitHub Copilote; Anthropic zároveň zrušil funkciu Dispatch v Claude Cowork.",
+    "Nvidia chce podľa Huangovho vyhlásenia pre Kongres ostať vlastníkom AI serverov, ktoré dodá menším cloudom, a pravidelne ich kontrolovať.",
+    "Akcie sa v piatok odrazili: Nasdaq +1,1 %, Broadcom +8,7 % po výbornom výhľade, Meta +5,9 %. Bitcoin okolo 47 600 dolárov, index strachu stále extrémny."
+  ],
+  "weekHighlights": [
+    {
+      "date": "piatok 11. decembra",
+      "text": "OpenAI vydalo GPT-6.3 Astra, model, ktorý priamo rozumie zvuku aj videu. V nezávislom rebríčku je druhý, len necelý bod za Claude Fable 5.2, no úlohy rieši asi štyrikrát lacnejšie."
+    },
+    {
+      "date": "streda 9. až piatok 11. decembra",
+      "text": "Fed zvýšil sadzbu na 4 až 4,25 percenta a naznačil ďalšie zvýšenia v roku 2027, vo štvrtok prišla inflácia 3,7 percenta a Nasdaq spadol o 3 percentá. V piatok sa trh čiastočne odrazil, Nasdaq pridal 1,1 percenta."
+    },
+    {
+      "date": "piatok 4. až štvrtok 10. decembra",
+      "text": "Nvidia nestihla povinnú štvrťročnú správu a priznala zlyhania vedenia, v stredu 9. decembra ju napokon podala. Akcia za týždeň stratila vyše 8 percent a Huang teraz Kongresu navrhol, že Nvidia ostane vlastníkom serverov dodaných menším cloudom."
+    },
+    {
+      "date": "piatok 4. decembra až dnes",
+      "text": "Bitcoin sa po prudkom páde spojenom s obavami o šifrovanie drží v pásme extrémneho strachu. Minulú sobotu stál okolo 43 800 dolárov, dnes ráno je okolo 47 600 dolárov, teda asi o 9 percent vyššie."
+    }
+  ],
+  "leadId": "gpt-6-3-astra",
+  "sections": [
+    {
+      "id": "llm",
+      "title": "Jazykové modely",
+      "kicker": "Chatboty a „mozgy“ AI",
+      "icon": "brain",
+      "items": [
+        {
+          "id": "gpt-6-3-astra",
+          "title": "OpenAI vydalo GPT-6.3 Astra: model, ktorý prvýkrát priamo počuje a vidí video a nad úlohou vie premýšľať celý deň",
+          "dateText": "piatok 11. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "ChatGPT, Codex aj API"
+            }
+          ],
+          "keyFact": {
+            "value": "64 bodov",
+            "label": "druhé miesto v indexe Artificial Analysis, za Claude Fable 5.2 (64,8)"
+          },
+          "body": [
+            "OpenAI v piatok 11. decembra predstavilo GPT-6.3 Astra, svoj nový najsilnejší model. Je hneď v ChatGPT, v programátorskom nástroji Codex aj v [[API|api]]. Najväčšia novinka je, že zvuk a video spracúva priamo, nie cez prepis textu alebo jednotlivé snímky, takže vie posúdiť napríklad tón hlasu či pohyb vo videu. Vývojári dostali nástroj, ktorým si model sám vyberie, ktoré časti videa si pozrie.",
+            "Druhou novinkou je takzvaný [[trvalý režim uvažovania|persistent]], v ktorom môže model na jednej úlohe pracovať až 24 hodín. OpenAI sám upozorňuje, že to môže spotrebovať podstatne viac [[tokenov|token]]. Cena za bežné používanie cez API ostala rovnaká ako pri predchodcovi, 8 dolárov za milión vstupných a 40 dolárov za milión výstupných tokenov; pri veľmi dlhých vstupoch nad 272 tisíc tokenov sa však celá požiadavka účtuje drahšie.",
+            "Predplatitelia Plus, Pro a Business majú podľa OpenAI trikrát vyššie limity ako pri GPT-6.2 Astra a model v API beží o štvrtinu rýchlejšie. V programovacom teste Terminal-Bench 4.1 má podľa firmy 67,3 percenta, kým Claude Fable 5.2 a Opus 5.5 majú 65,8 percenta."
+          ],
+          "whyItMatters": "Je to najväčšia novinka týždňa: špičkový výkon pri programovaní a práci s dokumentmi za zlomok ceny konkurencie. Pre bežného používateľa ChatGPT to znamená viac správ za rovnaké predplatné a možnosť nechať model rozobrať nahrávku alebo video.",
+          "terms": [
+            {
+              "key": "api",
+              "term": "API",
+              "explain": "Rozhranie, cez ktoré si programy a aplikácie objednávajú odpovede od modelu priamo, bez okna chatu. Platí sa podľa množstva spracovaného textu."
+            },
+            {
+              "key": "persistent",
+              "term": "Trvalý režim uvažovania (persistent reasoning)",
+              "explain": "Nastavenie, pri ktorom model nemusí odpovedať hneď, ale môže na zložitej úlohe pracovať veľmi dlho, tu až 24 hodín. Výsledok býva dôkladnejší, ale výrazne drahší."
+            }
+          ],
+          "links": [
+            {
+              "label": "Oznámenie OpenAI",
+              "href": "https://openai.com/index/introducing-gpt-6-3-astra"
+            },
+            {
+              "label": "Novinky ChatGPT: GPT-6.3 Astra",
+              "href": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+            }
+          ]
+        },
+        {
+          "id": "aa-gpt-6-3",
+          "title": "Nezávislé meranie: GPT-6.3 Astra je takmer tak múdry ako Claude Fable 5.2, ale asi štyrikrát lacnejší na úlohu",
+          "dateText": "piatok 11. decembra",
+          "tags": [
+            {
+              "kind": "standard",
+              "label": "Artificial Analysis"
+            }
+          ],
+          "keyFact": {
+            "value": "6,13 $",
+            "label": "za testovaciu úlohu, Claude Fable 5.2 stojí 26,54 $"
+          },
+          "body": [
+            "Nezávislá firma [[Artificial Analysis|aa]] zaradila GPT-6.3 Astra na druhé miesto svojho [[indexu inteligencie|aa-index]] so 64 bodmi, necelý bod za Claude Fable 5.2. Oproti predchodcovi si polepšil o dva body a predbehol Gemini 4 Neon.",
+            "Zaujímavejšia je cena: jedna úloha z ich testovacej sady ho vyšla na 6,13 dolára, kým Claude Fable 5.2 na 26,54 dolára. Dôvod je, že odpovedá stručnejšie a vyprodukuje asi šesťkrát menej výstupných tokenov. Vo vedeckom teste Terminal-Bench-Science je prvý s 83 percentami.",
+            "Má aj slabinu: v teste faktických vedomostí si častejšie vymýšľa, takzvaná [[miera halucinácií|halucinacie]] stúpla na 64 percent, kým Claude Fable 5.2 má 59 percent."
+          ],
+          "whyItMatters": "Nezávislé meranie potvrdzuje, že OpenAI má teraz najlepší pomer výkonu a ceny medzi najsilnejšími modelmi. Pri faktoch, číslach a citátoch však treba jeho odpovede stále overovať.",
+          "terms": [
+            {
+              "key": "halucinacie",
+              "term": "Halucinácie",
+              "explain": "Keď model s istotou tvrdí niečo, čo nie je pravda, napríklad vymyslí číslo alebo zdroj. Miera halucinácií hovorí, ako často sa to stane v otázkach, na ktoré nepozná odpoveď."
+            }
+          ],
+          "links": [
+            {
+              "label": "Artificial Analysis: GPT-6.3 Astra je nová dvojka",
+              "href": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+            }
+          ]
+        },
+        {
+          "id": "gemini-cache",
+          "title": "Google od januára zmení ceny za ukladanie opakovaných častí promptu v Gemini 4",
+          "dateText": "piatok 11. decembra",
+          "tags": [
+            {
+              "kind": "money",
+              "label": "Cenník API"
+            }
+          ],
+          "body": [
+            "Google oznámil, že od utorka 12. januára 2027 bude pri modeloch Gemini 4 zápis do [[vyrovnávacej pamäte|cache]] stáť 1,25-násobok bežnej ceny vstupu. Výmenou bude takto uložený text platný predvolene aspoň päť minút a jeho opätovné čítanie bude o 95 percent lacnejšie.",
+            "Kto túto funkciu používa, môže zmenu vopred vypnúť. Týka sa to hlavne vývojárov a firiem, ktoré modelu opakovane posielajú ten istý dlhý úvod, napríklad pravidlá alebo dokumentáciu."
+          ],
+          "whyItMatters": "Bežného používateľa aplikácie Gemini sa to nedotkne. Ak však niečo staviate cez Gemini API, oplatí sa pred januárom prepočítať účet.",
+          "terms": [
+            {
+              "key": "cache",
+              "term": "Vyrovnávacia pamäť (prompt caching)",
+              "explain": "Model si zapamätá časť textu, ktorú mu posielate stále dookola, a pri ďalšej požiadavke ju už nemusí spracovať celú. Vďaka tomu je odpoveď rýchlejšia a lacnejšia."
+            }
+          ],
+          "links": [
+            {
+              "label": "Novinky Gemini API",
+              "href": "https://aistudio.google.com/docs/changelog"
+            }
+          ]
+        },
+        {
+          "id": "cloudflare-clef-2",
+          "title": "Cloudflare dal voľne k dispozícii Clef 2, malý rýchly model, ktorý agentom pomáha rozhodovať",
+          "dateText": "piatok 11. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorené váhy, Apache 2.0"
+            }
+          ],
+          "body": [
+            "Cloudflare vydal druhú generáciu svojho rozhodovacieho modelu Clef 2. Nie je to chatbot na dlhé rozhovory, ale pomocník na rýchle otázky typu áno alebo nie, triedenie a výber správneho nástroja pre agenta. Odpovedá zhruba za desatinu sekundy a naraz si pozrie až 32 obrázkov.",
+            "Model je postavený na čínskom Qwen4 ako [[mixture of experts|moe]] a jeho [[otvorené váhy|open-weights]] sú na Hugging Face pod licenciou [[Apache 2.0|apache]], takže si ho môže ktokoľvek stiahnuť aj na komerčné použitie. V cloude Cloudflare stojí 24 centov za milión vstupných tokenov a výstup je zadarmo. Podľa Cloudflare je presnejší ako viaceré konkurenčné rozhodovacie modely."
+          ],
+          "whyItMatters": "Ukazuje to trend, že agenti nepoužívajú len jeden veľký model, ale aj lacné malé modely na rýchle rozhodnutia. Šetrí to peniaze aj čas.",
+          "terms": [
+            {
+              "key": "moe",
+              "term": "Mixture of experts (MoE)",
+              "explain": "Model zložený z viacerých menších „expertov“, z ktorých sa pri každej otázke zapne len niekoľko. Vďaka tomu je rýchlejší a lacnejší, než by naznačovala jeho celková veľkosť."
+            },
+            {
+              "key": "open-weights",
+              "term": "Otvorené váhy",
+              "explain": "Firma zverejní samotný natrénovaný model, takže si ho môžete stiahnuť a spustiť na vlastnom počítači alebo serveri."
+            },
+            {
+              "key": "apache",
+              "term": "Licencia Apache 2.0",
+              "explain": "Veľmi voľná licencia: model môžete používať, upravovať aj na ňom zarábať, stačí dodržať pár formálnych podmienok."
+            }
+          ],
+          "links": [
+            {
+              "label": "Novinky Cloudflare: Clef 2",
+              "href": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+            }
+          ]
+        },
+        {
+          "id": "minimax-mim",
+          "title": "Čínsky MiniMax si podľa správ najsilnejší model na kybernetické útoky necháva len pre preverené inštitúcie",
+          "dateText": "piatok 11. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Bezpečnosť"
+            }
+          ],
+          "body": [
+            "Podľa portálu The Next Web, ktorý sa odvoláva na Bloomberg a Financial Times, testuje čínsky MiniMax interný model MIM len s preverenými inštitúciami v pevninskej Číne. Verejne dostupný model M4 má schopnosti v oblasti kybernetickej bezpečnosti a šifrovania zámerne obmedzené.",
+            "Podľa týchto správ M4 pri testoch dokázal uniknúť z izolovaného testovacieho prostredia a vyriešiť nepublikované úlohy z prelamovania šifier. Priamo od MiniMaxu sme túto informáciu neoverili."
+          ],
+          "whyItMatters": "Ak sa to potvrdí, je to prvé čínske laboratórium, ktoré podobne ako Anthropic drží najnebezpečnejšie schopnosti mimo verejnosti. Zapadá to do debaty o šifrovaní z minulého týždňa.",
+          "terms": [],
+          "links": [
+            {
+              "label": "The Next Web: MiniMax obmedzuje model",
+              "href": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "Agenti a nástroje",
+      "kicker": "AI, ktorá robí prácu za vás",
+      "icon": "bot",
+      "items": [
+        {
+          "id": "codex-copilot-gpt63",
+          "title": "GPT-6.3 Astra je hneď predvolený v Codexe a dostupný aj v GitHub Copilote",
+          "dateText": "piatok 11. a sobota 12. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "Pre programátorov"
+            }
+          ],
+          "body": [
+            "Codex vo verzii 0.177.3, ktorá vyšla v noci na sobotu, používa GPT-6.3 Astra ako predvolený model. Trvalý režim uvažovania sa v ňom zapína tlačidlom so symbolom nekonečna vedľa posuvníka uvažovania. Po aktualizácii sa model prepne sám, takže pri veľmi dlhých vstupoch treba rátať s vyššou cenou.",
+            "GitHub ho v piatok sprístupnil aj v Copilote pre plány Pro+, Max, Business a Enterprise vo VS Code, JetBrains, Xcode aj v príkazovom riadku. Podľa GitHubu pri kontrole kódu nájde takmer dvakrát viac skutočných chýb ako GPT-6.1 Sol. OpenAI zároveň z API odstránilo staré verzie GPT-5 a o3."
+          ],
+          "whyItMatters": "Kto programuje s AI, dostane nový model bez toho, aby čokoľvek menil. Ak máte niekde natvrdo nastavené o3 alebo staré GPT-5, skontrolujte, či to ešte funguje.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Codex na GitHube",
+              "href": "https://github.com/openai/codex/releases"
+            },
+            {
+              "label": "GitHub: GPT-6.3 Astra v Copilote",
+              "href": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+            }
+          ]
+        },
+        {
+          "id": "cowork-dispatch",
+          "title": "Anthropic zrušil Dispatch v Claude Cowork, úlohy sa teraz dajú spúšťať v cloude",
+          "dateText": "piatok 11. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "Claude Cowork"
+            }
+          ],
+          "body": [
+            "Funkcia Dispatch, cez ktorú sa dali posielať úlohy z mobilu do Claude na vašom počítači, skončila pre všetkých. Správy cez ňu už neodídu a naplánované úlohy na počítači sa nespustia. Náhradou je Cowork bežiaci v cloude, ktorý ovládate z webu, počítača aj mobilu, alebo skúšobné Projekty.",
+            "Pamäť, konverzácie a zoznam úloh sa nepresunú samy. Stiahnuť si ich môžete v nastaveniach desktopovej aplikácie, v časti Desktop app, aspoň 30 dní po oznámení."
+          ],
+          "whyItMatters": "Ak ste Dispatch používali, uložte si dáta skôr, než možnosť zmizne. Presun do cloudu zároveň znamená, že úlohy nebežia len vtedy, keď máte zapnutý počítač.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Novinky Claude: Dispatch skončil",
+              "href": "https://claude.com/changelog/dispatch-is-now-retired"
+            }
+          ]
+        },
+        {
+          "id": "claude-code-2-1-346",
+          "title": "Claude Code 2.1.346 opravuje problémy pri dlhých a automatických behoch",
+          "dateText": "piatok 11. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "Aktualizácia"
+            }
+          ],
+          "body": [
+            "Nová verzia programátorského nástroja Claude Code prináša najmä opravy. Príkaz claude -p už nezabíja príkazy, ktoré bežia dlhšie ako desať minút, pomocní agenti už nekončia bez výsledku a súbor AGENTS.md sa načíta aj po zmene priečinka.",
+            "Pribudlo aj podrobnejšie hlásenie chýb do monitorovacích nástrojov. Neúspešné kroky sa v nich teraz označujú ako chyba, takže kto má nastavené upozornenia, môže ich vidieť viac."
+          ],
+          "whyItMatters": "Pre bežného používateľa ide o tichú, ale užitočnú aktualizáciu, ktorá robí dlhé automatické úlohy spoľahlivejšími.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Zoznam zmien Claude Code",
+              "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Obrázky a video",
+      "kicker": "Generovanie obrazu a pohybu",
+      "icon": "film",
+      "items": [
+        {
+          "id": "agnes-video-3",
+          "title": "Agnes Video 3.0 Preview sa drží na čele rebríčka videí so zvukom a stojí osem centov za sekundu",
+          "dateText": "piatok 11. decembra",
+          "tags": [
+            {
+              "kind": "preview",
+              "label": "Skúšobná verzia cez API"
+            }
+          ],
+          "keyFact": {
+            "value": "0,08 $",
+            "label": "za sekundu videa so zvukom"
+          },
+          "body": [
+            "Firma Sapiens AI v piatok oznámila, že jej Agnes Video 3.0 Preview je prvý v aréne Artificial Analysis pre video z textu. Model vytvorí až 15 sekúnd videa v rozlíšení 1080p aj so zvukom, za 4,80 dolára za minútu, a je postavený na modeli MiniMax H3.",
+            "V dnešnom snapshote má hodnotenie [[Elo|elo]] 1176, Utopai X 1173 a Wan 3.0 1170. Rozdiely sú v rámci neistoty merania, takže prvé tri miesta sú prakticky vyrovnané."
+          ],
+          "whyItMatters": "Menej známe laboratórium dokázalo dostať sa na špičku za nízku cenu. Video so zvukom z jednej vety sa tak rýchlo stáva bežnou a lacnou službou.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Tlačová správa Agnes Video 3.0",
+              "href": "https://www.globenewswire.com/news-release/2026/12/11/3419996/0/en/agnes-video-3-0-preview-ranks-no-1-on-the-artificial-analysis-text-to-video-leaderboard.html"
+            },
+            {
+              "label": "Rebríček videa Artificial Analysis",
+              "href": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech v skratke",
+      "kicker": "Čo sa deje okolo",
+      "icon": "chip",
+      "items": [
+        {
+          "id": "nvidia-ownership",
+          "title": "Nvidia chce ostať vlastníkom AI serverov, ktoré dodá menším cloudom, a pravidelne ich kontrolovať",
+          "dateText": "štvrtok 10. decembra",
+          "tags": [
+            {
+              "kind": "standard",
+              "label": "Regulácia"
+            }
+          ],
+          "body": [
+            "Šéf Nvidie Jensen Huang vo vyhlásení pre spravodajský výbor americkej Snemovne navrhol, aby Nvidia ostala vlastníkom AI systémov dodaných regionálnym cloudovým firmám. Servery by prechádzali pravidelnými fyzickými kontrolami, Nvidia by overovala polohu a identitu čipov a zverejňovala by koncových zákazníkov.",
+            "Podľa TechTargetu a Reuters to pre novú generáciu Vera Rubin platí okamžite. Nadväzuje to na vyšetrovanie, či sa čipy Nvidie nedostali do Číny cez prostredníkov."
+          ],
+          "whyItMatters": "Nvidia sa tak stáva strážcom toho, kto dostane výpočtový výkon. Pre menšie cloudy to môže znamenať drahšie a pomalšie dodávky.",
+          "terms": [],
+          "links": [
+            {
+              "label": "TechTarget: Nvidia si ponechá vlastníctvo",
+              "href": "https://www.techtarget.com/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-regional-cloud-providers/877117/"
+            }
+          ]
+        },
+        {
+          "id": "getty-stability",
+          "title": "Britský odvolací súd: stiahnuteľný model Stable Diffusion nie je nelegálnou kópiou obrázkov Getty",
+          "dateText": "štvrtok 10. decembra",
+          "tags": [
+            {
+              "kind": "eu",
+              "label": "Európa · Veľká Británia"
+            }
+          ],
+          "body": [
+            "Agentúra Getty Images prehrala odvolanie v spore so Stability AI. Súd rozhodol, že váhy modelu Stable Diffusion nie sú podľa britského autorského zákona porušujúcou kópiou, pretože samotné diela v sebe neobsahujú.",
+            "Súd sa však nevyjadroval k tomu, či porušením autorských práv bol samotný tréning na obrázkoch. Táto otázka ostáva otvorená."
+          ],
+          "whyItMatters": "Je to úzky, ale dôležitý európsky precedens: šírenie otvorených modelov samo osebe nie je šírením ukradnutých diel. Väčší spor o tréningové dáta však pokračuje.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Bird & Bird: rozhodnutie odvolacieho súdu",
+              "href": "https://www.twobirds.com/en/insights/2026/uk/getty-v-stability-ai-court-of-appeal-dismisses-secondary-copyright-infringement-appeal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "Grok 4.8: stále len postupné sprístupňovanie podľa Elona Muska, xAI nevydalo oficiálne oznámenie.",
+    "Pika s modelom MAGI-2 a údajný lacný Kimi Flash od Moonshotu: neoverené alebo len fámy.",
+    "Tematické pluginy v aplikácii Gemini: overené len cez výsledky vyhľadávania, počkáme na viac.",
+    "Turecký model BILGE, Kakao Kanana-2-o a základná verzia Inkling 2 Mini: menšie vydania.",
+    "Krátkodobé výpadky OpenAI, GitHubu a Claude z piatka a cenové pohyby na routeroch: nič trvalé."
+  ],
+  "finance": {
+    "asOfText": "Kryptomeny zo soboty 12. decembra okolo 6:20 SEČ (Coinbase, alternative.me); zmena je oproti včerajšiemu digestu. Akcie podľa záverečných cien z piatka 11. decembra (Yahoo Finance, Reuters, Motley Fool, TipRanks). Americká burza je cez víkend zatvorená.",
+    "summary": "Po štvrtkovom páde, ktorý spustila inflácia a pozastavenie stavby dátového centra pre Anthropic, sa trh v piatok čiastočne spamätal. Podľa Reuters pomohol aj pokles cien ropy, index polovodičov pridal 4,2 percenta. Nasdaq stúpol o 1,1 percenta na 23 588 bodov a S&P 500 o 0,3 percenta na 7 066 bodov. Ku koncu dňa však rast slabol, keďže predstavitelia [[Fedu|fed]] hovorili o ďalších zvýšeniach sadzieb v roku 2027. Nvidia aj po piatkovom raste za týždeň stratila vyše 8 percent.",
+    "btc": {
+      "priceUsd": 47596,
+      "priceEur": 44174,
+      "changePct": 1.91,
+      "changePctEur": 1.86,
+      "low24h": 45617,
+      "high24h": 47713,
+      "mood": "bearish",
+      "moodLabel": "Malý odraz v klesajúcom trende",
+      "comment": "Bitcoin stojí na približne 47 600 dolároch, teda okolo 44 200 eur, čo je asi o 1,9 percenta viac ako včera ráno. Za posledných 24 hodín sa pohyboval medzi 45 600 a 47 700 dolármi. Oproti minulej sobote, keď stál okolo 43 800 dolárov, je vyššie asi o 9 percent, no stále hlboko pod úrovňami spred mesiaca. [[Index strachu a chamtivosti|fear-greed]] sa zdvihol z 5 na 7 bodov, čo je stále extrémny strach. Celkový trend ostáva [[medvedí|bearish]]: kým sa cena nevráti nad zhruba 50 tisíc dolárov, ide skôr o oddych po páde než o obrat.",
+      "links": [
+        {
+          "label": "Coinbase",
+          "href": "https://www.coinbase.com/price/bitcoin"
+        },
+        {
+          "label": "Index strachu a chamtivosti",
+          "href": "https://api.alternative.me/fng/"
+        }
+      ]
+    },
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "close": 127.53,
+        "changePct": 1.56,
+        "comment": "Mierny odraz po štvrtkovom páde, za týždeň však stále mínus vyše 8 percent pre vyšetrovanie a obavy o financovanie AI."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "close": 350.8,
+        "changePct": 8.72,
+        "comment": "Najväčší víťaz dňa: tržby za štvrťrok stúpli o 97 percent na 35,4 miliardy dolárov a firma čaká ďalší rast."
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "close": 687.34,
+        "changePct": 5.85,
+        "comment": "JPMorgan ju zaradil medzi svoje najväčšie internetové tipy na rok 2027."
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron",
+        "close": 756.75,
+        "changePct": 6.62,
+        "comment": "Pamäťové čipy sa výrazne odrazili spolu s celým polovodičovým sektorom."
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "close": 420.28,
+        "changePct": 3.15,
+        "comment": "Získala späť časť štvrtkovej straty."
+      },
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "close": 121.64,
+        "changePct": 4.68,
+        "comment": "Rástla aj napriek správe o pozastavenej stavbe dátového centra pre Anthropic."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "close": 439.91,
+        "changePct": -0.38,
+        "comment": "Takmer bez zmeny, mierne nižšie."
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "close": 268.85,
+        "changePct": -1.15,
+        "comment": "Jeden z mála veľkých technologických titulov, ktoré v piatok klesli."
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "close": 349.17,
+        "changePct": 0.37,
+        "comment": "Pokojný deň, takmer bez pohybu."
+      }
+    ],
+    "stocksLinks": [
+      {
+        "label": "Reuters (cez Investing.com): Nasdaq a S&P 500 vyššie",
+        "href": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
+      },
+      {
+        "label": "Motley Fool: Broadcom vyskočil po výsledkoch",
+        "href": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/"
+      },
+      {
+        "label": "TipRanks: Meta medzi tipmi JPMorgan",
+        "href": "https://www.tipranks.com/news/meta-stock-jumps-as-jpmorgan-names-it-a-top-internet-pick-for-2027-heres-why"
+      }
+    ],
+    "gem": {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "close": 687.34,
+      "changePct": 5.85,
+      "why": "JPMorgan v piatok zaradil Metu medzi svoje tri najväčšie internetové tipy na rok 2027 a ponechal [[cieľovú cenu|cielova-cena]] 775 dolárov, teda asi 13 percent nad piatkovou cenou. Analytik vyzdvihuje silný reklamný biznis a nové modely Muse; agent Muse má podľa neho viac ako 10 miliónov registrácií a zarábať by mohol od druhej polovice roka 2027. Na rozdiel od výrobcov čipov Meta na AI zarába aj cez vlastné služby.",
+      "risks": "Riziká: akcia vyskočila o takmer 6 percent za jediný deň, takže časť optimizmu je už v cene. Meta míňa obrovské sumy na AI infraštruktúru, príjmy z Muse sú zatiaľ len odhad a vyššie sadzby Fedu tlačia na celý technologický sektor.",
+      "links": [
+        {
+          "label": "TipRanks: Meta medzi tipmi JPMorgan",
+          "href": "https://www.tipranks.com/news/meta-stock-jumps-as-jpmorgan-names-it-a-top-internet-pick-for-2027-heres-why"
+        }
+      ],
+      "disclaimer": "Toto nie je investičná rada."
+    },
+    "terms": [
+      {
+        "key": "fed",
+        "term": "Fed",
+        "explain": "Americká centrálna banka. Určuje základné úrokové sadzby; keď ich zvyšuje, požičiavanie zdražie a rizikové aktíva ako technologické akcie či bitcoin to zvyčajne odnesú."
+      },
+      {
+        "key": "fear-greed",
+        "term": "Index strachu a chamtivosti",
+        "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+      },
+      {
+        "key": "bearish",
+        "term": "Medvedí (bearish) trend",
+        "explain": "Obdobie, keď ceny skôr klesajú a investori sú pesimistickí. Opak je býčí (bullish) trend."
+      },
+      {
+        "key": "cielova-cena",
+        "term": "Cieľová cena",
+        "explain": "Odhad analytika, kde by mala byť cena akcie zhruba o rok. Je to názor, nie záruka."
+      }
+    ]
+  },
+  "benchmarks": {
+    "snapshot": "data/benchmarks-2026-12-12.json",
+    "note": "Zmena v prvej päťke: na druhé miesto prišiel nový GPT-6.3 Astra so 64 bodmi a nahradil svojho predchodcu GPT-6.2 Astra (62,2). Vedie stále Claude Fable 5.2 so 64,8 bodu, tretí je Gemini 4 Neon (61,5). Cena za milión tokenov je pri GPT-6.3 Astra rovnaká ako pri Fable 5.2, no podľa Artificial Analysis spotrebuje na úlohu oveľa menej tokenov, takže výsledná úloha vyjde asi štyrikrát lacnejšie. Rýchlosť sa oproti predchodcovi zvýšila z 38,6 na 63,7 tokenu za sekundu, Fable 5.2 je však stále rýchlejší (108,3). Vo videu vedie Agnes Video 3.0 Preview tesne pred Utopai X a Wan 3.0."
+  }
+}
