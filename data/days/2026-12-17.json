@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-17",
+ "label": "Štvrtok 17. decembra 2026",
+ "shortLabel": "Št 17. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Google ukázal hlasový model, ktorý počúva a hovorí naraz, takže sa mu dá skočiť do reči ako človeku, a vývojári si ho môžu hneď vyskúšať zadarmo. Meta sa svojím Muse Video 2 dostala rovno na prvé miesto nezávislého rebríčka video modelov. Na burze prišiel po týždni pádov najlepší deň za posledné týždne, ťahali ho čipy.",
+ "highlights": [
+  "Google Gemini Live Duplex 1: hlasový model, ktorý naraz počúva, vidí a hovorí, cez API aj zadarmo.",
+  "Meta Muse Video 2 je hneď prvá v aréne videí Artificial Analysis, ByteDance odpovedá Seedance 2.6.",
+  "Perplexity dal voľne na stiahnutie Hydra 1 Flash, model na hĺbkový výskum na webe.",
+  "Claude Code vie reagovať na udalosti z MCP serverov, Gemini na Macu ovláda počítač zadarmo, ale nie v EÚ.",
+  "Wall Street v stredu najlepší deň od Dňa vďakyvzdania: Nvidia +3,4 %, AMD +9,3 %; bitcoin okolo 45 tisíc dolárov."
+ ],
+ "weekHighlights": [
+  {
+   "date": "piatok 11. decembra",
+   "text": "OpenAI vydalo GPT-6.3 Astra, model, ktorý priamo rozumie zvuku aj videu. V nezávislom rebríčku Artificial Analysis je druhý, necelý bod za Claude Fable 5.2, no úlohy rieši asi štyrikrát lacnejšie a v Codexe je predvoleným modelom."
+  },
+  {
+   "date": "piatok 11. až utorok 15. decembra",
+   "text": "OpenAI zverejnilo počítačovo overiteľné dôkazy Riemannovej hypotézy a ďalších slávnych problémov, nezávislé kontroly vrátane MIT nenašli chybu. Otázkou ešte ostáva, či formálne zadania presne zodpovedajú tomu, čo tvrdia sprievodné články."
+  },
+  {
+   "date": "pondelok 14. a utorok 15. decembra",
+   "text": "Preteky v ovládaní počítača: OpenAI Skydive v ChatGPT na Macu podľa firmy kliká a píše vyše desaťkrát rýchlejšie, Google odpovedal ovládaním Macu v aplikácii Gemini zadarmo. Ani jedno zatiaľ nie je dostupné na Slovensku."
+  },
+  {
+   "date": "streda 9. decembra až dnes",
+   "text": "Po zvýšení sadzby Fedom trhy padali a v utorok Dow aj Nasdaq zmazali celý tohtoročný zisk; v stredu sa odrazili najviac za posledné týždne vďaka nádeji na vývoz čipov do Číny. Nvidia je na 123 dolároch, asi polovici októbrového maxima, bitcoin okolo 45 tisíc dolárov a index strachu na extrémne nízkych 5 až 8 bodoch."
+  }
+ ],
+ "leadId": "gemini-live-duplex",
+ "sections": [
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "gemini-live-duplex",
+     "title": "Google naučil Gemini počúvať a hovoriť naraz, takže mu môžeš skočiť do reči ako človeku",
+     "dateText": "streda 16. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Google, cez API"
+      },
+      {
+       "kind": "preview",
+       "label": "Beta, aj v bezplatnej úrovni"
+      }
+     ],
+     "keyFact": {
+      "value": "naraz",
+      "label": "počúva, vidí, premýšľa a hovorí, bez čakania na ticho"
+     },
+     "body": [
+      "Google v stredu predstavil dva hlasové modely. Gemini Live 1 je nový model pre hlasový režim v mobilnej aplikácii Gemini. Zaujímavejší je Gemini Live Duplex 1, takzvaný [[plne duplexný|duplex]] model: kým ty hovoríš, on ťa zároveň počúva, sleduje obraz z kamery a premýšľa, a môže reagovať bez toho, aby čakal, kým dohovoríš a nastane ticho.",
+      "Doterajšie hlasové asistenty fungujú ako vysielačka: povieš vetu, stíchneš, až potom odpovedajú, a keď ich prerušíš, často sa zamotajú. Duplex 1 si dá skočiť do reči a správa sa skôr ako partner v rozhovore. Obraz z kamery spracúva raz za sekundu, takže mu môžeš napríklad ukazovať veci a rozprávať sa o nich.",
+      "Vývojári ho môžu použiť cez Gemini [[API|api]] v bezplatnej aj platenej úrovni, zatiaľ ako [[betaverziu|beta]]."
+     ],
+     "whyItMatters": "Hlasoví agenti v zákazníckych linkách, autách či aplikáciách môžu znieť oveľa prirodzenejšie. A keďže je to hneď dostupné zadarmo na skúšanie, takéto rozhovory sa môžu rýchlo objaviť v bežných aplikáciách.",
+     "terms": [
+      {
+       "key": "duplex",
+       "term": "Plne duplexný (full-duplex) model",
+       "explain": "Model, ktorý dokáže prijímať aj vysielať súčasne, podobne ako telefonát medzi ľuďmi. Opakom je vysielačka, kde hovorí vždy len jeden."
+      },
+      {
+       "key": "api",
+       "term": "API",
+       "explain": "Programové rozhranie, cez ktoré môžu vývojári zapojiť AI model priamo do svojich aplikácií a webov."
+      },
+      {
+       "key": "beta",
+       "term": "Beta",
+       "explain": "Skorá verzia, ktorá už funguje, ale výrobca ju ešte dolaďuje a môže ju meniť."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Google",
+       "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      }
+     ]
+    },
+    {
+     "id": "hydra-1-flash",
+     "title": "Perplexity dal voľne na stiahnutie Hydra 1 Flash, model, ktorý za teba skúma web s tímom pomocníkov",
+     "dateText": "streda 16. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy · licencia MIT"
+      }
+     ],
+     "keyFact": {
+      "value": "321 miliárd",
+      "label": "parametrov, naraz pracuje len malá časť"
+     },
+     "body": [
+      "Perplexity, firma známa vyhľadávačom s AI, zverejnila na Hugging Face model Hydra 1 Flash s [[otvorenými váhami|open-weights]] pod voľnou licenciou MIT. Je určený na hĺbkový výskum na webe: hľadá, číta a skladá z toho podrobné odpovede.",
+      "Má 321 miliárd [[parametrov|parametre]], ale je postavený ako [[zmes expertov|moe]], takže pri každom slove pracuje len 8 z 288 špecializovaných častí. Vznikol dotrénovaním čínskeho modelu GLM-5.3-Flash a učil sa pracovať aj v tíme: viacerí agenti sa koordinujú cez spoločnú nástenku. Perplexity k nemu pridal aj hotový program na spúšťanie takého tímu.",
+      "Na X sa píše, že medzi voľne dostupnými modelmi vedie v jednom právnom výskumnom teste, to sme však neoverili."
+     ],
+     "whyItMatters": "Hĺbkový výskum je dnes jedna z najužitočnejších funkcií platených chatbotov. Takto si ho firmy môžu postaviť aj samy na vlastných serveroch, aj keď model je na bežný počítač príliš veľký.",
+     "terms": [
+      {
+       "key": "open-weights",
+       "term": "Otvorené váhy (open weights)",
+       "explain": "Výrobca zverejní samotný natrénovaný model, takže si ho ktokoľvek môže stiahnuť a spustiť na vlastnom hardvéri."
+      },
+      {
+       "key": "parametre",
+       "term": "Parametre",
+       "explain": "Čísla, ktoré si model nastavil počas učenia. Viac parametrov zvyčajne znamená schopnejší, ale aj náročnejší model."
+      },
+      {
+       "key": "moe",
+       "term": "Zmes expertov (MoE)",
+       "explain": "Model rozdelený na mnoho menších „expertov“, z ktorých sa pri každom kroku zapne len pár. Vďaka tomu je veľký model rýchlejší a lacnejší na prevádzku."
+      },
+      {
+       "key": "mit",
+       "term": "Licencia MIT",
+       "explain": "Veľmi voľná licencia: model môžeš používať, upravovať aj komerčne využívať, stačí uviesť pôvodného autora."
+      }
+     ],
+     "links": [
+      {
+       "label": "Model na Hugging Face",
+       "href": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+      }
+     ]
+    },
+    {
+     "id": "sabi-noema",
+     "title": "Malý otvorený model Sabi-Noema 1.5 sľubuje výkon veľkých na bežnej grafickej karte",
+     "dateText": "streda 16. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorené váhy · Apache 2.0"
+      },
+      {
+       "kind": "device",
+       "label": "Dá sa spustiť lokálne"
+      }
+     ],
+     "keyFact": {
+      "value": "27 miliárd",
+      "label": "parametrov, ide aj cez llama.cpp"
+     },
+     "body": [
+      "Na Hugging Face pribudol model Sabi-Noema 1.5 s 27 miliardami parametrov pod voľnou licenciou Apache 2.0, ktorá dovoľuje aj komerčné použitie. Je postavený na čínskom Qwen a zameraný na programovanie a agentov, teda AI, ktorá sama robí kroky.",
+      "Má zaujímavý trik: stredné vrstvy modelu prechádzajú textom dvakrát, takže model akoby si odpoveď premyslel ešte raz bez toho, aby bol väčší. Autori tvrdia, že prekonáva podobne veľké modely ako Inkling 2 Mini a Gemma 4 a v ôsmich z jedenástich testov aj menšie verzie od OpenAI a Anthropicu. Sú to však ich vlastné merania.",
+      "Model je dostupný aj v zmenšenom formáte GGUF, ktorý spustíš na výkonnejšom domácom počítači."
+     ],
+     "whyItMatters": "Ak sa tvrdenia potvrdia, je to jeden z najlepších modelov, ktoré si dnes môžeš spustiť doma, bez posielania kódu či dát do cloudu.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Model na Hugging Face",
+       "href": "https://huggingface.co/sabicap/sabi-noema-1.5"
+      }
+     ]
+    },
+    {
+     "id": "gemini-titanium",
+     "title": "Google má model na kybernetickú obranu, no dostanú ho len preverení partneri",
+     "dateText": "streda 16. decembra",
+     "tags": [
+      {
+       "kind": "safety",
+       "label": "Obmedzený prístup"
+      }
+     ],
+     "body": [
+      "Google predstavil Gemini Titanium, model špecializovaný na kybernetickú bezpečnosť. Podľa Googlu je najlepší vo vyhľadávaní bezpečnostných dier, ich zneužití na testovacie účely, opravovaní a rozoberaní cudzieho softvéru.",
+      "Práve preto ho nedáva verejne: dostanú ho len schválení partneri v novej prísnejšej úrovni prístupu. Ten istý nástroj, ktorý pomáha diery opravovať, by totiž útočníkom pomohol ich zneužiť."
+     ],
+     "whyItMatters": "Ukazuje trend, že najsilnejšie bezpečnostné modely budú uzavreté za preverovaním, podobne ako to robia aj OpenAI a Anthropic.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Blog Google",
+       "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "title": "Obrázky, video a hudba",
+   "kicker": "Generovanie médií",
+   "icon": "film",
+   "items": [
+    {
+     "id": "muse-video-2",
+     "title": "Meta vydala Muse Video 2 a skočila s ním rovno na prvé miesto rebríčka video modelov",
+     "dateText": "streda 16. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Meta, v aplikácii aj cez API"
+      }
+     ],
+     "keyFact": {
+      "value": "1. miesto",
+      "label": "v aréne videí Artificial Analysis, o 50 bodov pred druhým"
+     },
+     "body": [
+      "Meta v stredu vydala Muse Video 2 a obrázkový Muse Image 2. Video model vytvára klipy aj so zvukom z textu a z ukážok, ktoré mu dáš, napríklad fotky, videa či zvuku. Klip vieš predĺžiť do ďalšieho záberu a postavy ostávajú rovnaké naprieč scénami, čo bol doteraz častý problém.",
+      "Dostupný je v aplikácii Muse aj cez API, jedno video sa vyrába jednu až štyri minúty. Meta k nemu pribalila aj hotovú „zručnosť“, s ktorou ho vedia používať AI agenti. Podľa správ na X zvládne viacscénové videá do 30 sekúnd.",
+      "V nezávislej [[aréne|elo]] Artificial Analysis, kde ľudia naslepo porovnávajú dvojice videí, sa verzia v rozlíšení 720p hneď dostala na prvé miesto s 1 259,5 bodu pred PixVerse V7 s 1 209 bodmi."
+     ],
+     "whyItMatters": "Meta bola vo videu doteraz mimo špičky a teraz je naraz na vrchu, a to s okamžitým prístupom pre vývojárov. Konkurencia vo videu je taká tvrdá, že líder sa mení takmer každý týždeň.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Blog Meta AI",
+       "href": "https://research.meta.ai/blog/muse-video2-and-image2"
+      }
+     ]
+    },
+    {
+     "id": "seedance-2-6",
+     "title": "ByteDance odpovedá novým Seedance 2.6 s lepšími úpravami a predlžovaním videí",
+     "dateText": "streda 16. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "ByteDance · Čína"
+      }
+     ],
+     "body": [
+      "ByteDance, majiteľ TikToku, ohlásil na svojej konferencii video model Seedance 2.6 vo veľkej aj rýchlej verzii Flash. Oproti predchodcovi má plynulejší pohyb, lepšie drží zadanie a postavy medzi zábermi a zlepšili sa úpravy aj predlžovanie hotových klipov.",
+      "Nasadzuje sa tento týždeň, pre vývojárov príde neskôr. Podľa správ na X zvládne v aplikácii CapCut 45-sekundové klipy a až 70 ukážkových obrázkov."
+     ],
+     "whyItMatters": "Seedance je hlavný konkurent Klingu a Google Veo; cez CapCut sa k nemu dostanú milióny bežných tvorcov.",
+     "terms": [],
+     "links": [
+      {
+       "label": "TechNode",
+       "href": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "AI, ktorá robí veci za teba",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "claude-code-mcp-events",
+     "title": "Claude Code sa naučil reagovať na udalosti, nielen čakať na príkazy",
+     "dateText": "tento týždeň",
+     "tags": [
+      {
+       "kind": "preview",
+       "label": "Beta pre Pro, Max a Ultra"
+      }
+     ],
+     "body": [
+      "Nové verzie Claude Code, programovacieho asistenta od Anthropicu, priniesli odber udalostí z [[MCP serverov|mcp]]. Agent tak môže sám zareagovať, keď sa niečo stane, napríklad pribudne úloha alebo spadne test, namiesto toho, aby sa stále dookola pýtal.",
+      "Pribudol aj vstavaný doplnok, ktorý počas práce hľadá v dokumentácii Claude, a výzva na prihlásenie, keď si pripojená služba vypýta overenie. Zvyšok sú opravy chýb z predošlých verzií. Anthropic popri tom vydal aj oficiálnu knižnicu pre programovací jazyk Rust, zatiaľ v betaverzii."
+     ],
+     "whyItMatters": "Agenti reagujúci na udalosti sú krok od asistenta, ktorého treba stále postrčiť, k pomocníkovi, ktorý beží na pozadí a ozve sa sám.",
+     "terms": [
+      {
+       "key": "mcp",
+       "term": "MCP server",
+       "explain": "Pripojenie podľa otvoreného štandardu Model Context Protocol, cez ktoré AI používa cudzie nástroje a dáta, napríklad kalendár, GitHub alebo databázu."
+      }
+     ],
+     "links": [
+      {
+       "label": "Zoznam zmien Claude Code",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+      },
+      {
+       "label": "Rust knižnica Claude",
+       "href": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust"
+      }
+     ]
+    },
+    {
+     "id": "gemini-mac",
+     "title": "Gemini na Macu ovláda počítač zadarmo a pozná aj Apple aplikácie, no na Slovensku zatiaľ nie",
+     "dateText": "utorok 15. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "USA, India, Japonsko, Kórea"
+      }
+     ],
+     "body": [
+      "Aplikácia Gemini pre Mac dostala ovládanie počítača zadarmo pre osobné účty, zatiaľ len v štyroch krajinách a po anglicky. Beží na vlastnej virtuálnej obrazovke, takže ty môžeš medzitým normálne pracovať.",
+      "Zároveň sa napojila na Apple Mail, Poznámky, Pripomienky, Kalendár a Správy. Je to priama odpoveď na pondelkový Skydive od OpenAI, ktorý je však len pre platiacich."
+     ],
+     "whyItMatters": "Ovládanie počítača sa rýchlo mení z drahej novinky na bežnú funkciu zadarmo, len Európa zatiaľ čaká.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Novinky v Gemini",
+       "href": "https://gemini.google/release-notes/"
+      }
+     ]
+    },
+    {
+     "id": "grok-bot-code-mode",
+     "title": "Grok Bot premieňa rutiny na opakovateľné skripty",
+     "dateText": "utorok 15. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Týka sa aj tohto digestu"
+      }
+     ],
+     "body": [
+      "Podľa článku na tao.media pribudol v Grok Bote takzvaný code mode: bot volá nástroje cez kód a opakované rutiny si uloží ako skript, ktorý potom beží bez toho, aby všetko zakaždým premýšľal odznova.",
+      "Podľa článku bežia zložité rutiny dvakrát rýchlejšie a spotrebujú asi o 30 percent menej [[tokenov|token]]. Oficiálny zoznam zmien sme nekontrolovali."
+     ],
+     "whyItMatters": "Rutiny ako tento ranný digest môžu bežať rýchlejšie a lacnejšie.",
+     "terms": [],
+     "links": [
+      {
+       "label": "tao.media",
+       "href": "https://www.tao.media/grok-bot-adds-code-mode-to-turn-routines-into-reusable-scripts/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech",
+   "kicker": "Čipy, firmy, peniaze",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "chips-china-rebound",
+     "title": "Čipové firmy sa odrazili po správach, že USA môžu povoliť viac čipov do Číny",
+     "dateText": "streda 16. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Burza"
+      }
+     ],
+     "keyFact": {
+      "value": "+9,3 %",
+      "label": "AMD za jediný deň"
+     },
+     "body": [
+      "Po týždňoch pádov sa v stredu čipové akcie výrazne zdvihli. Podľa The Motley Fool pomohli správy, že prezident Trump by mohol po stretnutí so Si Ťin-pchingom na summite G20 v Miami spolupracovať na širšom prístupe Číny k AI čipom.",
+      "Nvidia ráno ešte padla na nové ročné minimum 118,25 dolára, no zatvorila na 123,28 dolára, čo je plus 3,4 percenta. AMD vyskočila o 9,3 percenta a Micron, ktorý dnes po burze zverejní výsledky, o takmer 8 percent. Nvidia však stále stojí zhruba na polovici októbrového maxima a otázky okolo jej šéfa a vývozných pravidiel nezmizli."
+     ],
+     "whyItMatters": "Cena čipových firiem je barometrom nálady okolo celej AI. Jeden dobrý deň ešte neznamená obrat, ale ukazuje, ako veľmi trh visí na politike voči Číne.",
+     "terms": [],
+     "links": [
+      {
+       "label": "The Motley Fool",
+       "href": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+      },
+      {
+       "label": "AP News",
+       "href": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "Google a vyrovnanie s FTC za miliardu dolárov kvôli funkciám Gemini pre deti: zatiaľ len správy na X, oficiálne neoverené.",
+  "Anthropic na rekordnej cene okolo 135 dolárov a rokovania o 17 miliardách dolárov dlhu: len správy na X; v akciách uvádzame overenú záverečnú cenu.",
+  "Juice 1 od MagicPath, SenseNova 6.9 Flash, vypínač AI vo Photoshope a Sakana Code: menšie alebo neoverené správy.",
+  "Opakovania bez novej správy: Skydive, ChatGPT Chat a Work, Kling 4.5 Preview, Claude widgety, vypínanie starších GPT-4o v API v januári."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny zo štvrtka 17. decembra okolo 6:20 SEČ (Coinbase, Kraken, alternative.me); zmena je oproti včerajšiemu digestu. Akcie podľa záverečných cien zo stredy 16. decembra (Yahoo Finance), americká burza sa otvára dnes o 15:30 SEČ.",
+  "summary": "Streda bola na Wall Street najlepším dňom od Dňa vďakyvzdania: S&P 500 pridal 1,17 percenta, Nasdaq 1,48 percenta a Dow Jones 0,43 percenta. Ťahali to čipové firmy po správach, že USA by mohli uvoľniť vývoz AI čipov do Číny, a dobré výsledky Oraclu z tohto týždňa. Dnes večer po zatvorení burzy zverejní výsledky Micron, výrobca pamätí pre AI servery, čo bude ďalší test nálady.",
+  "btc": {
+   "priceUsd": 45033,
+   "priceEur": 42186,
+   "changePct": 0.17,
+   "changePctEur": 0.78,
+   "low24h": 42451,
+   "high24h": 45322,
+   "mood": "bearish",
+   "moodLabel": "Stabilizácia na dne",
+   "comment": "Bitcoin stojí na približne 45 030 dolároch, teda okolo 42 190 eur, prakticky rovnako ako včera ráno. Za posledných 24 hodín však podľa Krakenu klesol až na 42 450 dolárov a potom sa vrátil, takže kolísanie je stále veľké. [[Index strachu a chamtivosti|fear-greed]] sa zdvihol zo 6 na 8 bodov zo 100, stále hlboko v extrémnom strachu. Trend ostáva [[medvedí|bearish]]; na rozdiel od akcií sa stredajšia úľava na burze do bitcoinu takmer nepreniesla.",
+   "links": [
+    {
+     "label": "Coinbase",
+     "href": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+     "label": "Kraken",
+     "href": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://alternative.me/crypto/fear-and-greed-index/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 123.28,
+    "changePct": 3.41,
+    "comment": "Ráno nové ročné minimum 118,25 dolára, potom odraz po správach o možnom vývoze čipov do Číny."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 454.45,
+    "changePct": 9.3,
+    "comment": "Najväčší skokan medzi veľkými čipovými firmami."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 801.79,
+    "changePct": 7.87,
+    "comment": "Dnes po burze zverejní výsledky za štvrťrok."
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 112.42,
+    "changePct": 3.79,
+    "comment": "Pokračuje v raste po výsledkoch z pondelka."
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 677.91,
+    "changePct": 3.07,
+    "comment": "Hore v deň vydania Muse Video 2."
+   },
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 131.4,
+    "changePct": 1.69,
+    "comment": "Ďalší rast, akcia je vysoko nad úpisovou cenou 83 dolárov."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 266,
+    "changePct": 1.31,
+    "comment": "Mierne hore s trhom."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 422.29,
+    "changePct": 0,
+    "comment": "Bez zmeny, trh ho tentoraz obišiel."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 363.56,
+    "changePct": -0.72,
+    "comment": "Mierne nižšie po dvoch rastových dňoch."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "AP: najlepší deň za týždne",
+    "href": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf"
+   },
+   {
+    "label": "The Motley Fool: Nvidia a Čína",
+    "href": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+   },
+   {
+    "label": "Micron: termín výsledkov",
+    "href": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/"
+   }
+  ],
+  "terms": [
+   {
+    "key": "fear-greed",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+   },
+   {
+    "key": "bearish",
+    "term": "Medvedí (bearish) trend",
+    "explain": "Obdobie, keď ceny skôr klesajú a investori sú pesimistickí. Opak je býčí (bullish) trend."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-17.json",
+  "note": "Novinka je v rebríčku videí: Meta Muse Video 2 v rozlíšení 720p vstúpila rovno na prvé miesto s 1 259,5 bodu Elo, o 50 bodov pred doterajším lídrom PixVerse V7. Taký rozdiel znamená, že ľudia by jej video pri porovnaní naslepo vybrali zhruba v 57 prípadoch zo 100. Z prvej päťky vypadol Wan 3.0. Jazykové modely sú bez zmeny, vedie Claude Fable 5.2 so 64,8 bodu pred GPT-6.3 Astra so 64 bodmi."
+ }
+}
