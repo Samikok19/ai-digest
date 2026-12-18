@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-18",
+  "label": "Piatok 18. decembra 2026",
+  "shortLabel": "Pi 18. 12.",
+  "greeting": "Dobré ráno, Samuel.",
+  "intro": "Európsky Mistral spolu s Nvidiou vydal otvorené modely Mistral 5 Nano a Flash, ktoré v pomere výkonu a ceny priamo vyzývajú čínsky DeepSeek. Veľký pohyb prišiel aj na Wall Street: po upokojujúcom svedectve amerického ministra obchodu vyskočila Nvidia aj AMD o takmer dvanásť percent a americké úrady zároveň zatvorili právnu medzeru pri preberaní AI startupov.",
+  "highlights": [
+    "Francúzsky Mistral s Nvidiou vydal otvorené modely Mistral 5 Nano a Flash, verzia Flash nastúpila na 18. miesto v Artificial Analysis.",
+    "Thinking Machines Lab otvoril na vyskúšanie model Inkling Interaction, ktorý priebežne sleduje obraz aj hlas a popri rozhovore spúšťa úlohy.",
+    "Perplexity spustilo kódovacieho agenta Perplexity for Engineering, Claude Code pridal prísnejšie pravidlá pre nástroje a Raycast vydal Mac aplikáciu pre agentov.",
+    "Americké ministerstvo spravodlivosti a FTC zaradili tiché skupovanie AI tímov s licenciou pod povinnú protimonopolnú kontrolu.",
+    "Wall Street má za sebou silný obrat: Nasdaq stúpol o vyše štyri percentá, Nvidia a AMD takmer o dvanásť, no bitcoin ostáva okolo 44,5 tisíca dolárov."
+  ],
+  "weekHighlights": [
+    {
+      "date": "piatok 11. decembra",
+      "text": "OpenAI vydalo GPT-6.3 Astra, model, ktorý priamo rozumie zvuku aj videu. V nezávislom rebríčku Artificial Analysis je druhý, necelý bod za Claude Fable 5.2, no úlohy rieši asi štyrikrát lacnejšie."
+    },
+    {
+      "date": "piatok 11. až utorok 15. decembra",
+      "text": "OpenAI zverejnilo počítačovo overiteľné dôkazy Riemannovej hypotézy a ďalších slávnych problémov, nezávislé kontroly vrátane MIT nenašli chybu. Ešte sa preveruje, či formálne zadania presne zodpovedajú tomu, čo tvrdia sprievodné články."
+    },
+    {
+      "date": "štvrtok 17. decembra",
+      "text": "Francúzsky Mistral spolu s Nvidiou vydal otvorené modely Mistral 5 Nano a Flash, najsilnejšiu západnú otvorenú konkurenciu čínskemu DeepSeeku v pomere výkonu a ceny. Mistral 5 Flash hneď nastúpil na 18. miesto rebríčka Artificial Analysis tesne za DeepSeek V4.1 Flash."
+    },
+    {
+      "date": "streda 9. až štvrtok 17. decembra",
+      "text": "Po týždni prepadov pre sadzby Fedu a obavy z vývozu čipov prišiel vo štvrtok na Wall Street prudký obrat: Nasdaq vyskočil o vyše štyri percentá a Nvidia s AMD takmer o dvanásť percent po tom, čo minister obchodu v Senáte zmiernil obavy z exportného škandálu. Bitcoin sa však zatiaľ drží nízko okolo 44,5 tisíca dolárov pri extrémnom strachu."
+    }
+  ],
+  "leadId": "mistral-5-nemochonks",
+  "sections": [
+    {
+      "id": "llm",
+      "title": "Jazykové modely",
+      "kicker": "Chatboty a „mozgy“ AI",
+      "icon": "brain",
+      "items": [
+        {
+          "id": "mistral-5-nemochonks",
+          "title": "Francúzsky Mistral s Nvidiou vydal otvorené modely Mistral 5, ktoré cenou vyzývajú čínsky DeepSeek",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "eu",
+              "label": "Európsky model · Francúzsko"
+            },
+            {
+              "kind": "open",
+              "label": "Otvorené váhy"
+            },
+            {
+              "kind": "preview",
+              "label": "Preview"
+            }
+          ],
+          "keyFact": {
+            "value": "422 miliárd",
+            "label": "parametrov vo verzii Flash, naraz pracuje 24 miliárd"
+          },
+          "body": [
+            "Parížsky Mistral v partnerstve s Nvidiou zverejnil vo štvrtok skorú verziu dvoch modelov s [[otvorenými váhami|open-weights]]: menší Mistral 5 Nano a väčší Mistral 5 Flash. Oba používajú architektúru [[zmesi expertov|moe]], takže pri odpovedi zapájajú len malú časť svojich [[parametrov|params]]. Menší Nano má dokopy 95 miliárd parametrov, no naraz pracuje len 7 miliárd, takže sa zmestí na jedinú grafickú kartu Nvidia Hopper. Väčší Flash má 422 miliárd parametrov s 24 miliardami aktívnych.",
+            "Ceny cez [[API|api]] sú mimoriadne nízke: pri verzii Nano 10,5 centu za vstup a 30 centov za výstup na milión [[tokenov|token]], pri verzii Flash 21 centov a 60 centov. V nezávislom rebríčku [[Artificial Analysis|aa]] nastúpil Mistral 5 Flash rovno na 18. miesto so skóre 40,4 bodu, tesne za čínskym DeepSeek V4.1 Flash.",
+            "Váhy si možno stiahnuť z Hugging Face aj cez torrent pod licenciou Mistral Ecosystem Open-Weight 5, čo je upravená licencia MIT: pre vývojárov a bežné firmy je zadarmo, no najväčší komerční prevádzkovatelia cloudu majú osobitné podmienky."
+          ],
+          "whyItMatters": "Trhu s najlepšími modelmi dominujú americké firmy OpenAI, Anthropic a Google, kým otvorené modely v posledných mesiacoch ovládli čínske laboratóriá. Silný európsky otvorený model dáva firmám v Európe rýchlu, lacnú a nezávislejšiu alternatívu, ktorú si vedia spustiť aj na vlastných serveroch.",
+          "terms": [
+            {
+              "key": "open-weights",
+              "term": "Otvorené váhy (open weights)",
+              "explain": "Výrobca zverejní hotové čísla, ktoré tvoria natrénovaný model, takže si ho firmy a nadšenci môžu stiahnuť a spúšťať na vlastnom hardvéri bez posielania dát cudziemu cloudu."
+            },
+            {
+              "key": "moe",
+              "term": "Zmes expertov (MoE)",
+              "explain": "Spôsob stavby AI modelu, ktorý je rozdelený na menšie špecializované časti. Pri každej otázke sa zapnú len tie potrebné, takže model je rýchlejší a lacnejší než rovnako veľký klasický model."
+            },
+            {
+              "key": "params",
+              "term": "Parametre modelu",
+              "explain": "Vnútorné číselné nastavenia, ktoré sa AI naučí počas tréningu. Zjednodušene určujú veľkosť a kapacitu modelu, podobne ako počet spojení v mozgu."
+            },
+            {
+              "key": "api",
+              "term": "API",
+              "explain": "Programové rozhranie, cez ktoré môžu vývojári zapojiť AI model priamo do svojich aplikácií, webov alebo firemných nástrojov."
+            }
+          ],
+          "links": [
+            {
+              "label": "Oznámenie Mistralu",
+              "href": "https://mistral.ai/news/mistral-5/"
+            }
+          ]
+        },
+        {
+          "id": "inkling-interaction",
+          "title": "Thinking Machines Lab ukázal model Inkling Interaction, ktorý priebežne sleduje obraz aj reč a popri tom pracuje",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "preview",
+              "label": "Playground a čakacia listina"
+            }
+          ],
+          "body": [
+            "Laboratórium Thinking Machines Lab predstavilo [[multimodálny|multimodal]] model Inkling Interaction, ktorý nefunguje ako klasický chat na striedačku. Je neustále aktívny, v reálnom čase sleduje, čo človek vidí na obrazovke, hovorí a robí, a sám vyhodnocuje, kedy má zmysel vstúpiť do reči.",
+            "Zaujímavou novinkou je, že popri plynulom rozhovore dokáže na pozadí paralelne spúšťať [[agentické úlohy|agent]], napríklad vyhľadávanie na webe, tvorbu webstránky alebo jednoduchých 3D scén, bez toho, aby musel konverzáciu prerušiť a čakať. Záujemcovia si ho už môžu vyskúšať vo webovom prostredí firmy a prihlásiť sa na čakaciu listinu pre rozhranie Interaction API."
+          ],
+          "whyItMatters": "Ide o ďalší praktický krok od písania správ do okienka k asistentovi, ktorý sedí pri tebe ako kolega a kým sa s ním rozprávaš, rovno na pozadí pripravuje podklady.",
+          "terms": [
+            {
+              "key": "multimodal",
+              "term": "Multimodálny model",
+              "explain": "AI, ktorá nepracuje iba s textom, ale rozumie naraz aj obrazu, zvuku či videu."
+            },
+            {
+              "key": "agent",
+              "term": "AI agent",
+              "explain": "Program postavený na jazykovom modeli, ktorý nielen odpovedá, ale vie aj samostatne vykonávať kroky, napríklad hľadať na webe, upravovať súbory alebo spúšťať príkazy."
+            }
+          ],
+          "links": [
+            {
+              "label": "Blog Thinking Machines Lab",
+              "href": "https://thinkingmachines.ai/news/inkling-interaction/"
+            }
+          ]
+        },
+        {
+          "id": "meta-muse-realtime-voice",
+          "title": "Meta sprístupnila vývojárom svoj hlasový systém Muse Realtime Voice cez API",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "Meta, cez API"
+            }
+          ],
+          "body": [
+            "Meta otvorila svoj hlasový systém Muse Realtime Voice, doteraz známy z aplikácie Muse, aj externým vývojárom cez Meta Model API. Funguje priamo z reči na reč, takže nemusí najprv pomaly prepisovať hlas na text a až potom odpovedať.",
+            "Pod kapotou pritom prepája rýchly konverzačný hlasový model s hlbším textovým modelom určeným na [[uvažovanie|reasoning]] a volanie externých nástrojov. Prichádza len deň po tom, čo Google sprístupnil vývojárom svoj plne duplexný hlasový model Gemini Live Duplex 1."
+          ],
+          "whyItMatters": "Konkurencia v živom hlase sa prudko zahusťuje: vývojári majú zrazu na výber z viacerých veľkých platforiem, čo zrýchli nástup prirodzených hlasových asistentov v aplikáciách aj zákazníckej podpore.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Dokumentácia Meta",
+              "href": "https://dev.meta.ai/docs/muse-realtime-voice"
+            }
+          ]
+        },
+        {
+          "id": "smolswarm-9b",
+          "title": "Hugging Face zverejnil malý model SmolSwarm, ktorý učí malé modely spolupracovať v rojoch",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorený model a recept"
+            },
+            {
+              "kind": "device",
+              "label": "9 miliárd parametrov"
+            }
+          ],
+          "body": [
+            "Komunitná platforma Hugging Face vydala otvorený model SmolSwarm s deviatimi miliardami parametrov spolu s kompletným návodom na jeho tréning. Používa metódu [[sebadestilácie|self-distillation]], pri ktorej sa menší model učí z lepších riešení vytvorených spoluprácou viacerých agentov.",
+            "Cieľom je, aby si viacero malých agentov vedelo rozdeliť prácu a vzájomne si pomáhať s dramaticky nižšou spotrebou tokenov pri porovnateľnej kvalite výsledku. Keďže model je malý, dá sa prevádzkovať oveľa lacnejšie a na skromnejšom hardvéri než veľké cloudové modely."
+          ],
+          "whyItMatters": "Ak sa ukáže, že malé a lacné modely vedia v tíme nahradiť drahé obrie modely pri časti rutinných úloh, výrazne to zníži cenu automatizácie pre menšie firmy aj jednotlivcov.",
+          "terms": [
+            {
+              "key": "self-distillation",
+              "term": "Sebadestilácia (self-distillation)",
+              "explain": "Spôsob tréningu, pri ktorom model najprv nájde kvalitné riešenie náročnejšou cestou, napríklad viacerými krokmi alebo v skupine, a potom sa z týchto vlastných výsledkov naučí odpovedať rýchlejšie a úspornejšie."
+            }
+          ],
+          "links": [
+            {
+              "label": "Blog Hugging Face",
+              "href": "https://huggingface.co/blog/smolswarm"
+            }
+          ]
+        },
+        {
+          "id": "xai-grok-roadmap",
+          "title": "Elon Musk prezradil plán xAI: budúci týždeň príde Grok 4.8 a na Štedrý deň začnú trénovať obrovský model",
+          "dateText": "piatok 18. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "xAI · plán vydaní"
+            }
+          ],
+          "body": [
+            "Elon Musk na sieti X zverejnil konkrétny harmonogram najbližších modelov firmy xAI. Už budúci týždeň má vyjsť Grok 4.8 so zhruba 1,7 bilióna parametrov, ktorý je teraz v záverečnej fáze [[posilňovaného učenia|rl]]. Podľa Muska pôjde o veľký skok oproti verzii 4.7, hoci ešte nemá mieriť na prvé miesto v rebríčkoch.",
+            "O tri až štyri týždne má nasledovať Grok 4.9 s 1,8 bilióna parametrov a takzvanou [[slučkovou architektúrou|looped-arch]], pri ktorej model opakovane prechádza tými istými vrstvami, aby hlbšie premýšľal bez zväčšovania pamäte. Na Štedrý deň chce xAI spustiť tréning ešte väčšieho slučkového modelu s 3,6 bilióna parametrov."
+          ],
+          "whyItMatters": "Potvrdzuje sa, že veľké laboratóriá hľadajú nové architektúry, ako z modelov vyťažiť lepšie uvažovanie bez nekonečného zväčšovania čipov. Pri Muskových termínoch však treba počítať s tým, že sa v praxi často posúvajú.",
+          "terms": [
+            {
+              "key": "rl",
+              "term": "Posilňované učenie (RL)",
+              "explain": "Fáza tréningu, v ktorej model rieši úlohy a dostáva odmenu za správny postup či odpoveď, vďaka čomu sa učí lepšie uvažovať."
+            },
+            {
+              "key": "looped-arch",
+              "term": "Slučková architektúra (looped transformer)",
+              "explain": "Konštrukcia modelu, ktorá nechá informáciu prejsť tými istými vrstvami viackrát za sebou. Model tak vie dlhšie „premýšľať“ bez toho, aby musel mať násobne viac parametrov."
+            }
+          ],
+          "links": [
+            {
+              "label": "Príspevok Elona Muska na X",
+              "href": "https://x.com/elonmusk/status/2133743338071212488"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "Agenti a nástroje",
+      "kicker": "AI, ktorá robí veci za teba",
+      "icon": "bot",
+      "items": [
+        {
+          "id": "perplexity-for-engineering",
+          "title": "Perplexity vstupuje medzi kódovacích agentov s novým prostredím Perplexity for Engineering",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "Perplexity"
+            }
+          ],
+          "body": [
+            "Vyhľadávacia AI firma Perplexity spustila nový produkt Perplexity for Engineering, zameraný priamo na vývojárov. Ide o kódovacieho agenta a pracovné prostredie, ktoré prepája lokálny počítač vývojára, vzdialené servery aj cloud do jedného rozhrania.",
+            "Podľa oznámenia firmy dokáže riadiť špičkové jazykové modely a udržiavať stálych pomocníkov nazvaných Teammates, ktorí si pamätajú kontext projektu. Perplexity sa tak priamo stavia vedľa nástrojov ako Claude Code či Cursor."
+          ],
+          "whyItMatters": "Boj o programátorov a technické tímy je dnes najlukratívnejšou časťou AI trhu. Čím viac silných nástrojov súperí v jednom priestore, tým rýchlejšie pribúdajú praktické funkcie a klesá závislosť od jediného dodávateľa.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Blog Perplexity",
+              "href": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+            }
+          ]
+        },
+        {
+          "id": "claude-code-quick-write",
+          "title": "Claude Code pridal prísnejšie pravidlá pre nástroje a Claude na počítači vie diktovať do iných aplikácií",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Bezpečnostné pravidlá"
+            },
+            {
+              "kind": "preview",
+              "label": "Quick Write v bete"
+            }
+          ],
+          "body": [
+            "Anthropic vydal aktualizáciu Claude Code 2.1.352. Najpraktickejšou bezpečnostnou novinkou je možnosť nastaviť pravidlá zákazu alebo pýtania sa na potvrdenie pre konkrétny parameter nástroja cez [[MCP|mcp]], nielen pre celý nástroj naraz. Pribudla aj kontrola na seba nadväzujúcich zmien v kóde, teda takzvaných reťazených žiadostí o zlúčenie, a lepšie prehliadanie zmien naprieč viacerými repozitármi.",
+            "Paralelne dostala aplikácia Claude pre počítače skúšobnú funkciu Quick Write pre všetkých používateľov od bezplatnej až po najvyššie platené verzie. Cez klávesovú skratku dovolí hlasovo diktovať alebo nechať si navrhnúť odpoveď priamo v takmer ľubovoľnej inej aplikácii na počítači."
+          ],
+          "whyItMatters": "Jemnejšie bezpečnostné pravidlá pre nástroje znižujú riziko, že agent omylom spraví nechcený zásah, a hlasové diktovanie v celej pracovnej ploche robí z AI bežný každodenný nástroj aj mimo chatu.",
+          "terms": [
+            {
+              "key": "mcp",
+              "term": "MCP (Model Context Protocol)",
+              "explain": "Otvorený štandard, akýsi univerzálny konektor, cez ktorý sa AI vie bezpečne pripojiť k aplikáciám a dátam, napríklad k e-mailu, kalendáru alebo kódu."
+            }
+          ],
+          "links": [
+            {
+              "label": "Zoznam zmien Claude Code",
+              "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+            }
+          ]
+        },
+        {
+          "id": "codex-0179-raycast-agents",
+          "title": "OpenAI spevnilo ochranu v Codexe a Raycast vydal bezplatnú Mac aplikáciu pre AI agentov",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Opravy sandboxu"
+            },
+            {
+              "kind": "device",
+              "label": "Raycast pre Mac"
+            }
+          ],
+          "body": [
+            "OpenAI vydalo stabilnú verziu nástroja Codex s označením 0.179.0. Popri pripínaní cloudových úloh a lepšom ovládaní z klávesnice priniesla hlavne bezpečnostné opravy [[sandboxu|sandbox]]: ak chce agent zopakovať príkaz mimo chráneného prostredia, musí si vypýtať samostatné schválenie, a pribudla aj ochrana symbolických odkazov v režime iba na čítanie. Zároveň vyšiel doplnok Exa na agentické vyhľadávanie na webe v ChatGPT aj Codexe.",
+            "V ten istý deň vydala obľúbená vývojárska firma Raycast samostatnú aplikáciu Raycast Agents pre Mac. Je určená na dlhšie kódovacie aj pracovné úlohy s agentmi a funguje zadarmo s už existujúcim predplatným Claude alebo ChatGPT."
+          ],
+          "whyItMatters": "Agenti sa presúvajú z terminálu do prehľadných desktopových aplikácií a zároveň sa sprísňujú mantinely, aby pri chybe nemohli poškodiť zvyšok počítača.",
+          "terms": [
+            {
+              "key": "sandbox",
+              "term": "Sandbox (pieskovisko)",
+              "explain": "Oddelené a obmedzené prostredie v počítači, v ktorom môže AI spúšťať príkazy alebo kód bez toho, aby zasiahla do zvyšku systému a osobných súborov."
+            }
+          ],
+          "links": [
+            {
+              "label": "Vydanie OpenAI Codex 0.179.0",
+              "href": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+            },
+            {
+              "label": "Blog Raycast",
+              "href": "https://www.raycast.com/blog/introducing-raycast-agents"
+            }
+          ]
+        },
+        {
+          "id": "google-workspace-ai-rules",
+          "title": "Google má od februára sprísniť pravidlá pre externých AI agentov v Gmaile a na Disku",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Pravidlá platné od februára 2027"
+            }
+          ],
+          "body": [
+            "Podľa technologických správ zavádza Google od 1. februára 2027 nové pravidlá pre externé AI nástroje, ako sú Claude či ChatGPT, keď pracujú s firemným alebo osobným balíkom Google Workspace. Budú musieť pristupovať cez oficiálne Google [[MCP|mcp]] servery alebo príkazový riadok a mazať indexované dáta aj dlhodobú pamäť najneskôr po 30 dňoch.",
+            "Vlastný asistent Gemini má byť z týchto obmedzení vyňatý ako interný nástroj Googlu. Primárny dokument Googlu zatiaľ nie je verejne potvrdený, no téma vyvolala veľkú pozornosť medzi tvorcami konektorov."
+          ],
+          "whyItMatters": "Ak sa pravidlo potvrdí v tejto podobe, externí asistenti nebudú môcť držať dlhodobú pamäť nad staršími e-mailami a dokumentmi na Disku, čo dáva Googlu a Gemini citeľnú výhodu.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Správa na PPC Land",
+              "href": "https://ppc.land/google-forces-outside-ai-agents-onto-its-workspace-servers-from-february-1/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "kicker": "Čipy, firmy, peniaze",
+      "icon": "chip",
+      "items": [
+        {
+          "id": "doj-ftc-reverse-acquihires",
+          "title": "Americké úrady zatvorili právnu medzeru, cez ktorú giganti ticho skupovali AI startupy",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Protimonopolná kontrola · USA"
+            }
+          ],
+          "body": [
+            "Americké ministerstvo spravodlivosti a Federálna obchodná komisia (FTC) vydali spoločné stanovisko k takzvaným [[obráteným prevzatiam tímov|reverse-acquihire]]. Ide o obľúbený trik posledných rokov, keď veľká technologická firma formálne nekúpi celý AI startup, ale zaplatí miliardy za nevýhradnú licenciu na jeho technológiu a zároveň preberie zakladateľov aj kľúčových výskumníkov.",
+            "Úrady teraz jasne oznámili, že ak takáto kombinácia prekročí zákonom stanovené finančné limity, posudzuje sa ako prevzatie majetku a firmy ju musia vopred nahlásiť protimonopolným orgánom. Doteraz sa týmto spôsobom dalo obísť zdĺhavé schvaľovanie fúzií."
+          ],
+          "whyItMatters": "Pre veľké technologické firmy bude oveľa ťažšie potichu „vybrakovať“ sľubný AI startup bez toho, aby do toho zasiahol štát. Menším nezávislým laboratóriám to môže dať väčší priestor na prežitie, no startupom sa zároveň zúži jedna z ľahších ciest k predaju.",
+          "terms": [
+            {
+              "key": "reverse-acquihire",
+              "term": "Obrátené prevzatie tímu (reverse acquihire)",
+              "explain": "Dohoda, pri ktorej veľká firma formálne nekúpi celý startup, ale kúpi si licenciu na jeho technológiu a zamestná kľúčových ľudí. Doteraz sa tak obchádzala protimonopolná kontrola."
+            }
+          ],
+          "links": [
+            {
+              "label": "Spoločné vyhlásenie Ministerstva spravodlivosti USA",
+              "href": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-lutnick-rally",
+          "title": "Svedectvo amerického ministra obchodu upokojilo strach okolo Nvidie a akcia vyskočila o takmer dvanásť percent",
+          "dateText": "štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "money",
+              "label": "Nvidia +11,75 %"
+            }
+          ],
+          "body": [
+            "Po týždni prudkých pádov sa vo štvrtok na americkej burze vrátila dôvera k čipovým firmám. Americký minister obchodu Howard Lutnick počas vypočúvania v Senáte zmiernil obavy okolo exportného škandálu Nvidie: uviedol, že šéf firmy Jensen Huang neohrozil národnú bezpečnosť a že priamy tok čipov do Číny je nepravdepodobný.",
+            "Akcie Nvidie po tom vyskočili o 11,75 percenta na 137,77 dolára a pridali zhruba 350 miliárd dolárov trhovej hodnoty. Popri tom sa objavili správy na sieti X, že Nvidia pri budúcich serveroch Vera Rubin 200 v zahraničí zvažuje model, v ktorom si ponechá vlastníctvo hardvéru a bude sa deliť o výnosy z prenájmu."
+          ],
+          "whyItMatters": "Nvidia je kľúčovým barometrom nálady okolo celej umelej inteligencie. Upokojenie napätia okolo vývozných pravidiel okamžite zdvihlo prakticky celý technologický sektor, hoci akcia je stále hlboko pod svojím októbrovým maximom.",
+          "terms": [],
+          "links": [
+            {
+              "label": "CNN Business: Wall Street a Lutnick",
+              "href": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks"
+            },
+            {
+              "label": "NBC News: technologické akcie pridali 1,5 bilióna",
+              "href": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198"
+            }
+          ]
+        },
+        {
+          "id": "us-states-ai-lawsuit",
+          "title": "Štyri americké štáty zažalovali veľké americké aj čínske AI firmy a žiadajú nezávislý dohľad",
+          "dateText": "streda 16. až štvrtok 17. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Súdny spor · USA"
+            }
+          ],
+          "body": [
+            "Generálni prokurátori štyroch amerických štátov, Rhode Island, Kentucky, New Mexico a New Hampshire, podali federálnu žalobu proti firmám OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba a DeepSeek. Podľa agentúry Reuters žiadajú zavedenie nezávislého bezpečnostného dohľadu a pozastavenie vydávania vysoko rizikových modelov, kým nebudú riadne preverené.",
+            "Hoci podobné žaloby bývajú behom na dlhé trate a často narážajú na kompetenčné spory s federálnou vládou, ide o jasný signál, že právny tlak na AI laboratóriá prichádza už aj priamo od jednotlivých amerických štátov."
+          ],
+          "whyItMatters": "Rozdrobené pravidlá a súdne spory naprieč štátmi môžu firmám skomplikovať a spomaliť uvádzanie nových modelov na americký trh.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Reuters: žaloba amerických štátov",
+              "href": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "Grok Bot 1.12.1 (3D prehliadač, živé karty v chate a vyše 150 konektorov): zatiaľ len správy na X bez overeného oficiálneho zoznamu zmien.",
+    "Fáma „IBM Bob Phoenix“ s predplatným „Bobcoins“ a špekulácie o GPT Image 3: bez reálneho oficiálneho vydania.",
+    "Hedra Labs mINT (z novembra) a Kling 4.5 Preview (zo 14. decembra): staršie správy, ktoré len znova kolujú na sociálnych sieťach.",
+    "Opakovania zo včera bez novej správy: Google Gemini Live Duplex 1, Gemini Titanium, Meta Muse Video 2, Seedance 2.6 a Perplexity Hydra 1 Flash."
+  ],
+  "finance": {
+    "asOfText": "Kryptomeny z piatka 18. decembra okolo 6:20 SEČ (Kraken, Coinbase, alternative.me); zmena je oproti včerajšiemu digestu. Akcie podľa záverečných cien zo štvrtka 17. decembra (Yahoo Finance), americká burza sa otvára dnes o 15:30 SEČ.",
+    "summary": "Štvrtok priniesol na Wall Street mohutný obrat: index S&P 500 pridal 3,19 percenta na 7 196,60 bodu, čo bol jeho druhý najlepší deň v tomto roku, technologický Nasdaq vyskočil o 4,14 percenta a Dow Jones o 2,21 percenta, teda vyše tisíc bodov. Trh potiahli čipové a AI firmy po tom, čo vypočúvanie ministra obchodu Howarda Lutnicka v Senáte zmiernilo strach okolo vývozu čipov Nvidie do Číny. Výrobca pamätí Micron po zatvorení burzy zverejnil tržby 63,6 miliardy dolárov a prekonal očakávania, no akcia v poobchodovaní klesla asi o šesť percent pre vysoké očakávania a výber ziskov.",
+    "btc": {
+      "priceUsd": 44566,
+      "priceEur": 41543,
+      "changePct": -1.04,
+      "changePctEur": -1.52,
+      "low24h": 44276,
+      "high24h": 46455,
+      "mood": "bearish",
+      "moodLabel": "Slabosť napriek rastu akcií",
+      "comment": "Bitcoin sa ráno obchoduje okolo 44 570 dolárov, teda zhruba 41 540 eur, asi o percento nižšie než včera ráno. Počas posledných 24 hodín krátko vyskočil až na 46 455 dolárov po tom, čo prudký pohyb vytlačil špekulantov stávkujúcich na pokles, no zisk neudržal. Tlak vytvárajú najmä americké [[spotové ETF|etf]] na bitcoin, z ktorých podľa trhových dát odtiekla za päť dní v rade vyše miliarda dolárov. [[Index strachu a chamtivosti|fear-greed]] ostáva na 8 bodoch zo 100 v extrémnom strachu a trend je naďalej [[medvedí|bearish]].",
+      "links": [
+        {
+          "label": "Kraken",
+          "href": "https://www.kraken.com/prices/bitcoin"
+        },
+        {
+          "label": "Coinbase",
+          "href": "https://www.coinbase.com/price/bitcoin"
+        },
+        {
+          "label": "Index strachu a chamtivosti",
+          "href": "https://alternative.me/crypto/fear-and-greed-index/"
+        }
+      ]
+    },
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "close": 137.77,
+        "changePct": 11.75,
+        "comment": "Ťahúň dňa po tom, čo svedectvo ministra obchodu zmiernilo obavy z vývozného škandálu."
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "close": 507.18,
+        "changePct": 11.6,
+        "comment": "Prudký skok s čipovým sektorom, pomohlo aj odporúčanie banky Wells Fargo na rok 2027."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "close": 389.05,
+        "changePct": 7.87,
+        "comment": "Silný rast vďaka návratu chuti po firmách okolo AI infraštruktúry."
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron",
+        "close": 859.81,
+        "changePct": 7.24,
+        "comment": "Po burze porazil odhady s tržbami 63,6 miliardy dolárov, v poobchodovaní však ubral okolo šesť percent."
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "close": 120.01,
+        "changePct": 6.75,
+        "comment": "Pokračuje v silnom týždni po pondelkových výsledkoch."
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "close": 279.92,
+        "changePct": 5.23,
+        "comment": "Výrazný rast v rámci širokej technologickej vlny."
+      },
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "close": 137.5,
+        "changePct": 4.64,
+        "comment": "Priblížil sa k doterajšiemu maximu takmer 140 dolárov."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "close": 439.2,
+        "changePct": 4,
+        "comment": "Pridal sa k rastu trhu po stredajšom oddychu."
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "close": 703.8,
+        "changePct": 3.82,
+        "comment": "Prekonala hranicu 700 dolárov v týždni nových video a hlasových modelov."
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "close": 376.03,
+        "changePct": 3.43,
+        "comment": "Zviezla sa nahor spolu so širším trhom."
+      }
+    ],
+    "stocksLinks": [
+      {
+        "label": "AP: S&P 500 pridal 3,2 %",
+        "href": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
+      },
+      {
+        "label": "CNN Business: úľava okolo Nvidie",
+        "href": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks"
+      },
+      {
+        "label": "CNBC: výsledky Micronu",
+        "href": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+      }
+    ],
+    "gem": {
+      "ticker": "TSM",
+      "name": "TSMC (Taiwan Semiconductor)",
+      "close": 357.07,
+      "changePct": 7.1,
+      "why": "Bez ohľadu na to, či v pretekoch o AI čipy získa väčší podiel Nvidia, AMD, Broadcom alebo vlastné čipy Googlu, drvivú väčšinu najpokročilejších procesorov vyrába práve taiwanské TSMC. Aj po štvrtkovom skoku ostáva akcia zhruba o 27 percent pod svojím ročným maximom 487,47 dolára, takže pri stabilizácii dopytu po čipoch ide o zarážajúco priamu stávku na celú AI infraštruktúru bez nutnosti tipovať jedného víťaza.",
+      "risks": "Riziká: geopolitické napätie okolo Taiwanu, zmeny amerických vývozných pravidiel voči Číne a prirodzené výkyvy v objednávkach polovodičov.",
+      "links": [
+        {
+          "label": "Yahoo Finance: TSM",
+          "href": "https://finance.yahoo.com/quote/TSM/"
+        }
+      ],
+      "disclaimer": "Toto nie je investičná rada."
+    },
+    "terms": [
+      {
+        "key": "fear-greed",
+        "term": "Index strachu a chamtivosti",
+        "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+      },
+      {
+        "key": "bearish",
+        "term": "Medvedí (bearish) trend",
+        "explain": "Obdobie, keď ceny skôr klesajú a investori sú pesimistickí. Opak je býčí (bullish) trend."
+      },
+      {
+        "key": "etf",
+        "term": "Spotové ETF",
+        "explain": "Fond obchodovaný na bežnej burze, ktorý priamo drží dané aktívum, napríklad bitcoin. Veľkí investori tak môžu nakupovať a predávať bitcoin cez obyčajný maklérsky účet."
+      }
+    ]
+  },
+  "benchmarks": {
+    "snapshot": "data/benchmarks-2026-12-18.json",
+    "note": "Novinkou v rebríčku jazykových modelov je európsky Mistral 5 Flash, ktorý nastúpil na 18. miesto so skóre 40,4 bodu, tesne za čínskym DeepSeek V4.1 Flash (40,6 bodu) a s veľmi vysokou rýchlosťou vyše 250 tokenov za sekundu; z rebríčka pritom vypadol starší Mistral Large 4. Prvá päťka jazykových modelov sa nezmenila, stále vedie Claude Fable 5.2 so 64,8 bodu pred GPT-6.3 Astra so 64 bodmi. V rebríčku obrázkov sa Google Nano Banana 3 posunul na štvrté miesto tesne pred GPT Image 2.5 Flare, vedie naďalej GPT Image 2.6 Sunburst."
+  }
+}
