@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-20",
+ "label": "Nedeľa 20. decembra 2026",
+ "shortLabel": "Ne 20. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Víkend bez veľkých modelov od veľkých firiem: hlavnou novinkou je otvorený model INTELLECT-4 od Prime Intellect, ktorý si sám stráži a skracuje vlastnú pamäť a delegovať dokáže aj ďalším pomocným agentom. K tomu prišiel nezávislý test, podľa ktorého je DeepSeek V4.1 Flash najlepším otvoreným modelom pre agentov, a Nvidia zverejnila otvoreného agenta NOCA na ovládanie počítača. Bitcoin cez víkend mierne klesol k 46 400 dolárom a burza je až do pondelka zatvorená.",
+ "highlights": [
+  "Prime Intellect vydal otvorený model INTELLECT-4 s licenciou MIT, ktorý pracuje s kontextom veľkosti milión tokenov a sám deleguje prácu pomocným agentom.",
+  "Nezávislý test SemiAnalysis označil DeepSeek V4.1 Flash 1214 za najlepší otvorený model pre agentov so skóre 6,5 percenta.",
+  "Nvidia zverejnila otvoreného agenta NOCA, ktorý ovláda desktop, prehliadač aj terminál na izolovanom stroji.",
+  "Podľa správ z médií sa v Googli spor o prideľovanie AI čipov končí odchodom Noama Shazeera.",
+  "Bitcoin klesol o jedno percento na 46 380 dolárov, americké akcie sa do pondelka neobchodujú."
+ ],
+ "weekHighlights": [
+  {
+   "date": "sobota 19. a nedeľa 20. decembra",
+   "text": "Prime Intellect vydal otvorený model INTELLECT-4 s licenciou MIT, ktorý je podľa nezávislého testu spolu s DeepSeek V4.1 Flash súčasťou čoraz silnejšej otvorenej konkurencie pre agentov."
+  },
+  {
+   "date": "štvrtok 17. decembra",
+   "text": "Francúzsky Mistral spolu s Nvidiou vydal otvorené modely Mistral 5 Nano a Flash, najsilnejšiu západnú otvorenú konkurenciu čínskemu DeepSeeku v pomere výkonu a ceny. Mistral 5 Flash sa hneď zaradil na 18. miesto rebríčka Artificial Analysis tesne za DeepSeek V4.1 Flash."
+  },
+  {
+   "date": "piatok 18. decembra",
+   "text": "Google uviedol rýchly a cenovo dostupný model Gemini Helium, ktorý skočil na šieste miesto nezávislého rebríčka Artificial Analysis, Meta uvoľnila lokálny otvorený model Muse Glimmer 1.5 a OpenAI spustilo hlasový model GPT-Live-1.2 so živým videom."
+  },
+  {
+   "date": "štvrtok 17. a piatok 18. decembra",
+   "text": "Americké akcie majú za sebou najlepší trojdňový rast od apríla: Nasdaq za týždeň pridal vyše päť a pol percenta a trhová hodnota Anthropicu v piatok prvýkrát prekonala dva bilióny dolárov. Bitcoin sa po odraze o päť percent cez víkend mierne vrátil k 46 400 dolárom a nálada na kryptotrhu ostáva v extrémnom strachu."
+  }
+ ],
+ "leadId": "prime-intellect-intellect-4",
+ "sections": [
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "prime-intellect-intellect-4",
+     "title": "Prime Intellect vydal otvorený model INTELLECT-4, ktorý si sám skracuje pamäť a posiela prácu pomocným agentom",
+     "dateText": "sobota 19. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorený model · licencia MIT"
+      }
+     ],
+     "keyFact": {
+      "value": "284 miliárd",
+      "label": "parametrov, naraz pracuje 13 miliárd"
+     },
+     "body": [
+      "Spoločnosť Prime Intellect zverejnila na platforme Hugging Face model INTELLECT-4, ktorý vznikol dodatočným tréningom z otvoreného základu DeepSeek-V4-Flash-Base. Ide o takzvaný [[MoE model|moe]] s 284 miliardami [[parametrov|param]], z ktorých pri jednej odpovedi pracuje len 13 miliárd, a s pamäťou na milión [[tokenov|token]].",
+      "Zaujímavé je, že model sa učil pracovať ako takzvaný rekurzívny jazykový model: píše kód v Pythone v trvalom prostredí, sám skracuje svoju pamäť, keď sa mu zapĺňa, a časti úlohy odovzdáva pomocným agentom. Vďaka licencii MIT ho môže ktokoľvek zadarmo používať aj v komerčných projektoch.",
+      "Cez službu OpenRouter stojí podľa webového vyhľadávania zhruba desať centov za milión vstupných a štyridsať centov za milión výstupných tokenov. Výsledky testov však pochádzajú z vlastného prostredia autorov a nezávislé merania zatiaľ chýbajú."
+     ],
+     "whyItMatters": "Silné otvorené modely pre agentov dnes prichádzajú aj od menších firiem, nielen od veľkých laboratórií. Treba ale počkať na nezávislé testy, kým sa dá veriť uvádzanej kvalite.",
+     "terms": [
+      {
+       "key": "moe",
+       "term": "MoE (zmes expertov)",
+       "explain": "Model zložený z mnohých menších častí, z ktorých sa pri každej odpovedi zapojí len zopár. Je preto rýchlejší a lacnejší, než by naznačoval jeho celkový rozmer."
+      },
+      {
+       "key": "param",
+       "term": "Parametre",
+       "explain": "Čísla vo vnútri modelu, ktoré si zapamätal počas učenia. Čím ich je viac, tým väčší model zvyčajne býva."
+      },
+      {
+       "key": "token",
+       "term": "Token",
+       "explain": "Kúsok textu, s ktorým model pracuje, zhruba slabika alebo krátke slovo. Podľa tokenov sa meria pamäť modelu aj cena za jeho používanie."
+      }
+     ],
+     "links": [
+      {
+       "label": "Stránka modelu na Hugging Face",
+       "href": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+      }
+     ]
+    },
+    {
+     "id": "deepseek-semianalysis-gdpx",
+     "title": "Nezávislý test potvrdil, že DeepSeek V4.1 Flash je zatiaľ najlepší otvorený model pre agentov",
+     "dateText": "nedeľa 20. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Čínsky otvorený model"
+      }
+     ],
+     "keyFact": {
+      "value": "6,5 %",
+      "label": "v teste SemiAnalysis GDPx, predtým 5,4 %"
+     },
+     "body": [
+      "Model DeepSeek V4.1 Flash 1214 vyšiel v pondelok 14. decembra s licenciou MIT. V nezávislom teste SemiAnalysis GDPx dosiahol 6,5 percenta a vedie medzi testovanými otvorenými modelmi, pričom predtým mal 5,4 percenta.",
+      "Samotný model vynikol už pri vydaní: v teste Terminal Bench dosiahol 61,1 bodu a v teste ovládania počítača OSWorld 83,3 bodu. Dokáže tiež volať viacero nástrojov naraz a cena zostala nezmenená."
+     ],
+     "whyItMatters": "Nezávislé potvrdenie je dôležité, lebo čísla z tabuliek výrobcov si zákazníci nemôžu sami overiť.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Zmeny v dokumentácii DeepSeeku",
+       "href": "https://api-docs.deepseek.com/updates/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "title": "Obrázky a video",
+   "kicker": "Generovanie vizuálu a videa",
+   "icon": "film",
+   "items": []
+  },
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "Programovanie, práca na počítači a automatizácia",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "nvidia-noca",
+     "title": "Nvidia zverejnila otvoreného agenta NOCA, ktorý ovláda počítač na izolovanom stroji",
+     "dateText": "nedeľa 20. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Open source · Apache 2.0"
+      }
+     ],
+     "body": [
+      "Nvidia zverejnila na GitHube projekt NOCA, čiže Open Computer Agent: open-source agenta s ovládaním z príkazového riadka, ktorý dokáže pracovať s desktopom, prehliadačom aj terminálom na cieľovom stroji. Licencia Apache 2.0 dovoľuje použitie aj v komerčných projektoch.",
+      "Dôraz je na izolácii, teda na tom, aby agent bežal oddelene od vášho hlavného počítača. Repozitár je zatiaľ úplne nový a podrobnosti o bezpečnostných kontrolách sme overili len cez správy na sieti X."
+     ],
+     "whyItMatters": "Je to otvorená alternatíva k uzavretým službám, ktoré ovládajú počítač za používateľa, s dôrazom na bezpečnosť. Ešte je však príliš skoro hodnotiť jej kvalitu.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Repozitár NOCA na GitHube",
+       "href": "https://github.com/nvidia/noca"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech",
+   "kicker": "Čipy, regulácia a priemysel",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "google-chip-dispute",
+     "title": "Podľa správ sa v Googli hádajú o AI čipy a odchádza Noam Shazeer",
+     "dateText": "nedeľa 20. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Správa z médií"
+      }
+     ],
+     "body": [
+      "Podľa správ zo sociálnej siete X sa vedenie Googlu, konkrétne Sergey Brin a Sundar Pichai, rozchádza v tom, ako prideliť obmedzené množstvo čipov na AI. V súvislosti s tým má odísť aj Noam Shazeer, jeden z kľúčových ľudí za modelmi Gemini.",
+      "Oficiálny zdroj sme nenašli, preto ide len o správu z médií, ktorú treba brať opatrne."
+     ],
+     "whyItMatters": "Ak sa potvrdí, ukazuje to, že aj Google naráža na nedostatok výpočtového výkonu pre svoje najlepšie modely.",
+     "terms": [],
+     "links": []
+    },
+    {
+     "id": "pnc-ai-subscriptions",
+     "title": "Už vyše šesť percent amerických domácností platí za AI predplatné",
+     "dateText": "sobota 19. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Dáta z prieskumu"
+      }
+     ],
+     "keyFact": {
+      "value": "6,1 %",
+      "label": "domácností v USA, v januári 2,7 %"
+     },
+     "body": [
+      "Analytici PNC Economics uvádzajú, že AI predplatné má 6,1 percenta amerických domácností, kým v januári to bolo 2,7 percenta. Číslo sa za rok viac než zdvojnásobilo.",
+      "Údaj sme nevedeli overiť na primárnom zdroji, pochádza zo správ na sieti X."
+     ],
+     "whyItMatters": "Ukazuje, že platené AI služby sa z hračky pre nadšencov rýchlo stávajú bežnou domácou výdavkovou položkou.",
+     "terms": [],
+     "links": []
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "Codex 0.180.0 je stále len alfa verzia a Claude Code zostáva na verzii 2.1.353 bez nového stabilného vydania.",
+  "Obrázky a video: za posledný deň bez významnej novinky.",
+  "Opakovania bez nového vývoja: Gemini Helium, Muse Glimmer 1.5 a ďalšie správy z predošlých dní."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny z nedele 20. decembra okolo 6:20 SEČ (Kraken, CoinGecko, alternative.me); zmena je oproti včerajšiemu digestu. Akcie ostávajú na piatkových záverečných cenách z 18. decembra (Yahoo Finance), lebo americká burza je cez víkend zatvorená.",
+  "summary": "Americká burza je cez víkend zatvorená, takže akcie stoja na piatkových záveroch: S&P 500 skončil na 7 301,33 bodu, Nasdaq na 24 888,18 bodu a Dow Jones na 49 574,60 bodu po najlepšom trojdňovom raste od apríla. Kryptotrh, ktorý beží nepretržite, po piatkovom odraze mierne ustúpil.",
+  "btc": {
+   "priceUsd": 46380,
+   "priceEur": 43494,
+   "changePct": -1.08,
+   "changePctEur": -1.02,
+   "low24h": 46118,
+   "high24h": 47445,
+   "mood": "neutral",
+   "moodLabel": "Po odraze mierne späť, nálada v strachu",
+   "comment": "Bitcoin sa v nedeľu ráno obchoduje okolo 46 380 dolárov, teda zhruba 43 490 eur, čo je asi o jedno percento menej než včera ráno. Ethereum sa drží okolo 1 544 dolárov a solana okolo 59 dolárov, takže ani pri nich sa piatkový odraz nepremenil na ďalší rast. [[Index strachu a chamtivosti|fear-greed]] mierne stúpol na 13 bodov zo 100, ostáva teda v extrémnom strachu, a preto ide skôr o pokojnú konsolidáciu po odraze než o potvrdený [[býčí|bullish]] trend.",
+   "links": [
+    {
+     "label": "Kraken",
+     "href": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://alternative.me/crypto/fear-and-greed-index/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 155.07,
+    "changePct": 12.78,
+    "comment": "Vystrelil do záveru obchodovania a ako jedna z mála firiem sveta prekonal trhovú hodnotu dvoch biliónov dolárov."
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 204.26,
+    "changePct": 4.86,
+    "comment": "Prekonal hranicu dvesto dolárov a za celý týždeň pridal takmer trinásť percent."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 393.33,
+    "changePct": 4.6,
+    "comment": "Silný piatkový rast zavŕšil výrazný týždeň so ziskom okolo trinástich percent."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 452.15,
+    "changePct": 2.95,
+    "comment": "Patril medzi hlavné ťahúne veľkých technologických firiem v piatkovom raste."
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 337.76,
+    "changePct": 2.75,
+    "comment": "Piatkový skok takmer zmazal týždňový pokles a udržal akciu blízko silných ročných ziskov."
+   },
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 141.22,
+    "changePct": 2.5,
+    "comment": "Nadviazala na štvrtkový obrat a za celý týždeň pridala takmer jedenásť percent."
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 264.38,
+    "changePct": 1.91,
+    "comment": "Plynulý rast v rámci širokého optimizmu okolo veľkých technologických firiem."
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 712.46,
+    "changePct": 1.23,
+    "comment": "Udržala sa nad sedemstodolárovou hranicou v deň vydania otvoreného modelu Muse Glimmer 1.5."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 512.84,
+    "changePct": 1.12,
+    "comment": "Mierny prírastok po štvrtkovom prudkom výskoku čipového sektora."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 282.49,
+    "changePct": 0.92,
+    "comment": "Pokojný prírastok v deň uvedenia nového rýchleho modelu Gemini Helium."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 806.37,
+    "changePct": -6.22,
+    "comment": "Napriek tržbám 63,6 miliardy dolárov prišiel výber ziskov pre veľmi vysoké očakávania investorov."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "Yahoo Finance: tretí deň rastu na Wall Street",
+    "href": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   },
+   {
+    "label": "AP News: prehľad amerických indexov",
+    "href": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac"
+   }
+  ],
+  "gem": {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "close": 806.37,
+   "changePct": -6.22,
+   "why": "Micron zverejnil medziročný rast tržieb o 360 percent na 63,6 miliardy dolárov, lebo patrí medzi hŕstku výrobcov rýchlych [[HBM pamätí|hbm]], bez ktorých AI servery nefungujú. Piatkový pokles o vyše šesť percent prišiel po výbere ziskov, nie pre slabý biznis, a keďže burza cez víkend stojí, akciu stále len sledujeme.",
+   "risks": "Riziká: pamäťový sektor je historicky veľmi cyklický, akcia je po prudkom raste naďalej citlivá na vysoké očakávania a akékoľvek spomalenie stavby dátových centier by ju zasiahlo výrazne.",
+   "links": [
+    {
+     "label": "Yahoo Finance: MU",
+     "href": "https://finance.yahoo.com/quote/MU/"
+    }
+   ],
+   "disclaimer": "Toto nie je investičná rada."
+  },
+  "terms": [
+   {
+    "key": "fear-greed",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+   },
+   {
+    "key": "bullish",
+    "term": "Býčí (bullish) trend",
+    "explain": "Obdobie, keď ceny dlhodobejšie rastú a investori veria v ďalšie posilňovanie trhu. Opakom je medvedí (bearish) trend."
+   },
+   {
+    "key": "hbm",
+    "term": "HBM pamäte",
+    "explain": "Veľmi rýchle pamäťové čipy zložené na sebe, ktoré sú nevyhnutné pre AI akcelerátory. Vyrába ich len niekoľko firiem, preto je ich nedostatok úzkym hrdlom AI hardvéru."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-20.json"
+ }
+}
