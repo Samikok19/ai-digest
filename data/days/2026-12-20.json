@@ -3,18 +3,18 @@
  "label": "Nedeľa 20. decembra 2026",
  "shortLabel": "Ne 20. 12.",
  "greeting": "Dobré ráno, Samuel.",
- "intro": "Víkend bez veľkých modelov od veľkých firiem: hlavnou novinkou je otvorený model INTELLECT-4 od Prime Intellect, ktorý si sám stráži a skracuje vlastnú pamäť a delegovať dokáže aj ďalším pomocným agentom. K tomu prišiel nezávislý test, podľa ktorého je DeepSeek V4.1 Flash najlepším otvoreným modelom pre agentov, a Nvidia zverejnila otvoreného agenta NOCA na ovládanie počítača. Bitcoin cez víkend mierne klesol k 46 400 dolárom a burza je až do pondelka zatvorená.",
+ "intro": "Víkend bez veľkých modelov od veľkých firiem: hlavnou novinkou je otvorený model INTELLECT-4 od Prime Intellect, ktorý si sám stráži a skracuje vlastnú pamäť a dokáže časti úlohy odovzdávať pomocným agentom. K tomu prišiel nezávislý test, podľa ktorého je DeepSeek V4.1 Flash najlepším otvoreným modelom pre agentov, a Nvidia zverejnila otvoreného agenta NOCA na ovládanie počítača. Bitcoin cez víkend mierne klesol k 46 400 dolárom a burza je až do pondelka zatvorená.",
  "highlights": [
   "Prime Intellect vydal otvorený model INTELLECT-4 s licenciou MIT, ktorý pracuje s kontextom veľkosti milión tokenov a sám deleguje prácu pomocným agentom.",
-  "Nezávislý test SemiAnalysis označil DeepSeek V4.1 Flash 1214 za najlepší otvorený model pre agentov so skóre 6,5 percenta.",
+  "Nezávislý test SemiAnalysis označil DeepSeek V4.1 Flash 1214 za najlepší otvorený model pre agentov so skóre 6,5 %.",
   "Nvidia zverejnila otvoreného agenta NOCA, ktorý ovláda desktop, prehliadač aj terminál na izolovanom stroji.",
-  "Podľa správ z médií sa v Googli spor o prideľovanie AI čipov končí odchodom Noama Shazeera.",
-  "Bitcoin klesol o jedno percento na 46 380 dolárov, americké akcie sa do pondelka neobchodujú."
+  "Podľa správ z médií sa v Googli vedie spor o prideľovanie AI čipov a má odísť Noam Shazeer, no oficiálne potvrdenie zatiaľ chýba.",
+  "Bitcoin klesol o 1 % na 46 380 dolárov, americké akcie sa do pondelka neobchodujú."
  ],
  "weekHighlights": [
   {
-   "date": "sobota 19. a nedeľa 20. decembra",
-   "text": "Prime Intellect vydal otvorený model INTELLECT-4 s licenciou MIT, ktorý je podľa nezávislého testu spolu s DeepSeek V4.1 Flash súčasťou čoraz silnejšej otvorenej konkurencie pre agentov."
+   "date": "piatok 11. až utorok 15. decembra",
+   "text": "OpenAI zverejnilo počítačovo overiteľné dôkazy Riemannovej hypotézy a ďalších slávnych matematických problémov a nezávislé kontroly vrátane MIT zatiaľ nenašli chybu. Ešte sa preveruje, či formálne zadania presne zodpovedajú tvrdeniam v sprievodných článkoch."
   },
   {
    "date": "štvrtok 17. decembra",
@@ -26,7 +26,7 @@
   },
   {
    "date": "štvrtok 17. a piatok 18. decembra",
-   "text": "Americké akcie majú za sebou najlepší trojdňový rast od apríla: Nasdaq za týždeň pridal vyše päť a pol percenta a trhová hodnota Anthropicu v piatok prvýkrát prekonala dva bilióny dolárov. Bitcoin sa po odraze o päť percent cez víkend mierne vrátil k 46 400 dolárom a nálada na kryptotrhu ostáva v extrémnom strachu."
+   "text": "Americké akcie majú za sebou najlepší trojdňový rast od apríla: Nasdaq za týždeň pridal vyše 5,5 % a trhová hodnota Anthropicu v piatok prvýkrát prekonala dva bilióny dolárov. Bitcoin sa po odraze o 5 % cez víkend mierne vrátil k 46 400 dolárom a nálada na kryptotrhu ostáva v extrémnom strachu."
   }
  ],
  "leadId": "prime-intellect-intellect-4",
@@ -96,7 +96,7 @@
       "label": "v teste SemiAnalysis GDPx, predtým 5,4 %"
      },
      "body": [
-      "Model DeepSeek V4.1 Flash 1214 vyšiel v pondelok 14. decembra s licenciou MIT. V nezávislom teste SemiAnalysis GDPx dosiahol 6,5 percenta a vedie medzi testovanými otvorenými modelmi, pričom predtým mal 5,4 percenta.",
+      "Model DeepSeek V4.1 Flash 1214 vyšiel v pondelok 14. decembra s licenciou MIT. V nezávislom teste SemiAnalysis GDPx dosiahol 6,5 % a vedie medzi testovanými otvorenými modelmi, pričom predtým mal 5,4 %.",
       "Samotný model vynikol už pri vydaní: v teste Terminal Bench dosiahol 61,1 bodu a v teste ovládania počítača OSWorld 83,3 bodu. Dokáže tiež volať viacero nástrojov naraz a cena zostala nezmenená."
      ],
      "whyItMatters": "Nezávislé potvrdenie je dôležité, lebo čísla z tabuliek výrobcov si zákazníci nemôžu sami overiť.",
@@ -174,7 +174,7 @@
     },
     {
      "id": "pnc-ai-subscriptions",
-     "title": "Už vyše šesť percent amerických domácností platí za AI predplatné",
+     "title": "Už vyše 6 % amerických domácností platí za AI predplatné",
      "dateText": "sobota 19. decembra",
      "tags": [
       {
@@ -187,7 +187,7 @@
       "label": "domácností v USA, v januári 2,7 %"
      },
      "body": [
-      "Analytici PNC Economics uvádzajú, že AI predplatné má 6,1 percenta amerických domácností, kým v januári to bolo 2,7 percenta. Číslo sa za rok viac než zdvojnásobilo.",
+      "Analytici PNC Economics uvádzajú, že AI predplatné má 6,1 % amerických domácností, kým v januári to bolo 2,7 %. Číslo sa za rok viac než zdvojnásobilo.",
       "Údaj sme nevedeli overiť na primárnom zdroji, pochádza zo správ na sieti X."
      ],
      "whyItMatters": "Ukazuje, že platené AI služby sa z hračky pre nadšencov rýchlo stávajú bežnou domácou výdavkovou položkou.",
@@ -214,7 +214,7 @@
    "high24h": 47445,
    "mood": "neutral",
    "moodLabel": "Po odraze mierne späť, nálada v strachu",
-   "comment": "Bitcoin sa v nedeľu ráno obchoduje okolo 46 380 dolárov, teda zhruba 43 490 eur, čo je asi o jedno percento menej než včera ráno. Ethereum sa drží okolo 1 544 dolárov a solana okolo 59 dolárov, takže ani pri nich sa piatkový odraz nepremenil na ďalší rast. [[Index strachu a chamtivosti|fear-greed]] mierne stúpol na 13 bodov zo 100, ostáva teda v extrémnom strachu, a preto ide skôr o pokojnú konsolidáciu po odraze než o potvrdený [[býčí|bullish]] trend.",
+   "comment": "Bitcoin sa v nedeľu ráno obchoduje okolo 46 380 dolárov, teda zhruba 43 490 eur, čo je asi o 1 % menej než včera ráno. Ethereum sa drží okolo 1 544 dolárov a solana okolo 59 dolárov, takže ani pri nich sa piatkový odraz nepremenil na ďalší rast. [[Index strachu a chamtivosti|fear-greed]] mierne stúpol na 13 bodov zo 100, ostáva teda v extrémnom strachu, a preto ide skôr o pokojnú konsolidáciu po odraze než o potvrdený [[býčí|bullish]] trend.",
    "links": [
     {
      "label": "Kraken",
@@ -239,14 +239,14 @@
     "name": "Palantir",
     "close": 204.26,
     "changePct": 4.86,
-    "comment": "Prekonal hranicu dvesto dolárov a za celý týždeň pridal takmer trinásť percent."
+    "comment": "Prekonal hranicu dvesto dolárov a za celý týždeň pridal takmer 13 %."
    },
    {
     "ticker": "TSLA",
     "name": "Tesla",
     "close": 393.33,
     "changePct": 4.6,
-    "comment": "Silný piatkový rast zavŕšil výrazný týždeň so ziskom okolo trinástich percent."
+    "comment": "Silný piatkový rast zavŕšil výrazný týždeň so ziskom okolo 13 %."
    },
    {
     "ticker": "MSFT",
@@ -267,7 +267,7 @@
     "name": "Nvidia",
     "close": 141.22,
     "changePct": 2.5,
-    "comment": "Nadviazala na štvrtkový obrat a za celý týždeň pridala takmer jedenásť percent."
+    "comment": "Nadviazala na štvrtkový obrat a za celý týždeň pridala takmer 11 %."
    },
    {
     "ticker": "AMZN",
@@ -320,7 +320,7 @@
    "name": "Micron Technology",
    "close": 806.37,
    "changePct": -6.22,
-   "why": "Micron zverejnil medziročný rast tržieb o 360 percent na 63,6 miliardy dolárov, lebo patrí medzi hŕstku výrobcov rýchlych [[HBM pamätí|hbm]], bez ktorých AI servery nefungujú. Piatkový pokles o vyše šesť percent prišiel po výbere ziskov, nie pre slabý biznis, a keďže burza cez víkend stojí, akciu stále len sledujeme.",
+   "why": "Micron zverejnil medziročný rast tržieb o 360 % na 63,6 miliardy dolárov, lebo patrí medzi hŕstku výrobcov rýchlych [[HBM pamätí|hbm]], bez ktorých AI servery nefungujú. Piatkový pokles o vyše 6 % prišiel po výbere ziskov, nie pre slabý biznis, a keďže burza cez víkend stojí, akciu stále len sledujeme.",
    "risks": "Riziká: pamäťový sektor je historicky veľmi cyklický, akcia je po prudkom raste naďalej citlivá na vysoké očakávania a akékoľvek spomalenie stavby dátových centier by ju zasiahlo výrazne.",
    "links": [
     {
