@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-21",
+ "label": "Pondelok 21. decembra 2026",
+ "shortLabel": "Po 21. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Pokojné ráno bez nového veľkého modelu: hlavné sú nástroje pre programátorských agentov, ceny Googlovho modelu Gemini Helium a nové podmienky TikToku pre AI tréning. Bitcoin klesol pod 46 000 dolárov a nálada na trhu je stále v extrémnom strachu.",
+ "highlights": [
+  "Google zverejnil rodinu modelov Gemini Helium, Neon, Carbon a Titanium; Helium má byť lacnejší na programovanie.",
+  "Grok Build ponúka v beta verzii cloudové virtuálne Macy, na ktorých agenti zostavujú a testujú iOS aplikácie.",
+  "Google vydal open source nástroj SpannerCG, ktorý agentom pre programovanie dáva mapu kódu a znižuje spotrebu tokenov.",
+  "TikTok v nových podmienkach žiada širokú licenciu na videá, hlasy a tváre aj pre AI tréning.",
+  "Bitcoin klesol na zhruba 45 600 dolárov, index strachu a chamtivosti je na 14 bodoch zo 100."
+ ],
+ "weekHighlights": [
+  {
+   "date": "piatok 11. až utorok 15. decembra",
+   "text": "OpenAI zverejnilo počítačovo overiteľné dôkazy Riemannovej hypotézy a ďalších slávnych matematických problémov a nezávislé kontroly vrátane MIT zatiaľ nenašli chybu. Ešte sa preveruje, či formálne zadania presne zodpovedajú tvrdeniam v sprievodných článkoch."
+  },
+  {
+   "date": "štvrtok 17. decembra",
+   "text": "Francúzsky Mistral spolu s Nvidiou vydal otvorené modely Mistral 5 Nano a Flash, najsilnejšiu západnú otvorenú konkurenciu čínskemu DeepSeeku v pomere výkonu a ceny. Mistral 5 Flash sa hneď zaradil na 18. miesto rebríčka Artificial Analysis tesne za DeepSeek V4.1 Flash."
+  },
+  {
+   "date": "piatok 18. decembra",
+   "text": "Google uviedol rýchly a cenovo dostupný model Gemini Helium, ktorý je na šiestom mieste nezávislého rebríčka Artificial Analysis, Meta uvoľnila lokálny otvorený model Muse Glimmer 1.5 a OpenAI spustilo hlasový model GPT-Live-1.2 so živým videom."
+  },
+  {
+   "date": "štvrtok 17. decembra až pondelok 21. decembra",
+   "text": "Americké akcie mali najlepší trojdňový rast od apríla a trhová hodnota Anthropicu v piatok 18. decembra prvýkrát prekonala dva bilióny dolárov. Bitcoin sa po odraze vrátil na zhruba 45 600 dolárov a nálada na kryptotrhu ostáva v extrémnom strachu."
+  }
+ ],
+ "leadId": "prime-intellect-intellect-4",
+ "sections": [
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "gemini-helium-family",
+     "title": "Google pomenoval rodinu modelov Gemini po prvkoch a Helium je lacnejší na programovanie",
+     "dateText": "piatok 18. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Oznámenie firmy"
+      }
+     ],
+     "body": [
+      "Google v piatok oznámil Gemini Helium, rýchly model dostupný v rozhraní Gemini API, v AI Studiu, v aplikácii aj vo vyhľadávaní. Podľa oficiálneho blogu vyprodukuje o vyše 40 percent menej výstupných tokenov, teda kúskov textu, než predchádzajúci Hydrogen, a programovanie naživo vychádza až o 30 percent lacnejšie.",
+      "Podľa správ zo siete X je rodina pomenovaná podľa prvkov: Helium je rýchly model, Neon má na starosti programovanie, Carbon ladenie chýb a Titanium kybernetickú bezpečnosť. Toto pomenovanie sme na oficiálnej stránke nepotvrdili, berte ho opatrne."
+     ],
+     "whyItMatters": "Googlu sa tým ujasňuje ponuka modelov a získavate lacnú možnosť pre veľké objemy dotazov.",
+     "terms": [
+      {
+       "key": "token",
+       "term": "Token",
+       "explain": "Kúsok textu, zhruba slabika alebo krátke slovo, ktorým AI modely merajú vstup, výstup aj cenu."
+      }
+     ],
+     "links": [
+      {
+       "label": "Blog Google: Gemini Helium",
+       "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "title": "Obrázky a video",
+   "kicker": "Generovanie vizuálu a videa",
+   "icon": "film",
+   "items": []
+  },
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "Programovanie, práca na počítači a automatizácia",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "grok-build-cloud-macs",
+     "title": "Grok Build dáva agentom virtuálne Macy v cloude, aby vedeli zostaviť iOS aplikáciu",
+     "dateText": "sobota 20. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Beta · správa z médií"
+      }
+     ],
+     "body": [
+      "Podľa AppleInsideru a správ zo siete X môžu cloudoví agenti Grok Build v beta verzii používať virtuálne počítače Mac s čipom M4 Pro, s programom Xcode a iOS simulátorom. Agent tak vie vyskladať a otestovať aplikáciu pre iPhone bez toho, aby mal človek vlastný Mac.",
+      "Služba má byť dostupná v pláne za zhruba 30 dolárov mesačne. Detaily sme priamo z článku nemohli overiť, lebo stránka naše čítanie zablokovala."
+     ],
+     "whyItMatters": "Vývoj pre iOS sa tak dá zadať agentovi aj ľuďom bez Macu, čo znižuje bariéru pre menších tvorcov aplikácií.",
+     "terms": [],
+     "links": [
+      {
+       "label": "AppleInsider",
+       "href": "https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats"
+      }
+     ]
+    },
+    {
+     "id": "google-spannercg",
+     "title": "Google zverejnil SpannerCG, mapu kódu, vďaka ktorej agenti spotrebujú menej tokenov",
+     "dateText": "nedeľa 20. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Oznámenie firmy"
+      }
+     ],
+     "body": [
+      "SpannerCG je open source nástroj, ktorý ukladá do databázy Cloud Spanner takzvaný graf kódu, teda zoznam funkcií, volaní a závislostí v projekte. Programovací agent si z neho vypýta len potrebné časti cez protokol MCP, štandard na pripájanie nástrojov k AI, a nemusí čítať celé súbory.",
+      "Google uvádza, že pri veľkých repozitároch ide o až o polovicu menej tokenov a o 65 percent menej volaní nástrojov. Tieto čísla pochádzajú zo správ na X, existenciu nástroja potvrdzuje blog Google Cloud."
+     ],
+     "whyItMatters": "Lacnejší a rýchlejší beh agentov na veľkých projektoch je veľká téma, lebo token je to, čo sa platí.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Blog Google Cloud",
+       "href": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech",
+   "kicker": "Čipy, regulácia a priemysel",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "tiktok-ai-terms",
+     "title": "TikTok si v nových podmienkach pýta široké právo používať videá, hlasy aj tváre na AI",
+     "dateText": "pondelok 21. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Správa z médií"
+      }
+     ],
+     "body": [
+      "Podľa správ zo siete X nové podmienky TikToku, ktoré začnú platiť 14. januára 2027, dávajú firme širokú licenciu na videá, hlasy a tváre používateľov, aj na trénovanie AI. Primárny zdroj sme zatiaľ nenašli, preto ide o neoverenú správu."
+     ],
+     "whyItMatters": "Ukazuje to, ako dôležité sú pre AI firmy užívateľské dáta a že regulátori sa budú na takéto podmienky pozerať.",
+     "terms": [],
+     "links": []
+    },
+    {
+     "id": "nvidia-china-pause",
+     "title": "Nvidia podľa Reuters pozastavuje časť dodávok čipov do Číny",
+     "dateText": "pondelok 21. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Neoverené detaily"
+      }
+     ],
+     "body": [
+      "Správa agentúry Reuters, ktorú sme našli cez portál investing.com, hovorí o pozastavení časti dodávok čipov Nvidie do Číny. Podrobnosti sme nepotvrdili, preto ide len o orientačný signál."
+     ],
+     "whyItMatters": "Vývoz AI čipov do Číny je jedným z hlavných faktorov, ktoré ovplyvňujú trh s hardvérom aj ceny akcií výrobcov.",
+     "terms": [],
+     "links": []
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "Meta Muse Glimmer 1.5 a NVIDIA Nemotron-Cascade-3 majú údajne silné výsledky v programovaní, ale sú to zatiaľ len tvrdenia z X bez oficiálneho zdroja.",
+  "Claude Code zostáva na verzii 2.1.353. Stav Codexu sa nepodarilo overiť, naposledy bola stabilná verzia 0.179.0.",
+  "Obrázky a video: za posledný deň bez významnej novinky."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny z pondelka 21. decembra okolo 6:15 SEČ (Kraken, alternative.me); akcie sú z piatkových záverov, lebo americká burza sa otvára až popoludní.",
+  "summary": "Americká burza sa v pondelok ešte neotvorila, takže akcie ostávajú na piatkových záveroch: S&P 500 7 301,33 bodu a Nasdaq 24 888,18 bodu po najlepšom trojdňovom raste od apríla. Kryptotrh, ktorý beží nepretržite, cez víkend mierne ustúpil.",
+  "btc": {
+   "priceUsd": 45624,
+   "priceEur": 42718,
+   "changePct": -1.68,
+   "changePctEur": -1.68,
+   "low24h": 45162,
+   "high24h": 47445,
+   "mood": "bear",
+   "moodLabel": "Pod 46 000 dolárov, nálada v extrémnom strachu",
+   "comment": "Bitcoin sa v pondelok ráno obchoduje okolo 45 620 dolárov, teda zhruba 42 720 eur, čo je asi o 1,7 % menej než pred dňom. Ethereum je okolo 1 507 dolárov a solana okolo 59 dolárov. [[Index strachu a chamtivosti|fear-greed]] je na 14 bodoch zo 100, stále v extrémnom strachu, takže piatkový odraz zatiaľ nepotvrdil [[býčí|bullish]] trend a prevláda opatrná konsolidácia.",
+   "links": [
+    {
+     "label": "Kraken",
+     "href": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://alternative.me/crypto/fear-and-greed-index/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 155.07,
+    "changePct": 12.78,
+    "comment": "Vystrelil do záveru obchodovania a ako jedna z mála firiem sveta prekonal trhovú hodnotu dvoch biliónov dolárov."
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 204.26,
+    "changePct": 4.86,
+    "comment": "Prekonal hranicu dvesto dolárov a za celý týždeň pridal takmer 13 %."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 393.33,
+    "changePct": 4.6,
+    "comment": "Silný piatkový rast zavŕšil výrazný týždeň so ziskom okolo 13 %."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 452.15,
+    "changePct": 2.95,
+    "comment": "Patril medzi hlavné ťahúne veľkých technologických firiem v piatkovom raste."
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 337.76,
+    "changePct": 2.75,
+    "comment": "Piatkový skok takmer zmazal týždňový pokles a udržal akciu blízko silných ročných ziskov."
+   },
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 141.22,
+    "changePct": 2.5,
+    "comment": "Nadviazala na štvrtkový obrat a za celý týždeň pridala takmer 11 %."
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 264.38,
+    "changePct": 1.91,
+    "comment": "Plynulý rast v rámci širokého optimizmu okolo veľkých technologických firiem."
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 712.46,
+    "changePct": 1.23,
+    "comment": "Udržala sa nad sedemstodolárovou hranicou v deň vydania otvoreného modelu Muse Glimmer 1.5."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 512.84,
+    "changePct": 1.12,
+    "comment": "Mierny prírastok po štvrtkovom prudkom výskoku čipového sektora."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 282.49,
+    "changePct": 0.92,
+    "comment": "Pokojný prírastok v deň uvedenia nového rýchleho modelu Gemini Helium."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 806.37,
+    "changePct": -6.22,
+    "comment": "Napriek tržbám 63,6 miliardy dolárov prišiel výber ziskov pre veľmi vysoké očakávania investorov."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "Yahoo Finance: tretí deň rastu na Wall Street",
+    "href": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   },
+   {
+    "label": "AP News: prehľad amerických indexov",
+    "href": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac"
+   }
+  ],
+  "gem": {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "close": 806.37,
+   "changePct": -6.22,
+   "why": "Micron zverejnil medziročný rast tržieb o 360 % na 63,6 miliardy dolárov, lebo patrí medzi hŕstku výrobcov rýchlych [[HBM pamätí|hbm]], bez ktorých AI servery nefungujú. Piatkový pokles o vyše 6 % prišiel po výbere ziskov, nie pre slabý biznis, a keďže burza cez víkend stojí, akciu stále len sledujeme.",
+   "risks": "Riziká: pamäťový sektor je historicky veľmi cyklický, akcia je po prudkom raste naďalej citlivá na vysoké očakávania a akékoľvek spomalenie stavby dátových centier by ju zasiahlo výrazne.",
+   "links": [
+    {
+     "label": "Yahoo Finance: MU",
+     "href": "https://finance.yahoo.com/quote/MU/"
+    }
+   ],
+   "disclaimer": "Toto nie je investičná rada."
+  },
+  "terms": [
+   {
+    "key": "fear-greed",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+   },
+   {
+    "key": "bullish",
+    "term": "Býčí (bullish) trend",
+    "explain": "Obdobie, keď ceny dlhodobejšie rastú a investori veria v ďalšie posilňovanie trhu. Opakom je medvedí (bearish) trend."
+   },
+   {
+    "key": "hbm",
+    "term": "HBM pamäte",
+    "explain": "Veľmi rýchle pamäťové čipy zložené na sebe, ktoré sú nevyhnutné pre AI akcelerátory. Vyrába ich len niekoľko firiem, preto je ich nedostatok úzkym hrdlom AI hardvéru."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-21.json"
+ }
+}
