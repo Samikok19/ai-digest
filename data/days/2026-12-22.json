@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-22",
+ "label": "Utorok 22. decembra 2026",
+ "shortLabel": "Ut 22. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Hlavná správa dňa: Anthropic v pondelok vydal modely Claude Opus 5.6 a Sonnet 5.6 a Opus 5.6 vedie nezávislý rebríček Artificial Analysis. OpenAI zároveň predstavilo výskumný model GPT-Ada, ktorý však dostanú len vybraní partneri. Bitcoin sa drží okolo 45 600 dolárov a americké akcie rástli štvrtý deň po sebe.",
+ "highlights": [
+  "Anthropic vydal Claude Opus 5.6 a Sonnet 5.6 za rovnaké ceny ako predošlé verzie; Opus 5.6 je nová jednotka rebríčka Artificial Analysis.",
+  "OpenAI predstavilo program Voyager s výskumným modelom GPT-Ada, zatiaľ len pre vybrané firmy.",
+  "OpenAI uviedlo aj špecializovaný model GPT-6.2 Cyber pre bezpečnostné tímy s obmedzeným prístupom.",
+  "Nvidia podľa správ sprísňuje pravidlá pre predaj čipov cez cloudy a zvažuje prenájom serverov.",
+  "Bitcoin je okolo 45 600 dolárov, index strachu a chamtivosti ostáva v extrémnom strachu."
+ ],
+ "weekHighlights": [
+  {
+   "date": "pondelok 21. decembra",
+   "text": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6 za rovnaké ceny ako predtým. Opus 5.6 sa podľa nezávislého rebríčka Artificial Analysis dostal na prvé miesto."
+  },
+  {
+   "date": "pondelok 21. decembra",
+   "text": "OpenAI spustilo program Voyager s výskumným modelom GPT-Ada na návrh čipov a optimalizáciu kódu. Dostanú ho len vybraní partneri, verejne dostupný nie je."
+  },
+  {
+   "date": "štvrtok 17. decembra",
+   "text": "Francúzsky Mistral spolu s Nvidiou vydal otvorené modely Mistral 5 Nano a Flash, silnú západnú alternatívu k čínskemu DeepSeeku. Flash sa zaradil na 18. miesto rebríčka Artificial Analysis."
+  },
+  {
+   "date": "štvrtok 17. až pondelok 21. decembra",
+   "text": "Americké akcie rástli štyri dni po sebe a trhová hodnota Anthropicu v piatok 18. decembra prekonala dva bilióny dolárov. Bitcoin sa po odraze drží okolo 45 600 dolárov, nálada na kryptotrhu ostáva v extrémnom strachu."
+  }
+ ],
+ "leadId": "claude-opus-5-6",
+ "sections": [
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "claude-opus-5-6",
+     "title": "Anthropic vydal Claude Opus 5.6 a Sonnet 5.6, Opus je teraz na čele nezávislého rebríčka",
+     "dateText": "pondelok 21. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Uzavretý model · USA"
+      }
+     ],
+     "keyFact": {
+      "value": "64,8",
+      "label": "bodu v indexe Artificial Analysis, o 3,2 viac než Claude Fable 5.2"
+     },
+     "body": [
+      "Anthropic v pondelok sprístupnil nové modely Claude Opus 5.6 a Sonnet 5.6. Ceny zostali rovnaké ako pri verzii 5.5: Opus stojí 4 doláre za milión vstupných a 20 dolárov za milión výstupných [[tokenov|token]], Sonnet 2 a 10 dolárov. Sonnet 5.6 sa stal predvoleným modelom v bezplatnom pláne a oba modely bežia v aplikáciách Claude, v Claude Code aj u veľkých cloudových poskytovateľov.",
+      "Nezávislý rebríček Artificial Analysis dáva Opusovi 5.6 skóre 64,8 a prvé miesto, Sonnet 5.6 je so 59,1 bodu štvrtý. Podľa Anthropicu má Opus 5.6 aj najlepší výsledok v teste Terminal-Bench 4.1 (73 percent), ktorý meria prácu agenta v príkazovom riadku; ide o údaj firmy.",
+      "Pozor pre vývojárov: pri štruktúrovaných výstupoch už model negarantuje presnú zhodu so schémou, zhrnutia uvažovania sa nestreamujú a v Sonnete 5.6 je uvažovanie vždy zapnuté. Pre firemných zákazníkov sa od 5. januára mení predvolené správanie podľa nastavení."
+     ],
+     "whyItMatters": "Najsilnejší model v rebríčku za nezmenenú cenu znamená lepšie programovanie a agentov bez vyšších nákladov. Kto používa štruktúrované výstupy cez API, by si mal skontrolovať kompatibilitu.",
+     "terms": [
+      {
+       "key": "token",
+       "term": "Token",
+       "explain": "Malý kúsok textu, na ktoré AI rozdelí vety; zhruba tri štvrtiny slova. Podľa tokenov sa počíta cena aj dĺžka kontextu."
+      }
+     ],
+     "links": [
+      {
+       "label": "Zmeny v Claude",
+       "href": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+       "label": "Oznámenie Anthropicu",
+       "href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+       "label": "TechCrunch",
+       "href": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+      }
+     ]
+    },
+    {
+     "id": "openai-voyager-gpt-ada",
+     "title": "OpenAI ukázalo výskumný model GPT-Ada, ale dostanú ho len vybraní partneri",
+     "dateText": "pondelok 21. decembra",
+     "tags": [
+      {
+       "kind": "preview",
+       "label": "Len na pozvanie"
+      }
+     ],
+     "body": [
+      "OpenAI spustilo program Voyager, v ktorom vybrané firmy a výskumné organizácie (napríklad AMD, Shopify či Epic) dostanú prístup k výskumnému modelu GPT-Ada. Má pomáhať pri návrhu čipov, optimalizácii kódu, robotike a predpovediach.",
+      "OpenAI uvádza, že tím agentov s GPT-Ada zvýšil priepustnosť modelu GPT-6.3 Astra v nástroji Codex o viac než 30 percent. Tieto čísla pochádzajú z materiálov firmy a nezávisle overené nie sú. Niektoré agregátory model nazvali „otvorený“, čo nesedí: je prístupný len na pozvanie."
+     ],
+     "whyItMatters": "Ukazuje, kam OpenAI smeruje, ale bežní používatelia ani vývojári si ho zatiaľ nevyskúšajú.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Oznámenie OpenAI",
+       "href": "https://openai.com/index/voyager/"
+      },
+      {
+       "label": "TechCrunch",
+       "href": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      },
+      {
+       "label": "The Decoder",
+       "href": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/"
+      }
+     ]
+    },
+    {
+     "id": "openai-gpt-6-2-cyber",
+     "title": "OpenAI uviedlo model GPT-6.2 Cyber na hľadanie a opravu bezpečnostných dier",
+     "dateText": "pondelok 21. decembra",
+     "tags": [
+      {
+       "kind": "safety",
+       "label": "Bezpečnosť · obmedzený prístup"
+      }
+     ],
+     "body": [
+      "GPT-6.2 Cyber je podľa OpenAI jeho najsilnejší model na hľadanie zraniteľností a ich opravu. Dostupný je vybraným zákazníkom programu Daybreak Red, aj cez Amazon Bedrock.",
+      "Podľa firmy dosiahol 82,7 percenta v teste ExploitBench Plus; ide o vlastný údaj OpenAI. Zákazníci Daybreak Red dostávajú aj model GPT-6.3 Astra s menším počtom odmietnutí."
+     ],
+     "whyItMatters": "Takéto modely pomáhajú obrancom, no zároveň ukazujú, prečo ich firmy púšťajú len kontrolovanému okruhu.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Oznámenie OpenAI",
+       "href": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "title": "Obrázky a video",
+   "kicker": "Generovanie obrázkov a videa",
+   "icon": "film",
+   "items": []
+  },
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "Programovanie, práca na počítači a automatizácia",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "claude-code-opus-5-6",
+     "title": "Claude Code používa Opus 5.6 ako predvolený model",
+     "dateText": "pondelok 21. decembra",
+     "tags": [
+      {
+       "kind": "standard",
+       "label": "Podľa prehľadu tretej strany"
+      }
+     ],
+     "body": [
+      "Podľa prehľadu stránky tesseract.dev je Opus 5.6 v programovacom nástroji Claude Code predvolený Opus model s kontextom 1 milión tokenov. Týka sa to verzií od 2.1.354. Na GitHube ani v oficiálnom zozname zmien sme to dnes overiť nemohli."
+     ],
+     "whyItMatters": "Kto Claude Code používa, by ho mal aktualizovať, aby nový model naplno využil.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Prehľad tesseract.dev",
+       "href": "https://tesseract.dev/reports/coding-agents/month/2026-12/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech v skratke",
+   "kicker": "Čipy, firmy a trh",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "nvidia-china-cloud",
+     "title": "Nvidia podľa správ sprísňuje predaj čipov a zvažuje prenájom serverov",
+     "dateText": "v dňoch 15. a 18. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Podľa správ"
+      }
+     ],
+     "body": [
+      "Podľa CNBC pozastavila Nvidia dodávky niektorých čipov do Číny a žiada AI cloudové firmy, aby si dôkladnejšie overovali zákazníkov. Server Tom's Hardware píše, že firma zvažuje namiesto predaja čipov ich prenájom zhruba za 5 dolárov na hodinu jedného čipu (GPU); to je neoficiálna informácia."
+     ],
+     "whyItMatters": "Zmeny by mohli ovplyvniť dostupnosť aj ceny čipov pre AI firmy a cloudy.",
+     "terms": [],
+     "links": [
+      {
+       "label": "CNBC",
+       "href": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "Správa o pozastavenom modeli OpenAI EIM1 pochádza len z agregátora bez oficiálneho zdroja, preto ju nepíšeme.",
+  "Open-weight prehľad decembra (Amazon Ergo 1.0, Qwen4-35B-A3B) čaká na overenie na oficiálnych stránkach.",
+  "Obrázky a video: bez významnej novinky."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny z utorka 22. decembra okolo 6:15 SEČ (Kraken, alternative.me); akcie sú z pondelkových záverov americkej burzy (Stooq, AP).",
+  "summary": "Americké akcie v pondelok 21. decembra rástli už štvrtý deň po sebe, index S&P 500 pridal 0,7 percenta. Bitcoin sa pri 45 600 dolároch mierne odrazil, ale nálada ostáva v extrémnom strachu.",
+  "btc": {
+   "priceUsd": 45581,
+   "priceEur": 42660,
+   "changePct": 1.3,
+   "changePctEur": 1.5,
+   "low24h": 44423,
+   "high24h": 46048,
+   "mood": "bearish",
+   "moodLabel": "Odraz, ale stále v extrémnom strachu",
+   "comment": "Bitcoin sa obchoduje okolo 45 580 dolárov, teda zhruba 42 660 eur, čo je o 1,3 percenta viac než na začiatku dňa (polnoc UTC). Za posledných 24 hodín sa pohyboval medzi 44 400 a 46 050 dolármi. Ethereum je okolo 1 490 dolárov. [[Index strachu a chamtivosti|fear-greed]] je na 12 bodoch zo 100, čiže stále extrémny strach, takže odraz zatiaľ nepotvrdil [[býčí|bullish]] trend.",
+   "links": [
+    {
+     "label": "Kraken",
+     "href": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://alternative.me/crypto/fear-and-greed-index/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 148.5,
+    "changePct": -4.24,
+    "comment": "Po piatkovom skoku o takmer 13 percent prišiel výber ziskov; akcia je stále približne o polovicu vyššie než pred mesiacom."
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 207.04,
+    "changePct": 1.36,
+    "comment": "Pokračuje nad hranicou dvesto dolárov."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 391.54,
+    "changePct": -0.46,
+    "comment": "Po silnom týždni mierne ustúpila."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 458.76,
+    "changePct": 1.46,
+    "comment": "Pokračuje v odraze veľkých technologických firiem."
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 342.01,
+    "changePct": 1.26,
+    "comment": "Rastie smerom k ročnému maximu 360,83 dolára."
+   },
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 141.44,
+    "changePct": 0.16,
+    "comment": "Prakticky bez zmeny; trh sleduje správy o čipoch pre Čínu."
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 269.62,
+    "changePct": 1.98,
+    "comment": "Pokračuje plynulý rast."
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 722.49,
+    "changePct": 1.41,
+    "comment": "Drží sa nad sedemstodolárovou hranicou."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 504.94,
+    "changePct": -1.54,
+    "comment": "Mierny pokles po prudkom raste čipového sektora."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 290.16,
+    "changePct": 2.72,
+    "comment": "Medzi najsilnejšími z veľkých firiem v pondelok."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 800,
+    "changePct": -0.79,
+    "comment": "Po piatkovom poklese o vyše 6 percent sa stabilizovala."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "AP News: americké indexy v pondelok 21. decembra",
+    "href": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-716b4025c51d5d07e58a6dbe9dd2dd18"
+   },
+   {
+    "label": "Stooq: akcie Nasdaq",
+    "href": "https://stooq.com/t/?d=20261221&f=1&i=516&o=12&u=1&v=2"
+   }
+  ],
+  "gem": {
+   "ticker": "GOOGL",
+   "name": "Alphabet (Google)",
+   "close": 290.16,
+   "changePct": 2.72,
+   "why": "Alphabet vydáva rodinu modelov Gemini a vlastné čipy aj cloud, takže na AI zarába z viacerých strán. Akcia je napriek pondelkovému rastu stále približne o 29 percent pod ročným maximom 407,79 dolára, ktoré je z dát Stooq.",
+   "risks": "Riziká: tvrdá konkurencia od Anthropicu a OpenAI, regulácia a to, že veľká časť odrazu technologických akcií môže byť krátkodobá.",
+   "links": [
+    {
+     "label": "Stooq: GOOGL",
+     "href": "https://stooq.com/q/?s=googl.us"
+    }
+   ],
+   "disclaimer": "Toto nie je investičná rada."
+  },
+  "terms": [
+   {
+    "key": "fear-greed",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+   },
+   {
+    "key": "bullish",
+    "term": "Býčí (bullish) trend",
+    "explain": "Obdobie, keď ceny dlhodobejšie rastú a investori veria v ďalšie posilňovanie trhu. Opakom je medvedí (bearish) trend."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-22.json",
+  "note": "Na prvé miesto sa dostal nový model Claude Opus 5.6 s indexom 64,8, druhý je Claude Fable 5.2 (61,6) a tretí GPT-6.3 Astra (61,5). Claude Sonnet 5.6 je nový štvrtý; staré verzie 5.5 z rebríčka vypadli."
+ }
+}
