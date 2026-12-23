@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-23",
+ "label": "Streda 23. decembra 2026",
+ "shortLabel": "St 23. 12.",
+ "greeting": "Dobré ráno, Samuel.",
+ "intro": "Po veľkých modeloch z pondelka prišla vlna menších a špecializovaných: rýchly Kimi K3.2 Flash, malý otvorený model od Nvidie a nové rečové modely francúzskeho Mistralu. Americký Kongres jednomyseľne schválil prísny zákon o vývoze AI čipov do Číny a čipové akcie v utorok klesli. Bitcoin sa medzitým odrazil na zhruba 47 000 dolárov, nálada na kryptotrhu však ostáva v extrémnom strachu.",
+ "highlights": [
+  "Kongres USA schválil zákon, ktorý zakazuje predaj najvýkonnejších čipov Nvidie do Číny najmenej na 18 mesiacov; rozhodnúť musí prezident Trump.",
+  "Moonshot vydal Kimi K3.2 Flash, rýchly model na paralelných pomocných agentov.",
+  "Nvidia zverejnila malý otvorený model Dory2.0-4B, ktorý môže tú istú časť siete prejsť viackrát a premýšľať hlbšie.",
+  "Mistral uviedol rečové modely Voxtral 3.1 pre firmy, ktoré chcú dáta držať v Európe.",
+  "Nasdaq v utorok klesol o 1,1 percenta, Nvidia o 4,6 percenta; bitcoin je okolo 47 100 dolárov."
+ ],
+ "weekHighlights": [
+  {
+   "date": "pondelok 21. decembra",
+   "text": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6 za rovnaké ceny ako predtým. Opus 5.6 vedie nezávislý rebríček Artificial Analysis so skóre 64,8."
+  },
+  {
+   "date": "21. a 22. decembra",
+   "text": "Americký Kongres jednomyseľne schválil zákon, ktorý zakazuje predaj čipov triedy Nvidia Blackwell do Číny najmenej na 18 mesiacov. Prezident Trump zatiaľ nerozhodol, či ho podpíše, a čipové akcie v utorok klesli."
+  },
+  {
+   "date": "pondelok 21. decembra",
+   "text": "OpenAI spustilo program Voyager s výskumným modelom GPT-Ada na návrh čipov a optimalizáciu kódu. Dostanú ho len vybraní partneri."
+  },
+  {
+   "date": "utorok 22. decembra",
+   "text": "Bitcoin sa za týždeň odrazil zhruba o 7 percent na približne 47 000 dolárov. Nálada na kryptotrhu však ostáva v extrémnom strachu."
+  }
+ ],
+ "leadId": "chip-export-law",
+ "sections": [
+  {
+   "id": "llm",
+   "title": "Jazykové modely",
+   "kicker": "Chatboty a „mozgy“ AI",
+   "icon": "brain",
+   "items": [
+    {
+     "id": "kimi-k3-2-flash",
+     "title": "Čínsky Moonshot vydal Kimi K3.2 Flash, rýchly model pre roje pomocných agentov",
+     "dateText": "utorok 22. decembra",
+     "tags": [
+      {
+       "kind": "closed",
+       "label": "Čínsky model"
+      }
+     ],
+     "body": [
+      "Moonshot AI predstavil svoj prvý menší model typu „Flash“, určený na rýchlu každodennú prácu. Zvládne naraz pracovať s veľmi dlhým textom, až milión [[tokenov|token]], a rozumie aj obrázkom a videu.",
+      "Je navrhnutý tak, aby veľký model Kimi K3.1 Pro rozdelil prácu medzi viacero takýchto rýchlych pomocníkov, takzvaných subagentov, ktorí paralelne programujú, testujú alebo prehliadajú web. Zatiaľ beží v aplikáciách Kimi; prístup pre vývojárov a zverejnenie váh má podľa firmy prísť v najbližších týždňoch."
+     ],
+     "whyItMatters": "Čínske firmy tlačia na lacné a rýchle modely, čo zlacňuje automatizáciu aj pre ostatných.",
+     "terms": [
+      {
+       "key": "token",
+       "term": "Token",
+       "explain": "Kúsok textu, s ktorým model pracuje, zhruba tri štvrtiny slova. Milión tokenov je približne niekoľko hrubých kníh."
+      }
+     ],
+     "links": [
+      {
+       "label": "Oznámenie Moonshotu na X",
+       "href": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
+      },
+      {
+       "label": "SiliconANGLE",
+       "href": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+      }
+     ]
+    },
+    {
+     "id": "nvidia-dory",
+     "title": "Nvidia dala voľne k dispozícii malý model, ktorý si môže „premyslieť“ odpoveď viackrát",
+     "dateText": "utorok 22. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorený model · USA"
+      }
+     ],
+     "keyFact": {
+      "value": "4 miliardy",
+      "label": "parametrov, zmestí sa na jednu hernú grafickú kartu"
+     },
+     "body": [
+      "Nvidia zverejnila model Dory2.0-4B so štyrmi miliardami [[parametrov|params]] a [[otvorenými váhami|open-weights]], ktorý si môže každý stiahnuť a spustiť doma. Jeho zvláštnosťou je, že ten istý blok výpočtov môže pri každom slove prejsť jedenkrát až štyrikrát, a tak hlbšie premýšľať bez toho, aby bol väčší.",
+      "Podľa interných meraní Nvidie stúpne pri štyroch prechodoch výsledok v matematickej súťaži AIME z 74,8 na 94,6 percenta a v programátorskom teste SWE-bench zo 47,1 na 65,5 percenta. Ide o údaje firmy, nie nezávislé merania."
+     ],
+     "whyItMatters": "Ukazuje cestu, ako dostať silnejšie uvažovanie do malých modelov bežiacich lokálne, bez posielania dát do cloudu.",
+     "terms": [
+      {
+       "key": "params",
+       "term": "Parametre",
+       "explain": "Čísla vo vnútri modelu, ktoré sa naučil počas tréningu. Viac parametrov zvyčajne znamená schopnejší, ale aj náročnejší model."
+      },
+      {
+       "key": "open-weights",
+       "term": "Otvorené váhy (open weights)",
+       "explain": "Model, ktorého naučené parametre si môže ktokoľvek stiahnuť a spustiť na vlastnom počítači."
+      }
+     ],
+     "links": [
+      {
+       "label": "GPUJournal",
+       "href": "https://gpujournal.ai/story/nvidia-nemotron-labs-dory2-0-4b-open-weights-dec-22"
+      }
+     ]
+    },
+    {
+     "id": "mistral-voxtral",
+     "title": "Mistral uviedol rečové modely Voxtral 3.1 pre firmy, ktoré chcú dáta držať v Európe",
+     "dateText": "21. a 22. decembra",
+     "tags": [
+      {
+       "kind": "eu",
+       "label": "Európsky model · Francúzsko"
+      }
+     ],
+     "body": [
+      "Francúzsky Mistral vydal Voxtral 3.1, modely na prepis reči do textu (transkripciu) vo viacerých jazykoch. Sú určené firmám, ktoré ich chcú prevádzkovať v Európe, v USA alebo priamo na vlastných serveroch.",
+      "Mistral zároveň v utorok oznámil nový výskumný tím Mistral Discovery, ktorý má vyvíjať otvorené AI nástroje pre vedu."
+     ],
+     "whyItMatters": "Trhu dominujú americké firmy; európsky prepis reči, ktorý môže bežať na vlastných serveroch, pomáha firmám dodržať pravidlá ochrany údajov v Európskej únii.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Novinky Mistralu",
+       "href": "https://mistral.ai/news"
+      },
+      {
+       "label": "Mistral na X",
+       "href": "https://x.com/MistralAI/status/2135110060615356871"
+      }
+     ]
+    },
+    {
+     "id": "zonos3",
+     "title": "Zyphra zverejnila otvorený hlasový model, ktorý vie hovoriť aj počúvať",
+     "dateText": "utorok 22. decembra",
+     "tags": [
+      {
+       "kind": "open",
+       "label": "Otvorený model"
+      }
+     ],
+     "body": [
+      "Model ZONOS3-Small spája v jednom predčítanie textu, prepis reči a všeobecné porozumenie zvuku. Má 61 miliárd parametrov, no pri každom kroku používa len 3,9 miliardy, lebo je postavený ako [[zmes expertov|moe]]. Váhy sú voľne na Hugging Face."
+     ],
+     "whyItMatters": "Hlasových asistentov tak netreba skladať z viacerých samostatných systémov.",
+     "terms": [
+      {
+       "key": "moe",
+       "term": "Zmes expertov (MoE)",
+       "explain": "Model rozdelený na veľa menších častí; pri každom slove sa zapne len niekoľko z nich, takže je rýchlejší a lacnejší, než by naznačovala celková veľkosť."
+      }
+     ],
+     "links": [
+      {
+       "label": "Stránka Zyphry",
+       "href": "https://www.zyphra.com/our-work/zonos3-small"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "title": "Obrázky a video",
+   "kicker": "Generovanie obrázkov a videa",
+   "icon": "film",
+   "items": [
+    {
+     "id": "ideogram-layerize",
+     "title": "Ideogram vie rozložiť obrázok na upraviteľné vrstvy aj s textom",
+     "dateText": "utorok 22. decembra",
+     "tags": [],
+     "body": [
+      "Nová funkcia Layerize v Ideograme 4.6 rozdelí hotový obrázok na samostatné vrstvy s čistým pozadím a textom, ktorý sa dá ďalej prepisovať. Funguje v aplikácii aj cez [[API|api]].",
+      "Ideogram uvádza, že je prvý v hodnotení Rapidata pri najnižšej cene spomedzi piatich najlepších modelov; ide o údaj firmy."
+     ],
+     "whyItMatters": "Najväčší problém AI grafiky je, že výsledok je plochý obrázok, ktorý sa nedá upraviť. Toto ho rieši.",
+     "terms": [
+      {
+       "key": "api",
+       "term": "API",
+       "explain": "Rozhranie, cez ktoré môžu programy iných firiem službu používať automaticky, bez klikania v aplikácii."
+      }
+     ],
+     "links": [
+      {
+       "label": "Ideogram na X",
+       "href": "https://x.com/ideogram_ai/status/2135427900052475940"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "Agenti a nástroje",
+   "kicker": "Programovanie, práca na počítači a automatizácia",
+   "icon": "bot",
+   "items": [
+    {
+     "id": "codex-0-180",
+     "title": "OpenAI vydalo novú stabilnú verziu programovacieho nástroja Codex",
+     "dateText": "streda 23. decembra",
+     "tags": [],
+     "body": [
+      "Codex CLI 0.180.0 vyšiel v noci na stredu. Pri automatickom spúšťaní sa dá nastaviť, ako dlho má model premýšľať a ako podrobne má odpovedať, a v bežnej pracovnej relácii je predvolene zapnuté automatické posudzovanie schvaľovania krokov.",
+      "Nový je aj priebežný prehľad dlhých úloh cez [[MCP|mcp]] nástroje, takže vidno, čo agent práve robí."
+     ],
+     "whyItMatters": "Pre automatizované programovanie bez dozoru je to praktické zlepšenie.",
+     "terms": [
+      {
+       "key": "mcp",
+       "term": "MCP",
+       "explain": "Štandard, cez ktorý sa AI agent pripája k externým nástrojom a dátam, napríklad ku kalendáru alebo databáze."
+      }
+     ],
+     "links": [
+      {
+       "label": "GitHub: vydania Codexu",
+       "href": "https://github.com/openai/codex/releases"
+      }
+     ]
+    },
+    {
+     "id": "claude-code-357",
+     "title": "Claude Code dostal opravné verzie; po aktualizácii si skontrolujte nastavenia",
+     "dateText": "22. a 23. decembra",
+     "tags": [],
+     "body": [
+      "Zoznam zmien potvrdzuje, že od verzie 2.1.354 sú Opus 5.6 a Sonnet 5.6 predvolené modely s kontextom milión tokenov. Úroveň premýšľania začína na strednej a uložené nastavenia z verzie 5.5 sa neprenášajú; verzie 2.1.355 až 2.1.357 opravujú chyby.",
+      "Anthropic zároveň spustil betu ukladania prihlasovacích údajov v Claude a Claude Code, zatiaľ len pre platiacich používateľov v USA na Macu a iPhone."
+     ],
+     "whyItMatters": "Kto Claude Code používa, mal by si po aktualizácii znovu nastaviť /effort a /autocompact.",
+     "terms": [],
+     "links": [
+      {
+       "label": "Zoznam zmien Claude Code",
+       "href": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech v skratke",
+   "kicker": "Čipy, firmy a trh",
+   "icon": "chip",
+   "items": [
+    {
+     "id": "chip-export-law",
+     "title": "Americký Kongres jednomyseľne schválil zákaz predaja najvýkonnejších AI čipov do Číny",
+     "dateText": "21. a 22. decembra",
+     "tags": [
+      {
+       "kind": "money",
+       "label": "Regulácia · USA"
+      }
+     ],
+     "keyFact": {
+      "value": "331 : 0",
+      "label": "hlasovanie v Snemovni reprezentantov"
+     },
+     "body": [
+      "Senát aj Snemovňa reprezentantov schválili balík zákonov o kontrole exportu, ktorý zakazuje predávať do Číny čipy triedy Nvidia Blackwell najmenej na 18 mesiacov a zavádza overovanie, kde sa vyvezené čipy nachádzajú. Snemovňa hlasovala 331 ku nule.",
+      "Zákon teraz čaká na prezidenta Trumpa, ktorý podľa Politica zatiaľ nerozhodol a veto nevylúčil. Čína ohlásila protiopatrenia a podľa agentúry Reuters akcie čipových firiem v utorok klesli, Nvidiu navyše zasiahlo zníženie odporúčania od analytika."
+     ],
+     "whyItMatters": "Je to jeden z najväčších zásahov do globálneho obchodu s AI čipmi; ovplyvní tržby Nvidie a tempo čínskej AI.",
+     "terms": [],
+     "links": [
+      {
+       "label": "CBS News",
+       "href": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+      },
+      {
+       "label": "Politico",
+       "href": "https://www.politico.com/news/2026/12/22/trump-says-hes-undecided-on-ai-chip-export-ban-passed-by-congress-01225568"
+      },
+      {
+       "label": "Reuters",
+       "href": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "Intel: správy o nezáväznom čínskom záujme o dva milióny inferenčných čipov pochádzajú len z X, bez oficiálneho zdroja.",
+  "FLUX Video Upscaler V2 od Black Forest Labs zatiaľ nie je na oficiálnej stránke BFL, preto ho nepíšeme ako hotovú správu.",
+  "Prime Intellect zverejnil len skoré výsledky modelu INTELLECT-5-mini, váhy prídu neskôr."
+ ],
+ "finance": {
+  "asOfText": "Kryptomeny zo stredy 23. decembra okolo 6:20 SEČ (Kraken, alternative.me); akcie sú z utorkových záverov americkej burzy (Yahoo Finance, Reuters).",
+  "summary": "Americké akcie v utorok 22. decembra po štyroch rastových dňoch klesli: Nasdaq o 1,1 percenta a S&P 500 o 0,4 percenta, ťahala ich dole Nvidia a čipy po schválení zákona o exporte do Číny. Futures na Nasdaq naznačujú ráno ďalší mierny pokles. Bitcoin je okolo 47 100 dolárov, za týždeň o 7 percent vyššie, ale nálada ostáva v extrémnom strachu.",
+  "btc": {
+   "priceUsd": 47079,
+   "priceEur": 44092,
+   "changePct": -1.84,
+   "changePctEur": -1.63,
+   "low24h": 44596,
+   "high24h": 49500,
+   "mood": "bearish",
+   "moodLabel": "Týždenný odraz, no stále extrémny strach",
+   "comment": "Bitcoin sa obchoduje okolo 47 080 dolárov, teda zhruba 44 090 eur. Od polnoci UTC je o 1,8 percenta nižšie, ale za posledný týždeň pridal približne 7 percent a za 24 hodín sa pohyboval medzi 44 600 a 49 500 dolármi. Ethereum je okolo 1 520 dolárov, Solana okolo 58 dolárov. [[Index strachu a chamtivosti|fear-greed]] je na 10 bodoch zo 100, čiže extrémny strach, takže odraz zatiaľ nepotvrdil [[býčí|bullish]] trend.",
+   "links": [
+    {
+     "label": "Kraken",
+     "href": "https://www.kraken.com/prices/bitcoin"
+    },
+    {
+     "label": "Index strachu a chamtivosti",
+     "href": "https://alternative.me/crypto/fear-and-greed-index/"
+    }
+   ]
+  },
+  "stocks": [
+   {
+    "ticker": "ANT",
+    "name": "Anthropic",
+    "close": 137.85,
+    "changePct": -7.17,
+    "comment": "Ďalší výrazný pokles po piatkovom skoku; trh vyberá zisky."
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 205.75,
+    "changePct": -0.62,
+    "comment": "Mierne ustúpila, stále nad dvesto dolármi."
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 392.16,
+    "changePct": 0.16,
+    "comment": "Prakticky bez zmeny, mierne v pluse."
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 458.91,
+    "changePct": 0.03,
+    "comment": "Bez väčšej zmeny, držala sa aj v slabom dni."
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 341.54,
+    "changePct": -0.14,
+    "comment": "Mierne ustúpil, ostáva blízko 342 dolárov."
+   },
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "close": 134.93,
+    "changePct": -4.6,
+    "comment": "Najväčší porazený z veľkých firiem: podľa agentúry Reuters ju zasiahol zákon o exporte čipov aj zníženie odporúčania analytikom."
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 272.83,
+    "changePct": 1.19,
+    "comment": "Jedna z mála firiem v pluse."
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 732.04,
+    "changePct": 1.32,
+    "comment": "Pokračuje v raste napriek slabému trhu."
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 475.64,
+    "changePct": -5.8,
+    "comment": "Silný pokles spolu s celým čipovým sektorom po schválení zákona o exporte čipov."
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 289.92,
+    "changePct": -0.08,
+    "comment": "Takmer bez zmeny."
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 773.92,
+    "changePct": -3.26,
+    "comment": "Pamäťové čipy ďalej oslabujú."
+   }
+  ],
+  "stocksLinks": [
+   {
+    "label": "Reuters: S&P 500 a Nasdaq v utorok 22. decembra",
+    "href": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+   },
+   {
+    "label": "Yahoo Finance: Nasdaq",
+    "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+   }
+  ],
+  "gem": {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "close": 458.91,
+   "changePct": 0.03,
+   "why": "Microsoft zarába na AI hlavne cez cloud Azure a predplatné Copilot, nie na predaji čipov, takže ho zákon o exporte čipov do Číny zasiahne menej. V utorok, keď Nasdaq klesol o 1,1 percenta, sa jeho akcia udržala prakticky bez zmeny.",
+   "risks": "Riziká: obrovské výdavky na dátové centrá, ktoré sa nemusia rýchlo vrátiť, a celkový výpredaj technologických akcií.",
+   "links": [
+    {
+     "label": "Yahoo Finance: MSFT",
+     "href": "https://finance.yahoo.com/quote/MSFT/"
+    }
+   ],
+   "disclaimer": "Toto nie je investičná rada."
+  },
+  "terms": [
+   {
+    "key": "fear-greed",
+    "term": "Index strachu a chamtivosti",
+    "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+   },
+   {
+    "key": "bullish",
+    "term": "Býčí (bullish) trend",
+    "explain": "Obdobie, keď ceny dlhodobejšie rastú a investori veria v ďalšie posilňovanie trhu. Opakom je medvedí (bearish) trend."
+   }
+  ]
+ },
+ "benchmarks": {
+  "snapshot": "data/benchmarks-2026-12-23.json",
+  "note": "Poradie jazykových modelov sa nezmenilo: vedie Claude Opus 5.6 (64,8), za ním Claude Fable 5.2 (61,6) a GPT-6.3 Astra (61,5). Zmena je vo video aréne, kde sa na prvé miesto dostal Kling 4.5 Preview a z prvej päťky vypadol Utopai X. Video aréna je poradie podľa hlasovania ľudí, ktorí porovnávajú dve videá naslepo; vyššie skóre znamená, že ľudia model častejšie uprednostnili."
+ }
+}
