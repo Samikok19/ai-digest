@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-24",
+  "label": "Štvrtok 24. decembra 2026",
+  "shortLabel": "Št 24. 12.",
+  "greeting": "Dobré ráno, Samuel. Šťastné a veselé Vianoce!",
+  "intro": "Čínska firma Z.ai uvoľnila zadarmo na stiahnutie svoj vlajkový model GLM-5.4 s novou architektúrou, ktorá premýšľa v slučkách, a video model Kling 4.5 Preview sa dostal na prvé miesto nezávislého rebríčka. V USA sa zároveň vyostril spor o reguláciu umelej inteligencie medzi šéfom OpenAI a Bielym domom, zatiaľ čo americké čipové a AI akcie v stredu výrazne posilnili.",
+  "highlights": [
+    "Čínska firma Z.ai zverejnila otvorené váhy pre vlajkový model GLM-5.4 s architektúrou Loop Transformer na vlastné spustenie.",
+    "Kling 4.5 Preview obsadil prvé miesto v rebríčku Artificial Analysis pre tvorbu videa z textu aj z obrázka za menej než polovicu ceny hlavného konkurenta.",
+    "OpenAI pridalo do testovacieho Agents API tri predpripravené agenty na kontrolu kódu, bezpečnosti a testov a zlepšilo tvorbu zvuku v ChatGPT a Codexe.",
+    "Šéf OpenAI Sam Altman vyzval na vznik novej federálnej agentúry USA pre dohľad nad najpokročilejšou AI, zatiaľ čo Biely dom chce radšej vymáhať existujúce zákony.",
+    "Americké akcie v stredu rástli: Nasdaq prekročil 25 000 bodov, Nvidia pridala 4,4 percenta a Anthropic vyskočil o 10,9 percenta; Bitcoin ostáva pri 47 230 dolároch v extrémnom strachu."
+  ],
+  "weekHighlights": [
+    {
+      "date": "pondelok 21. decembra",
+      "text": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6 za rovnaké ceny ako predtým. Opus 5.6 naďalej vedie nezávislý rebríček Artificial Analysis, aktuálne so skóre 65,2 bodu."
+    },
+    {
+      "date": "21. a 22. decembra",
+      "text": "Americký Kongres jednomyseľne schválil zákon, ktorý najmenej na 18 mesiacov zakazuje predaj čipov triedy Nvidia Blackwell do Číny. Zatiaľ nie je jasné, či ho prezident Trump podpíše."
+    },
+    {
+      "date": "pondelok 21. decembra",
+      "text": "OpenAI spustilo výskumný program Voyager s modelom GPT-Ada na návrh čipov a optimalizáciu kódu. Prístup zatiaľ dostávajú len vybraní partneri."
+    },
+    {
+      "date": "22. a 23. decembra",
+      "text": "Šéf OpenAI Sam Altman vyzval na vznik novej federálnej agentúry USA pre dohľad nad najpokročilejšou AI. Biely dom v novom memorande naopak uprednostnil vymáhanie existujúcich zákonov."
+    }
+  ],
+  "leadId": "zai-glm-5-4-open",
+  "sections": [
+    {
+      "id": "llm",
+      "title": "Jazykové modely",
+      "kicker": "Chatboty a „mozgy“ AI",
+      "icon": "brain",
+      "items": [
+        {
+          "id": "zai-glm-5-4-open",
+          "title": "Čínske Z.ai dalo zadarmo na stiahnutie svoj vlajkový model GLM-5.4 s architektúrou, ktorá premýšľa v slučkách",
+          "dateText": "v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorené váhy"
+            }
+          ],
+          "keyFact": {
+            "value": "2 až 3 bilióny",
+            "label": "porovnateľná úroveň podľa tvorcov vďaka slučkám"
+          },
+          "body": [
+            "Čínska spoločnosť Z.ai zverejnila v stredu 23. decembra [[otvorené váhy|open-weights]] pre svoj vlajkový jazykový model GLM-5.4. Ide o prvý veľký model postavený na architektúre [[Loop Transformer|loop-transformer]], pri ktorej rovnaký blok vrstiev prechádza úlohou opakovane v niekoľkých cykloch namiesto toho, aby mal len viac pevných vrstiev za sebou.",
+            "Podľa firmy tak model dosahuje úroveň uvažovania porovnateľnú s oveľa väčšími modelmi s dvomi až tromi biliónmi [[parametrov|params]], a to najmä pri náročnom programovaní a dlhých logických úlohách. Zároveň otvorene priznáva, že model občas skĺzne do príliš dlhého premýšľania.",
+            "GLM-5.4 má od prvého dňa podporu pre bežné nástroje na vlastné spustenie ([[self-hosting|self-hosting]]), ako sú vLLM, SGLang a knižnica Transformers. Keďže špičkovým uzavretým modelom dominujú americké firmy OpenAI, Anthropic a Google, tento čínsky otvorený model ukazuje, že silné programátorské schopnosti sa dajú prevádzkovať aj mimo ich cloudu."
+          ],
+          "whyItMatters": "Firmy a vývojári získavajú špičkový otvorený model zameraný na programovanie bez závislosti na jednom poskytovateľovi, a zároveň praktický dôkaz, že nová architektúra so slučkami funguje aj vo veľkom meradle.",
+          "terms": [
+            {
+              "key": "open-weights",
+              "term": "Otvorené váhy (open weights)",
+              "explain": "Model, ktorého naučené čísla si môže ktokoľvek stiahnuť a spustiť na vlastnom serveri bez toho, aby musel posielať dáta do cudzieho cloudu."
+            },
+            {
+              "key": "loop-transformer",
+              "term": "Loop Transformer",
+              "explain": "Architektúra AI modelu, v ktorej ten istý blok vrstiev spracuje výsledok viackrát po sebe v slučke. Model tak dokáže dlhšie premýšľať bez toho, aby potreboval násobne viac parametrov."
+            },
+            {
+              "key": "params",
+              "term": "Parametre",
+              "explain": "Čísla vo vnútri modelu, ktoré sa naučil počas tréningu. Zjednodušene určujú, koľko vzorov si model pamätá a aký výkonný hardvér potrebuje."
+            },
+            {
+              "key": "self-hosting",
+              "term": "Vlastné spustenie (self-hosting)",
+              "explain": "Prevádzkovanie AI modelu priamo na vlastných serveroch firmy alebo na prenajatom hardvéri, kde má používateľ plnú kontrolu nad dátami."
+            }
+          ],
+          "links": [
+            {
+              "label": "Blog Z.ai k GLM-5.4",
+              "href": "https://z.ai/blog/glm-5.4"
+            },
+            {
+              "label": "Hugging Face: zai-org/GLM-5.4",
+              "href": "https://huggingface.co/zai-org/GLM-5.4"
+            }
+          ]
+        },
+        {
+          "id": "mistral-vibe-max",
+          "title": "Francúzsky Mistral spustil drahší plán Max pre programátorov, ktorí chcú viac kapacity bez amerického cloudu",
+          "dateText": "v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "eu",
+              "label": "Európsky model · Francúzsko"
+            },
+            {
+              "kind": "money",
+              "label": "Predplatné"
+            }
+          ],
+          "keyFact": {
+            "value": "74,99 $ / mes.",
+            "label": "5× vyššie limity oproti plánu Pro"
+          },
+          "body": [
+            "Parížsky Mistral uviedol v stredu 23. decembra nový predplatný balík Max za 74,99 dolára mesačne bez dane pre svoj vývojársky nástroj Mistral Vibe. Oproti základnému plánu Pro za 14,99 dolára ponúka päťnásobne vyššie limity využitia v termináli, vo vývojovom prostredí aj na webe.",
+            "Predplatitelia v ňom dostanú prístup k modelom Mistral 5 Flash a Nano a prioritné odpovede počas najväčšej špičky. Keďže trh so špičkovými programátorskými predplatnými ovládajú americké firmy Anthropic a OpenAI, európsky Mistral sa týmto krokom snaží priamo osloviť vývojárov, ktorí chcú európsku alternatívu."
+          ],
+          "whyItMatters": "Pre európske firmy a vývojárov pribudla silnejšia predplatná úroveň pre každodennú prácu s AI pri programovaní mimo amerických platforiem.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Cenník Mistral",
+              "href": "https://mistral.ai/pricing/"
+            },
+            {
+              "label": "Oznámenie Mistralu na X",
+              "href": "https://x.com/MistralAI/status/2135646884492714155"
+            }
+          ]
+        },
+        {
+          "id": "prime-intellect-intellect-4",
+          "title": "Prime Intellect zverejnil podrobný otvorený návod, ako dotrénoval svoj veľký agentný model INTELLECT-4",
+          "dateText": "v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorený výskum"
+            }
+          ],
+          "body": [
+            "Výskumný projekt Prime Intellect publikoval v stredu 23. decembra kompletnú technickú správu k svojmu otvorenému modelu INTELLECT-4. Ide o model typu [[zmes expertov|moe]] s celkovým počtom 284 miliárd parametrov, z ktorých pri každej odpovedi pracuje naraz len 13 miliárd.",
+            "Tím podrobne popísal, ako model postavil nad základom DeepSeek-V4-Flash-Base a dotrénoval ho pomocou [[asynchrónneho posilňovaného učenia|async-rl]]. Celý beh trval deväť a pol dňa na 456 grafických čipoch Nvidia B200 a prešiel 1 130 tréningovými krokmi."
+          ],
+          "whyItMatters": "Zverejnenie celého receptu pomáha menším výskumným tímom aj open-source komunite stavať vlastných agentov bez toho, aby museli začínať od nuly.",
+          "terms": [
+            {
+              "key": "moe",
+              "term": "Zmes expertov (Mixture of Experts, MoE)",
+              "explain": "Spôsob stavby modelu rozdeleného na menšie špecializované časti. Pri odpovedi sa zapne len malá časť parametrov, takže model je rýchlejší a lacnejší na prevádzku."
+            },
+            {
+              "key": "async-rl",
+              "term": "Asynchrónne posilňované učenie",
+              "explain": "Metóda tréningu, pri ktorej sa model učí skúšaním úloh a odmenami za správny výsledok, pričom generovanie pokusov a samotné učenie bežia súbežne bez čakania na seba."
+            }
+          ],
+          "links": [
+            {
+              "label": "Technická správa na arXiv",
+              "href": "https://arxiv.org/abs/2612.35428"
+            },
+            {
+              "label": "Oznámenie Prime Intellect na X",
+              "href": "https://x.com/PrimeIntellect/status/2135767386313920833"
+            }
+          ]
+        },
+        {
+          "id": "anthropic-lean-quantum-topology",
+          "title": "Anthropic s matematikom Davidom Jordanom ukázali, ako pomocou AI strojovo overovať zložité matematické dôkazy",
+          "dateText": "v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Výskum a verifikácia"
+            }
+          ],
+          "body": [
+            "Matematik David Jordan v spolupráci s inžiniermi Anthropicu zverejnil v stredu 23. decembra metodiku, sadu nástrojov a rozsiahlu knižnicu v systéme [[Lean|lean]]. Pokrýva náročné časti kvantovej topológie, ktoré doteraz v tomto formálnom jazyku prakticky chýbali.",
+            "Projekt ukazuje praktický postup, ako môžu AI modely pomáhať písať a kontrolovať rozsiahle matematické dôkazy tak, aby každý krok preveril počítač bez možnosti tichej chyby."
+          ],
+          "whyItMatters": "Pri vede a kritickom softvéri nestačí, že odpoveď AI znie presvedčivo — strojové overenie ju mení na matematicky skontrolovaný výsledok.",
+          "terms": [
+            {
+              "key": "lean",
+              "term": "Lean (formálny overovač dôkazov)",
+              "explain": "Programovací jazyk a matematický nástroj, ktorý krok za krokom kontroluje, či je matematický dôkaz logicky bezchybný."
+            }
+          ],
+          "links": [
+            {
+              "label": "Výskumný článok Anthropicu",
+              "href": "https://www.anthropic.com/research/tools-for-a-golden-library"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Obrázky, video a zvuk",
+      "kicker": "Generovanie videa, zvuku a 3D scén",
+      "icon": "film",
+      "items": [
+        {
+          "id": "kling-4-5-preview-no1",
+          "title": "Kling 4.5 Preview sa stal jednotkou video rebríčka Artificial Analysis a stojí menej než polovicu hlavného súpera",
+          "dateText": "v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "preview",
+              "label": "Náhľad (preview)"
+            }
+          ],
+          "keyFact": {
+            "value": "45 sekúnd",
+            "label": "videa so zvukom za 14,76 $ za minútu"
+          },
+          "body": [
+            "Nový video model Kling 4.5 Preview sa v stredu 23. decembra dostal na prvé miesto nezávislého rebríčka [[Artificial Analysis|aa]] hneď v dvoch kategóriách: pri tvorbe videa z textového popisu aj pri rozpohybovaní obrázka. V kategórii obrázok na video jasne predbehol PixVerse V7 a v texte na video tesne porazil Muse Video 2 od Mety.",
+            "Model dokáže na jeden pokus vytvoriť až 45 sekúnd súvislého videa vrátane dialógov, hudby, zvukových efektov a dvojkanálového sterea. Jedna minúta výstupu vyjde na 14,76 dolára, čo je menej než polovica ceny konkurenčného Dreamina Seedance 2.5 za 34,12 dolára za minútu.",
+            "Kling 4.5 Preview je už dostupný predplatiteľom služby Kling aj cez [[programové rozhranie API|api]] u partnerských poskytovateľov."
+          ],
+          "whyItMatters": "Dlhšie klipy so synchrónnym zvukom za výrazne nižšiu cenu približujú AI video od krátkych ukážok k reálnej reklamnej a obsahovej produkcii.",
+          "terms": [
+            {
+              "key": "api",
+              "term": "API (programové rozhranie)",
+              "explain": "Spôsob, akým sa jedna aplikácia automaticky pripája k AI modelu inej firmy bez toho, aby musel človek klikať na webstránke."
+            }
+          ],
+          "links": [
+            {
+              "label": "Artificial Analysis na X",
+              "href": "https://x.com/ArtificialAnlys/status/2135801064142385334"
+            },
+            {
+              "label": "Oznámenie Kling AI na X",
+              "href": "https://x.com/Kling_ai/status/2135928273834295543"
+            }
+          ]
+        },
+        {
+          "id": "openai-audio-chatgpt-codex",
+          "title": "OpenAI pridalo vylepšenú tvorbu zvuku a hudby priamo do ChatGPT aj programátorského nástroja Codex",
+          "dateText": "vo štvrtok 24. decembra skoro ráno",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "Uzavretá služba"
+            }
+          ],
+          "body": [
+            "OpenAI nasadilo vo štvrtok 24. decembra nadránom vylepšenú generáciu zvuku priamo v ChatGPT a vo svojom programátorskom prostredí Codex. Používatelia môžu vytvárať a vrstviť zvukové efekty, podmaz prostredia, inštrumentálnu hudbu aj reč vo vysokokvalitnom stereu.",
+            "Vývojári hier, videí alebo interaktívnych webov tak dokážu vyrobiť zvukové súbory priamo tam, kde píšu kód, bez prepínania do samostatných zvukových generátorov."
+          ],
+          "whyItMatters": "Tvorba zvuku sa stáva bežnou súčasťou jedného pracovného prostredia popri písaní kódu a textu.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Oznámenie OpenAI Developers na X",
+              "href": "https://x.com/OpenAIDevs/status/2135893530501685493"
+            }
+          ]
+        },
+        {
+          "id": "creative-pipelines-ideogram-runway-luma",
+          "title": "Kreatívne AI nástroje sa menia z jednorazových generátorov na celé produkčné linky",
+          "dateText": "v utorok 22. a v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "closed",
+              "label": "Produkčné nástroje"
+            }
+          ],
+          "body": [
+            "Hneď tri známe grafické a video firmy predstavili nástroje na opakovateľnú prácu namiesto jednorazových príkazov. Ideogram uviedol v stredu 23. decembra uzlové plátno Canvas, kde možno za sebou spájať textové, obrázkové, 3D aj video modely a celý postup spúšťať naraz v dávkach.",
+            "Runway v ten istý deň zverejnilo oficiálny nástroj pre [[príkazový riadok|cli]], vďaka ktorému môžu jeho video, obrazové a zvukové modely ovládať priamo termináloví AI agenti. Luma Labs zasa doplnila do Luma Build 3D pracovisko Blockout Buddy na plánovanie záberov a časovú os na strih aj zvuk bez presúvania súborov medzi aplikáciami."
+          ],
+          "whyItMatters": "Pre tvorcov aj firmy je rozhodujúca kontrola nad každým krokom a možnosť úpravy bez toho, aby sa pri novej generácii rozpadol celý výsledok.",
+          "terms": [
+            {
+              "key": "cli",
+              "term": "Príkazový riadok (CLI)",
+              "explain": "Textové rozhranie v termináli, kde sa programy ovládajú písaním príkazov. Výhodou je, že rovnaké príkazy vedia automaticky spúšťať aj AI agenti a skripty."
+            }
+          ],
+          "links": [
+            {
+              "label": "Ideogram Canvas na X",
+              "href": "https://x.com/ideogram_ai/status/2135828440565662108"
+            },
+            {
+              "label": "Dokumentácia Runway CLI",
+              "href": "https://dev.runway.com/cli"
+            },
+            {
+              "label": "Luma Labs na X",
+              "href": "https://x.com/LumaLabsAI/status/2135791294408474737"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "AI agenti a nástroje",
+      "kicker": "Programovanie a pracovné postupy",
+      "icon": "bot",
+      "items": [
+        {
+          "id": "openai-prebuilt-agents-api",
+          "title": "OpenAI sprístupnilo tri hotové inžinierske agenty na kontrolu kódu, bezpečnosti a padajúcich testov",
+          "dateText": "v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "preview",
+              "label": "Testovacia verzia (beta)"
+            },
+            {
+              "kind": "safety",
+              "label": "Bezpečnosť kódu"
+            }
+          ],
+          "body": [
+            "OpenAI zabalilo v stredu 23. decembra svoje vlastné interné agenty do troch prispôsobiteľných šablón v testovacej verzii Agents API. Slúžia na kontrolu navrhovaných zmien v kóde, bezpečnostný audit a hľadanie príčin nestabilných automatických testov ([[CI|ci]]).",
+            "Napríklad bezpečnostný agent sa napája na GitHub len s právom na čítanie, porovnáva zmeny voči hlavnej vetve projektu a dokáže si na veľké úpravy rozdeliť prácu medzi viacerých menších pomocných agentov. Vo výsledku cituje konkrétne riadky kódu aj miesta, kde mu chýbajú dôkazy."
+          ],
+          "whyItMatters": "Softvérové tímy nemusia písať vlastnú kostru agenta od nuly — dostávajú hotové šablóny overené priamo na internom vývoji OpenAI.",
+          "terms": [
+            {
+              "key": "ci",
+              "term": "CI (priebežná integrácia)",
+              "explain": "Automatický systém, ktorý pri každej zmene v kóde spustí testy a kontroly, aby včas odhalil chyby skôr, než sa dostanú k používateľom."
+            }
+          ],
+          "links": [
+            {
+              "label": "Dokumentácia OpenAI Agents API",
+              "href": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review"
+            },
+            {
+              "label": "Oznámenie OpenAI Developers na X",
+              "href": "https://x.com/OpenAIDevs/status/2135824420178682339"
+            }
+          ]
+        },
+        {
+          "id": "boris-cherny-claude-code-2026",
+          "title": "Autor Claude Code zverejnil aktualizovaný návod, ako nástroj denne používa po príchode Opus 5.6",
+          "dateText": "v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "standard",
+              "label": "Praktický návod"
+            }
+          ],
+          "body": [
+            "Tvorca populárneho programovacieho agenta Claude Code Boris Cherny zverejnil v stredu 23. decembra rozsiahly prehľad svojich každodenných postupov pre koniec roka 2026. Nadväzuje ním na svoj známy návod spred roka a odráža sériu nových funkcií aj prechod na model Claude Opus 5.6.",
+            "Príspevok na sieti X rýchlo nazbieral vyše 46-tisíc páčikov a stal sa hlavným praktickým zdrojom pre vývojárov, ktorí chcú z terminálových AI agentov vyťažiť maximum."
+          ],
+          "whyItMatters": "Pri rýchlo sa meniacich AI nástrojoch má postup priamo od ich tvorcu často väčšiu praktickú hodnotu než samotný zoznam nových funkcií.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Vlákno Borisa Chernyho na X",
+              "href": "https://x.com/bcherny/status/2135821781680509089"
+            }
+          ]
+        },
+        {
+          "id": "anomaly-blood-language",
+          "title": "Tvorcovia OpenCode zverejnili ranný kompilátor jazyka Blood, navrhnutého priamo pre AI programovacích agentov",
+          "dateText": "v utorok 22. až vo štvrtok 24. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorený zdrojový kód"
+            },
+            {
+              "kind": "preview",
+              "label": "Ranná verzia"
+            }
+          ],
+          "body": [
+            "Tím Anomaly, ktorý stojí za nástrojom OpenCode, uvoľnil rannú verziu kompilátora nového systémového programovacieho jazyka Blood. Jazyk vytvára rýchly natívny kód aj kód pre webový formát WebAssembly bez automatického čistenia pamäte a spolieha sa na prísne kontroly chýb už pred spustením programu.",
+            "Zaujímavosťou je, že autori jazyk od začiatku ladia pre AI agentov a rovno k nemu priložili aj návodný súbor (takzvaný skill), aby v ňom agenti vedeli písať spoľahlivý kód s rýchlou spätnou väzbou."
+          ],
+          "whyItMatters": "Objavuje sa nový smer vývoja softvéru: programovacie jazyky, ktoré nevznikajú len pre pohodlie človeka, ale aj pre presnosť a rýchlu kontrolu kódu písaného AI agentmi.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Príspevok autora na X",
+              "href": "https://x.com/thdxr/status/2135897002483634192"
+            },
+            {
+              "label": "Prehľad na TechMeasured",
+              "href": "https://techmeasured.com/repos/anomaly-blood-language-0-0-19-compiler-source-pre-alpha-what-it-does-limits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Krátky tech prehľad",
+      "kicker": "Regulácia AI v Spojených štátoch",
+      "icon": "chip",
+      "items": [
+        {
+          "id": "altman-us-ai-agency",
+          "title": "Šéf OpenAI Sam Altman vyzval na vznik novej americkej federálnej agentúry pre dohľad nad najpokročilejšou AI",
+          "dateText": "v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "safety",
+              "label": "Regulácia a bezpečnosť"
+            }
+          ],
+          "body": [
+            "Výkonný riaditeľ OpenAI Sam Altman navrhol v stredu 23. decembra vytvorenie novej americkej federálnej agentúry s dvojitým cieľom: chrániť spoločnosť pred katastrofickými rizikami AI a zároveň udržať široký prístup k jej prínosom. Úrad by podľa neho nemal regulovať celý trh, ale len malú skupinu najväčších laboratórií cez spoločné limity schopností, bezpečnostné analýzy a inšpekcie.",
+            "Altman jasne uprednostnil jeden celoštátny federálny rámec pred mozaikou rozdielnych zákonov v jednotlivých amerických štátoch, ako je napríklad Kalifornia. Zároveň vyhlásil, že OpenAI z vlastnej iniciatívy výrazne spomalilo tempo zvyšovania schopností svojich modelov kvôli bezpečnosti."
+          ],
+          "whyItMatters": "Ide o doteraz najkonkrétnejší politický návrh OpenAI v debate o tom, kto a ako má v USA kontrolovať najvýkonnejšie AI systémy.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Príspevok Sama Altmana na X",
+              "href": "https://x.com/sama/status/2135841878721589325"
+            }
+          ]
+        },
+        {
+          "id": "white-house-ai-memo",
+          "title": "Biely dom v novom memorande uprednostnil vymáhanie existujúcich zákonov pred novým regulátorom AI",
+          "dateText": "v utorok 22. a v stredu 23. decembra",
+          "tags": [
+            {
+              "kind": "standard",
+              "label": "Politika USA"
+            }
+          ],
+          "body": [
+            "Pracovná skupina Bieleho domu pre umelú inteligenciu vydala 19-stranové právne memorandum pre federálne úrady, ktoré pripravil predseda Federálnej obchodnej komisie Andrew Ferguson. Úradom odporúča, aby proti zneužitiu AI v oblasti ochrany detí, podvodov a kyberbezpečnosti dôsledne vymáhali existujúce trestné, občianske a regulačné zákony.",
+            "Dokument zároveň varuje, že nadmerná nová regulácia by oslabila americkú ekonomickú aj vojenskú konkurencieschopnosť. Postoj Bieleho domu tak stojí v priamom kontraste s Altmanovou výzvou na vytvorenie novej špecializovanej agentúry."
+          ],
+          "whyItMatters": "Ukazuje, že americká vláda zatiaľ nechce brzdiť vývoj AI novým úradom, čo udržiava rýchle tempo nasadzovania amerických modelov vo svete.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Federal News Network (AP)",
+              "href": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    "Mobilné widgety pre aplikáciu Claude (iOS a Android): príjemné vylepšenie ovládania, no bez väčšieho dopadu na trh.",
+    "Drobné opravy chýb v Claude Code 2.1.357: verzie tejto série sme už zhrnuli v predchádzajúcom vydaní.",
+    "Staršie správy a šum na sieti X (Earendil Pi Roam z 21. decembra, ročné rekapitulácie a virálne príspevky bez nového produktu)."
+  ],
+  "finance": {
+    "asOfText": "Kryptomeny zo štvrtka 24. decembra okolo 6:18 SEČ (Kraken, alternative.me); akcie sú zo stredajších záverov americkej burzy (Yahoo Finance).",
+    "summary": "Americké akcie v stredu 23. decembra posilnili: technologický index Nasdaq pridal 1,14 percenta a prekročil hranicu 25 000 bodov, širší index S&P 500 stúpol o 0,82 percenta. Trh ťahala Nvidia po správach o možnej veľkej objednávke čipov od SpaceX a silný odraz akcií Anthropicu. Bitcoin sa drží okolo 47 230 dolárov pred vianočnou expiráciou opcií, no nálada na kryptotrhu ostáva v extrémnom strachu.",
+    "btc": {
+      "priceUsd": 47232,
+      "priceEur": 44229,
+      "changePct": 0.48,
+      "changePctEur": 0.4,
+      "low24h": 46075,
+      "high24h": 47445,
+      "mood": "bearish",
+      "moodLabel": "Stabilizácia pri 47-tisíc dolároch, no extrémny strach",
+      "comment": "Bitcoin sa obchoduje okolo 47 230 dolárov, teda zhruba 44 230 eur. Od polnoci UTC pridal takmer pol percenta a za posledných 24 hodín sa pohyboval v užšom pásme medzi 46 075 a 47 445 dolármi. Ethereum stojí približne 1 535 dolárov a Solana okolo 59 dolárov. Obchodníci vyčkávajú na blížiacu sa koncoročnú [[expiráciu opcií|options-expiry]] za vyše desať miliárd dolárov, pri ktorej si časť trhu poistila pokles až k 35 až 45 tisícom dolárov. [[Index strachu a chamtivosti|fear-greed]] stúpol zo včerajších 10 len na 13 bodov zo 100, čo je stále extrémny strach a nepotvrdzuje zatiaľ návrat k [[býčiemu|bullish]] trendu.",
+      "links": [
+        {
+          "label": "Kraken: Bitcoin",
+          "href": "https://www.kraken.com/prices/bitcoin"
+        },
+        {
+          "label": "Index strachu a chamtivosti",
+          "href": "https://alternative.me/crypto/fear-and-greed-index/"
+        },
+        {
+          "label": "CoinDesk: vianočná expirácia opcií",
+          "href": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
+        }
+      ]
+    },
+    "stocks": [
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "close": 152.91,
+        "changePct": 10.93,
+        "comment": "Silný odraz po dvoch slabých dňoch; analytici z Wall Street zverejnili optimistické výhľady pre rok 2027."
+      },
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "close": 140.81,
+        "changePct": 4.36,
+        "comment": "Výrazný rast po správach médií o tom, že SpaceX plánuje budúci rok veľké nákupy čipov Nvidie."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "close": 399.65,
+        "changePct": 2.75,
+        "comment": "Čipový výrobca posilnil spolu so zvyškom sektora a priblížil sa k hranici 400 dolárov."
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "close": 487.62,
+        "changePct": 2.52,
+        "comment": "Časť utorkového poklesu vymazala vďaka zlepšenej nálade okolo AI čipov."
+      },
+      {
+        "ticker": "PLTR",
+        "name": "Palantir",
+        "close": 207.83,
+        "changePct": 1.01,
+        "comment": "Vrátila sa k miernemu rastu a drží sa nad hranicou dvesto dolárov."
+      },
+      {
+        "ticker": "TSM",
+        "name": "TSMC",
+        "close": 349.85,
+        "changePct": 0.8,
+        "comment": "Pokojný rast hlavného svetového výrobcu pokročilých AI čipov."
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "close": 394.02,
+        "changePct": 0.47,
+        "comment": "Mierne v pluse, drží sa tesne pod štyristo dolármi."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "close": 460.21,
+        "changePct": 0.28,
+        "comment": "Stabilný mierny rast nad 460 dolármi."
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "close": 342.43,
+        "changePct": 0.26,
+        "comment": "Mierny posun nahor bez väčších výkyvov."
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "close": 273.24,
+        "changePct": 0.15,
+        "comment": "Prakticky na mieste, jemne v pluse."
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "close": 289.42,
+        "changePct": -0.17,
+        "comment": "Takmer bez zmeny, mierny pokles."
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "close": 730.22,
+        "changePct": -0.25,
+        "comment": "Po predošlom raste si dala malú pauzu."
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron",
+        "close": 771.03,
+        "changePct": -0.37,
+        "comment": "Pamäťové čipy mierne oslabili aj napriek rastu zvyšku sektora."
+      }
+    ],
+    "stocksLinks": [
+      {
+        "label": "The Motley Fool: Nvidia a SpaceX",
+        "href": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+      },
+      {
+        "label": "StockAnalysis: odraz Anthropicu",
+        "href": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/"
+      },
+      {
+        "label": "Yahoo Finance: Nasdaq",
+        "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+      }
+    ],
+    "gem": {
+      "ticker": "TSM",
+      "name": "TSMC (Taiwan Semiconductor)",
+      "close": 349.85,
+      "changePct": 0.8,
+      "why": "Bez ohľadu na to, či v najbližších rokoch vyhrá Nvidia, AMD, Broadcom alebo vlastné čipy technologických gigantov, drvivú väčšinu najpokročilejších AI čipov fyzicky vyrába práve taiwanské TSMC. Vďaka tomu má stabilnejší dopyt a menšie denné výkyvy než jednotliví návrhári čipov.",
+      "risks": "Riziká: geopolitické napätie okolo Taiwanu, americké exportné obmedzenia smerom do Číny a možné spomalenie investícií do dátových centier.",
+      "links": [
+        {
+          "label": "Yahoo Finance: TSM",
+          "href": "https://finance.yahoo.com/quote/TSM/"
+        }
+      ],
+      "disclaimer": "Toto nie je investičná rada."
+    },
+    "terms": [
+      {
+        "key": "fear-greed",
+        "term": "Index strachu a chamtivosti",
+        "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+      },
+      {
+        "key": "bullish",
+        "term": "Býčí (bullish) trend",
+        "explain": "Obdobie, keď ceny dlhodobejšie rastú a investori veria v ďalšie posilňovanie trhu. Opakom je medvedí (bearish) trend."
+      },
+      {
+        "key": "options-expiry",
+        "term": "Expirácia opcií",
+        "explain": "Dátum, kedy vypršia finančné zmluvy, ktorými obchodníci stavia na rast alebo pokles ceny. Pred veľkou expiráciou býva cena nepokojnejšia alebo sa drží pri kľúčových okrúhlych úrovniach."
+      }
+    ]
+  },
+  "benchmarks": {
+    "snapshot": "data/benchmarks-2026-12-24.json",
+    "note": "V prvej päťke jazykových modelov si vymenili štvrté a piate miesto Google Gemini 4 Neon (59,4 bodu) a Claude Sonnet 5.6 (59,3 bodu); na čele naďalej vedie Claude Opus 5.6 so skóre 65,2 bodu. Vo video aréne zostáva jednotkou nový Kling 4.5 Preview, no na tretie miesto novovstúpil model Dreamina Seedance 2.6 od spoločnosti ByteDance a vytlačil z prvej päťky Agnes Video 3.0 Preview."
+  }
+}
