@@ -1,0 +1,609 @@
+{
+  "date": "2026-12-25",
+  "label": "Piatok 25. decembra 2026",
+  "shortLabel": "Pi 25. 12.",
+  "greeting": "Dobré ráno, Samuel. Pekný prvý sviatok vianočný.",
+  "intro": "Čínske laboratóriá dnes zaujali hneď trikrát: Tencent dal zadarmo na stiahnutie multimodálny model Hy4.1 flash, Alibaba radikálne zlacnela hlasovú AI a ByteDance získal prvé miesto v presnosti prepisu reči. V politike Donald Trump potvrdil podpis zákona sprísňujúceho vývoz AI čipov do Číny, zatiaľ čo Bitcoin počas sviatkov poskočil k hranici 49 500 dolárov.",
+  "highlights": [
+    "Čínsky Tencent vydal otvorené váhy modelu Hy4.1 flash s miliónovým kontextovým oknom a výrazným skokom v ovládaní počítača.",
+    "Alibaba Qwen Audio 3.1 stúpol v hlasovom rebríčku na 84,7 bodu za necelého pol dolára na hodinu a ByteDance Seed ASR 2.5 ovládol presnosť prepisu reči.",
+    "Nový 48-hodinový výskumný benchmark DeepRSI vedie Claude Opus 5.6 pred GPT-6.3 Astra pri vyše päťnásobne nižších nákladoch na tokeny.",
+    "Francúzsky Mistral pridal malému modelu Nano 11 bodov v programátorskom teste len vylepšením nástrojovej slučky a Nous Research spustilo mobilnú aplikáciu Hermes.",
+    "Donald Trump potvrdil podpis zákona o sprísnení vývozu AI čipov do Číny a podľa The New York Times údajne SpaceX mieri k nákupu čipov Nvidia za 250 miliárd dolárov v roku 2027.",
+    "Americké burzy sú dnes na sviatok zatvorené (vo štvrtok Nasdaq pridal 0,63 percenta), zatiaľ čo Bitcoin počas 24 hodín stúpol o 3,8 percenta k 49 515 dolárom pri pretrvávajúcom extrémnom strachu."
+  ],
+  "weekHighlights": [
+    {
+      "date": "pondelok 21. decembra",
+      "text": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6 za rovnaké ceny ako predtým. Opus 5.6 vedie rebríček Artificial Analysis so skóre 65,2 bodu a po novom aj dlhodobý výskumný test DeepRSI."
+    },
+    {
+      "date": "21. až 24. decembra",
+      "text": "Americký Kongres jednomyseľne schválil zákon sprísňujúci vývoz pokročilých AI čipov do Číny a prezident Donald Trump vo štvrtok potvrdil, že ho podpíše. Zároveň chce priamo rozhodovať o licenciách na vývoz čipov do sveta, na čo Peking pohrozil odvetou."
+    },
+    {
+      "date": "23. a 24. decembra",
+      "text": "Podľa denníka The New York Times sa SpaceX stalo najväčším zákazníkom Nvidie a v roku 2027 údajne plánuje nakúpiť AI čipy za približne 250 miliárd dolárov. Ide o vyše tretiny očakávaných tržieb Nvidie."
+    },
+    {
+      "date": "22. a 23. decembra",
+      "text": "Šéf OpenAI Sam Altman vyzval na vznik novej federálnej agentúry USA pre dohľad nad najpokročilejšou AI. Biely dom v novom memorande naopak uprednostnil vymáhanie existujúcich zákonov."
+    }
+  ],
+  "benchmarks": {
+    "snapshot": "data/benchmarks-2026-12-25.json"
+  },
+  "sections": [
+    {
+      "id": "llm",
+      "title": "Jazykové modely",
+      "icon": "brain",
+      "items": [
+        {
+          "id": "tencent-hy4-1-flash",
+          "title": "Čínsky Tencent vydal zadarmo rýchly model Hy4.1 flash, ktorý zvláda text, obrázky aj ovládanie počítača",
+          "dateText": "vo štvrtok 24. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorené váhy"
+            }
+          ],
+          "keyFact": {
+            "value": "1 milión tokenov",
+            "label": "kontextové okno pri 12 miliardách aktívnych parametrov"
+          },
+          "body": [
+            "Čínska spoločnosť Tencent zverejnila vo štvrtok 24. decembra [[otvorené váhy|open-weights]] pre svoj multimodálny model Hy4.1 flash, ktorý pracuje s textom aj obrázkami. Celkovo má 220 miliárd [[parametrov|params]] (vrátane 64 miliárd pamäťových parametrov Engram), no vďaka architektúre [[MoE|moe]] pri každom [[tokene|token]] zapája len 12 miliárd aktívnych parametrov, takže beží výrazne rýchlejšie a lacnejšie.",
+            "Model ponúka [[kontextové okno|context-window]] dlhé jeden milión tokenov a vstavaný pomocný mini model DFly2.1 s 850 miliónmi parametrov pre [[špekulatívne dekódovanie|speculative-decoding]]. Tencent pridal aj úspornejšiu štvorbitovú verziu s okamžitou podporou pre nástroje na [[vlastné spustenie|self-hosting]] vLLM a SGLang.",
+            "V teste ovládania počítača OSWorld 2.1 dosiahol 74,9 percenta, čo je zlepšenie o 6,8 bodu oproti predošlej verzii Hy4 flash, a posunul sa aj pri tvorbe webového kódu, grafiky SVG a práci s tabuľkami. Keďže špičke uzavretých modelov dominujú americké firmy OpenAI, Anthropic a Google, tento čínsky otvorený model ukazuje, že silná alternatíva s dlhým kontextom je dostupná aj mimo ich cloudu."
+          ],
+          "whyItMatters": "Firmy aj vývojári získavajú veľmi úsporný otvorený model, ktorý dokáže naraz spracovať rozsiahle dokumenty a spoľahlivejšie ovládať obrazovku počítača na vlastnom hardvéri.",
+          "terms": [
+            {
+              "key": "open-weights",
+              "term": "Otvorené váhy (open weights)",
+              "explain": "Model, ktorého naučené čísla si môže ktokoľvek stiahnuť a spustiť na vlastnom serveri bez posielania dát do cudzieho cloudu."
+            },
+            {
+              "key": "params",
+              "term": "Parametre",
+              "explain": "Čísla vo vnútri modelu, ktoré sa naučil počas tréningu. Určujú jeho kapacitu a to, aký silný hardvér potrebuje na beh."
+            },
+            {
+              "key": "moe",
+              "term": "Architektúra MoE (zmes expertov)",
+              "explain": "Model je rozdelený na menšie špecializované časti a pri každom slove zapne iba zlomok z nich. Výsledkom je kvalita veľkého modelu pri rýchlosti a cene menšieho."
+            },
+            {
+              "key": "context-window",
+              "term": "Kontextové okno",
+              "explain": "Množstvo textu a dát, ktoré si model dokáže zapamätať a spracovať naraz v jednej úlohe. Jeden milión tokenov zodpovedá niekoľkým hrubým knihám."
+            },
+            {
+              "key": "speculative-decoding",
+              "term": "Špekulatívne dekódovanie",
+              "explain": "Technika zrýchlenia, pri ktorej malý pomocný model rýchlo navrhne niekoľko slov dopredu a veľký model ich naraz skontroluje."
+            },
+            {
+              "key": "self-hosting",
+              "term": "Vlastné spustenie (self-hosting)",
+              "explain": "Prevádzkovanie AI modelu priamo na vlastných serveroch alebo na prenajatom hardvéri s plnou kontrolou nad dátami."
+            }
+          ],
+          "links": [
+            {
+              "label": "Hugging Face: tencent/Hy4.1-flash",
+              "href": "https://huggingface.co/tencent/Hy4.1-flash"
+            },
+            {
+              "label": "Hugging Face: Hy4.1-flash-INT4",
+              "href": "https://huggingface.co/tencent/Hy4.1-flash-INT4"
+            },
+            {
+              "label": "Oznámenie Tencent Hunyuan na X",
+              "href": "https://x.com/TencentHunyuan/status/2135963183953445174"
+            }
+          ]
+        },
+        {
+          "id": "aa-deeprsi-v1-1",
+          "title": "Nový 48-hodinový test pre AI výskumníkov vedie Claude Opus 5.6 za pätinu nákladov oproti GPT-6.3 Astra",
+          "dateText": "vo štvrtok 24. decembra",
+          "tags": [
+            {
+              "kind": "bench",
+              "label": "Nový benchmark"
+            }
+          ],
+          "keyFact": {
+            "value": "1 987 Elo",
+            "label": "náskok 193 bodov pre Opus 5.6 pri 5× nižšej cene"
+          },
+          "body": [
+            "Nezávislá meracia firma [[Artificial Analysis|aa]] v spolupráci so spoločnosťou Hillclimb spustila vo štvrtok 24. decembra nový súkromný test DeepRSI v1.1. Preveruje AI agentov na trinástich skutočných úlohách z výskumu strojového učenia, ako je trénovanie modelov, optimalizácia algoritmov či zrýchľovanie výpočtov na grafických čipoch Nvidia H200 a B200.",
+            "Na rozdiel od krátkych školských testov majú agenti v DeepRSI až 48 hodín a 3 500 pracovných krokov na to, aby samostatne experimentovali a vylepšovali výsledky. Na čele skončil Claude Opus 5.6 v nastavení [[max|reasoning]] so skóre 1 987 [[Elo|elo]] a priemernými nákladmi 150 dolárov za [[tokeny|token]] na jednu úlohu.",
+            "Druhý GPT-6.3 Astra v rovnakom nastavení dosiahol 1 794 Elo, teda o 193 bodov menej, pričom minul tokeny za 790 dolárov na úlohu — viac než päťkrát drahšie."
+          ],
+          "whyItMatters": "Ide o prvý široko citovaný nezávislý test dlho bežiacich výskumných agentov, ktorý ukazuje, že pri náročnej autonómnej práci sa rozdiely v cene tokenov rátajú v stovkách dolárov na úlohu.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Oznámenie Artificial Analysis na X",
+              "href": "https://x.com/ArtificialAnlys/status/2136162065693966674"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Obrázky, video a zvuk",
+      "icon": "film",
+      "items": [
+        {
+          "id": "qwen-audio-3-1-realtime-flash",
+          "title": "Čínska Alibaba skokovo zlepšila hlasový model Qwen Audio 3.1 za necelého pol dolára na hodinu",
+          "dateText": "v piatok 25. decembra",
+          "tags": [
+            {
+              "kind": "audio",
+              "label": "Hlas"
+            },
+            {
+              "kind": "money",
+              "label": "0,49 $ / hod."
+            }
+          ],
+          "keyFact": {
+            "value": "84,7 bodu",
+            "label": "skok zo 64,9 bodu za najnižšiu cenu v rebríčku"
+          },
+          "body": [
+            "Hlasový model Qwen Audio 3.1 Realtime Flash od čínskej Alibaby dosiahol v rebríčku [[Artificial Analysis|aa]] Speech-to-Speech Index 84,7 bodu, čo je skok takmer o dvadsať bodov oproti verzii 3.0 (64,9 bodu). V náročnom teste hlasových rozhovorov τ-Voice 2.0 stúpol z 28 percent až na 76 percent.",
+            "Cez verejné [[API|api]] stojí len 49 centov za hodinu vstupného zvuku, čo je najnižšia cena v rebríčku a menej než polovica sumy za akýkoľvek lepšie hodnotený hlasový model. Kompromisom je pomalšia prvá reakcia: [[latencia|latency]] prvého zvuku dosahuje 2,09 sekundy, čo je druhý najpomalší čas v celom teste.",
+            "V oblasti hlasovej AI doteraz udávali tempo najmä americké firmy, takže tento čínsky model výrazne mení pomer ceny a kvality pre aplikácie, ktoré nepotrebujú bleskovú odozvu."
+          ],
+          "whyItMatters": "Pre hlasových asistentov, zákaznícke linky či jazykové aplikácie ide o dramatické zlacnenie kvalitnej hlasovej AI tam, kde dvojsekundové čakanie na začiatok odpovede neprekáža.",
+          "terms": [
+            {
+              "key": "api",
+              "term": "API rozhranie",
+              "explain": "Technické prepojenie, cez ktoré firmy a vývojári zapájajú AI model priamo do svojich aplikácií a platia podľa reálnej spotreby."
+            },
+            {
+              "key": "latency",
+              "term": "Latencia prvého zvuku",
+              "explain": "Čas od chvíle, keď používateľ dohovorí, po moment, kedy začne hlasový model odpovedať. Pri prirodzenom rozhovore býva ideálna pod jednu sekundu."
+            }
+          ],
+          "links": [
+            {
+              "label": "Meranie Artificial Analysis na X",
+              "href": "https://x.com/ArtificialAnlys/status/2136265640675881372"
+            }
+          ]
+        },
+        {
+          "id": "bytedance-seed-asr-2-5",
+          "title": "Nový model Seed ASR 2.5 od ByteDance prepisuje reč presnejšie než všetci súperi a za nižšiu cenu",
+          "dateText": "v piatok 25. decembra",
+          "tags": [
+            {
+              "kind": "audio",
+              "label": "Prepis reči"
+            }
+          ],
+          "keyFact": {
+            "value": "1,59 %",
+            "label": "chybovosť slov — prvé miesto v rebríčku AA-WER"
+          },
+          "body": [
+            "Čínsky výskumný tím ByteDance Seed predstavil model Seed ASR 2.5 na dávkový prepis nahraného zvuku na text. V nezávislom rebríčku presnosti [[Artificial Analysis|aa]] AA-WER obsadil prvé miesto s [[chybovosťou slov|wer]] iba 1,59 percenta, tesne pred modelom Fun-Realtime-ASR-preview od Alibaby (1,67 percenta), a zvíťazil aj na firemných nahrávkach Earnings22.",
+            "Cez cloudové rozhranie BytePlus stojí dva doláre za tisíc minút zvuku, čo je lacnejšie než 2,82 dolára u spomínaného rivala od Alibaby. Nahrávky zároveň prepisuje 28-krát rýchlejšie než v reálnom čase. Aj tento výsledok potvrdzuje, že čínske tímy v spracovaní audia dnes nielen dobiehajú, ale cenou aj presnosťou predbiehajú západnú konkurenciu."
+          ],
+          "whyItMatters": "Pre prepis porád, podcastov či zákazníckych hovorov pribudol nový líder presnosti za veľmi priaznivú produkčnú cenu.",
+          "terms": [
+            {
+              "key": "wer",
+              "term": "Chybovosť slov (WER)",
+              "explain": "Percento slov, ktoré model pri prepise reči na text pomýlil, vynechal alebo pridal navyše. Čím nižšie číslo, tým presnejší prepis."
+            }
+          ],
+          "links": [
+            {
+              "label": "Meranie Artificial Analysis na X",
+              "href": "https://x.com/ArtificialAnlys/status/2136262993071751595"
+            }
+          ]
+        },
+        {
+          "id": "bytedance-seedance-2-6",
+          "title": "Video model Dreamina Seedance 2.6 vstúpil do top trojky rebríčka, no za minútu si pýta vyše 37 dolárov",
+          "dateText": "vo štvrtok 24. decembra",
+          "tags": [
+            {
+              "kind": "video",
+              "label": "Video"
+            }
+          ],
+          "keyFact": {
+            "value": "37,32 $ / min.",
+            "label": "najdrahší model v rebríčku, 2,5× drahší než Kling 4.5"
+          },
+          "body": [
+            "Čínsky video model Dreamina Seedance 2.6 od spoločnosti ByteDance debutoval v nezávislých rebríčkoch [[Artificial Analysis|aa]] na druhom mieste pri tvorbe videa z obrázka (za Kling 4.5 Preview) a na treťom mieste pri tvorbe z textu aj pri úprave videa.",
+            "Dokáže vygenerovať až tridsaťsekundový klip so zosynchronizovaným zvukom a prijať až päťdesiat referenčných súborov kombinujúcich obrázky, video a audio. Slabou stránkou je cena: s 37,32 dolármi za minútu videa ide o najdrahší model vo všetkých troch rebríčkoch, zhruba dvaapolkrát drahší než líder Kling 4.5 Preview, a navyše odmieta vstupné zábery so skutočnými ľuďmi."
+          ],
+          "whyItMatters": "Nezávislé meranie ukazuje, že Seedance 2.6 patrí špičkovými referenciami medzi elitu, ale pre väčšinu tvorcov ostáva cenovo výhodnejší líder Kling 4.5 Preview.",
+          "terms": [],
+          "links": [
+            {
+              "label": "Hodnotenie Artificial Analysis na X",
+              "href": "https://x.com/ArtificialAnlys/status/2136160654281330924"
+            }
+          ]
+        },
+        {
+          "id": "luma-motion-studio",
+          "title": "Luma Labs pridala do svojho editora Motion Studio na rozhýbanie obrázkov pomocou AI aj ručnej časovej osi",
+          "dateText": "vo štvrtok 24. decembra",
+          "tags": [
+            {
+              "kind": "video",
+              "label": "Animácia"
+            }
+          ],
+          "keyFact": {
+            "value": "AI + ručná os",
+            "label": "spojenie agenta a kľúčových snímok na jednom plátne"
+          },
+          "body": [
+            "Luma Labs rozšírila vo štvrtok 24. decembra svoju testovaciu aplikáciu Luma Build o nástroj Motion Studio na animovanie statických obrázkov priamo na jednom plátne. Nadväzuje tak na predošlé novinky Blockout Buddy a Timeline Editor.",
+            "Používateľ môže priamo na obrázku označiť prvky, ktoré chce rozhýbať, a zadať pokyn AI agentovi. Kto potrebuje presnejšiu kontrolu, môže pohyb ručne doladiť cez [[kľúčové snímky|keyframes]], časovú os a graf plynulosti pohybu bez toho, aby musel projekt exportovať do iného programu."
+          ],
+          "whyItMatters": "Spája rýchlosť AI generovania s presnosťou klasických animačných nástrojov, čo šetrí čas dizajnérom a tvorcom krátkych videí.",
+          "terms": [
+            {
+              "key": "keyframes",
+              "term": "Kľúčové snímky (keyframes)",
+              "explain": "Presne určené body v čase, kde animátor nastaví polohu alebo veľkosť objektu a program medzi nimi dopočíta plynulý pohyb."
+            }
+          ],
+          "links": [
+            {
+              "label": "Oznámenie Luma Labs na X",
+              "href": "https://x.com/LumaLabsAI/status/2136201568789881098"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "AI agenti a nástroje",
+      "icon": "bot",
+      "items": [
+        {
+          "id": "mistral-vibe-harness",
+          "title": "Francúzsky Mistral zlepšil malý model Nano o 11 bodov len úpravou nástrojovej slučky",
+          "dateText": "vo štvrtok 24. decembra",
+          "tags": [
+            {
+              "kind": "eu",
+              "label": "Európsky model · Francúzsko"
+            },
+            {
+              "kind": "agent",
+              "label": "Programovanie"
+            }
+          ],
+          "keyFact": {
+            "value": "+11 bodov",
+            "label": "skok Mistral 5 Nano bez zmeny samotného modelu"
+          },
+          "body": [
+            "Parížsky Mistral zverejnil vo štvrtok 24. decembra — týždeň po vydaní modelov Mistral 5 — prepracovaný [[agentný harness|harness]] pre svoj programátorský nástroj Mistral Vibe. Bez akejkoľvek zmeny váh samotných modelov vyskočil malý model Mistral 5 Nano v rebríčku [[Artificial Analysis|aa]] Coding Agent Index z 31 na 42 bodov.",
+            "Polepšil si aj väčší Mistral 5 Flash, ktorý stúpol zo 43 na 47 bodov. Keďže špičkovým programátorským agentom zatiaľ dominujú americké firmy Anthropic a OpenAI, európsky Mistral tým ukazuje, že aj malý a lacný európsky model môže priniesť výsledky na úrovni novej generácie, keď má dobre navrhnutú prácu s nástrojmi."
+          ],
+          "whyItMatters": "Učebnicový dôkaz, že kvalita okolia okolo modelu — teda spôsob, akým agent číta súbory, spúšťa testy a opravuje chyby — býva rovnako dôležitá ako samotná veľkosť modelu.",
+          "terms": [
+            {
+              "key": "harness",
+              "term": "Agentný harness",
+              "explain": "Softvérový obal a riadiaca slučka okolo AI modelu, ktorá mu dáva prístup k nástrojom, vedie jeho kroky a pomáha mu opravovať chyby pri programovaní."
+            }
+          ],
+          "links": [
+            {
+              "label": "Oznámenie Mistralu na X",
+              "href": "https://x.com/MistralAI/status/2136113685974421903"
+            },
+            {
+              "label": "GitHub vydania Mistral Vibe",
+              "href": "https://github.com/mistralai/mistral-vibe/releases"
+            }
+          ]
+        },
+        {
+          "id": "nous-hermes-mobile",
+          "title": "Nous Research spustilo mobilnú aplikáciu Hermes pre open-source osobného AI agenta na iOS aj Androide",
+          "dateText": "vo štvrtok 24. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Open-source"
+            },
+            {
+              "kind": "agent",
+              "label": "Mobilný agent"
+            }
+          ],
+          "keyFact": {
+            "value": "iOS aj Android",
+            "label": "jeden agent pre viac modelov aj vlastné počítače"
+          },
+          "body": [
+            "Výskumná skupina Nous Research predstavila vo štvrtok 24. decembra oficiálnu mobilnú aplikáciu Hermes Mobile pre iOS a Android k svojmu [[open-source|open-source]] agentovi Hermes Agent. V jednom rozhraní spája bežný chat, hlasom alebo textom nastavované rutiny a pripojenie na e-mail, správy, platby či monitoring.",
+            "Používateľ nie je viazaný na jediného dodávateľa: v aplikácii môže slobodne prepínať medzi službami Nous Portal, ChatGPT, Anthropic a Google. Zároveň z mobilu ovláda viacero strojov naraz — od cloudu až po vlastný stolný počítač alebo notebook."
+          ],
+          "whyItMatters": "V kategórii osobných mobilných AI agentov pribúda silná otvorená alternatíva, ktorá spája viacero modelov s priamym prístupom k vlastným zariadeniam.",
+          "terms": [
+            {
+              "key": "open-source",
+              "term": "Open-source",
+              "explain": "Softvér s verejne dostupným zdrojovým kódom, ktorý si môže každý prezrieť, upraviť alebo spustiť bez závislosti na jednej firme."
+            }
+          ],
+          "links": [
+            {
+              "label": "Stránka Hermes Mobile",
+              "href": "https://hermesagent.com/mobile"
+            },
+            {
+              "label": "Oznámenie Nous Research na X",
+              "href": "https://x.com/NousResearch/status/2136133192197591102"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Krátky tech prehľad",
+      "icon": "chip",
+      "items": [
+        {
+          "id": "trump-china-ai-chips-sign",
+          "title": "Donald Trump potvrdil, že podpíše zákon sprísňujúci vývoz AI čipov do Číny; Peking hrozí odvetou",
+          "dateText": "vo štvrtok 24. decembra",
+          "tags": [
+            {
+              "kind": "policy",
+              "label": "Geopolitika"
+            }
+          ],
+          "keyFact": {
+            "value": "Podpis potvrdený",
+            "label": "Biely dom získa priamu právomoc nad vývoznými licenciami"
+          },
+          "body": [
+            "Americký prezident Donald Trump vo štvrtok 24. decembra potvrdil, že podpíše rozsiahly zákon schválený Kongresom začiatkom týždňa, ktorý ďalej obmedzuje prístup Číny k najpokročilejším AI čipom.",
+            "Trump zároveň zdôraznil, že chce využiť prezidentskú právomoc zakotvenú v zákone, ktorá mu umožňuje rozhodovať o tom, ktoré čipy sa budú môcť predávať do sveta. Čínska vláda v reakcii pohrozila odvetnými krokmi."
+          ],
+          "whyItMatters": "Zákon predstavuje kľúčový zlom pre svetový obchod s AI akcelerátormi v roku 2027 a dáva Bielemu domu priamu páku nad vývoznými licenciami.",
+          "terms": [],
+          "links": [
+            {
+              "label": "AP News: Trump potvrdil podpis zákona",
+              "href": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+            },
+            {
+              "label": "Reuters: správa o podpise čipových kontrol",
+              "href": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "spacex-nvidia-250b-2027",
+          "title": "SpaceX údajne mieri k nákupu AI čipov od Nvidie za 250 miliárd dolárov v roku 2027",
+          "dateText": "23. a 24. decembra",
+          "tags": [
+            {
+              "kind": "money",
+              "label": "250 mld. $"
+            }
+          ],
+          "keyFact": {
+            "value": "~250 miliárd $",
+            "label": "vyše tretiny očakávaných tržieb Nvidie v roku 2027"
+          },
+          "body": [
+            "Podľa správy denníka The New York Times, ktorú prevzali TrendForce a Forbes, sa SpaceX stalo najväčším zákazníkom Nvidie a v roku 2027 údajne plánuje nakúpiť AI čipy za približne 250 miliárd dolárov. Táto suma predstavuje viac než tretinu očakávaných 700 miliárd dolárov celkových tržieb Nvidie a dohoda má zahŕňať množstevné zľavy aj prednostný prístup ku komponentom.",
+            "AI divízia SpaceX už dnes prevádzkuje zhruba dva milióny pokročilých čipov Nvidie a prenajíma výpočtový výkon ďalším firmám. Celkové tržby SpaceX v treťom štvrťroku medziročne vzrástli o 161 percent na 14,58 miliardy dolárov."
+          ],
+          "whyItMatters": "Potvrdzuje to, že investície do AI infraštruktúry v roku 2027 ďalej zrýchľujú, no zároveň rastie koncentrácia výpočtového výkonu v rukách hŕstky obrovských hráčov.",
+          "terms": [],
+          "links": [
+            {
+              "label": "TrendForce: SpaceX najväčším zákazníkom Nvidie",
+              "href": "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/"
+            },
+            {
+              "label": "Forbes: detaily plánu nákupu čipov",
+              "href": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "finance": {
+    "asOfText": "Kryptomeny z piatka 25. decembra okolo 6:10 SEČ (Kraken, Yahoo Finance, alternative.me); americké burzy sú dnes na 1. sviatok vianočný zatvorené, ceny akcií sú zo skrátenej štvrtkovej seansy 24. decembra (Yahoo Finance).",
+    "summary": "Americké akciové burzy sú dnes na Prvý sviatok vianočný zatvorené; v skrátenej štvrtkovej seanse 24. decembra však trh ďalej rástol: technologický index Nasdaq pridal 0,63 percenta na 25 187 bodov a širší index S&P 500 stúpol o 0,71 percenta na 7 431 bodov. Kryptomeny obchodujú nepretržite a Bitcoin počas sviatkov posilnil o 3,8 percenta na 49 515 dolárov, no nálada na kryptotrhu ostáva napriek odrazu v extrémnom strachu.",
+    "btc": {
+      "priceUsd": 49515,
+      "priceEur": 46258,
+      "changePct": 3.82,
+      "changePctEur": 3.8,
+      "low24h": 47152,
+      "high24h": 49919,
+      "mood": "bearish",
+      "moodLabel": "Vianočný odraz k 49 500 dolárom, no stále extrémny strach",
+      "comment": "Bitcoin sa obchoduje okolo 49 515 dolárov, teda približne 46 258 eur. Za posledných 24 hodín pridal 3,8 percenta a krátko sa priblížil až k hranici 50 000 dolárov (denné maximum 49 919 dolárov), pričom za posledných sedem dní je vyššie o 10,6 percenta. Posilnili aj ďalšie veľké kryptomeny: Ethereum stojí okolo 1 568 dolárov (plus 1,7 percenta za 24 hodín a plus 9,6 percenta za týždeň) a Solana približne 61,53 dolára (plus 3,3 percenta za 24 hodín a plus 10,6 percenta za týždeň). Napriek sviatočnému rastu stúpol [[Index strachu a chamtivosti|fear-greed]] zo včerajších 13 len na 15 bodov zo 100 — trh teda ostáva v extrémnom strachu a krátkodobý odraz zatiaľ nepotvrdzuje návrat k [[býčiemu|bullish]] trendu.",
+      "links": [
+        {
+          "label": "Kraken: Bitcoin",
+          "href": "https://www.kraken.com/prices/bitcoin"
+        },
+        {
+          "label": "Index strachu a chamtivosti",
+          "href": "https://alternative.me/crypto/fear-and-greed-index/"
+        },
+        {
+          "label": "Yahoo Finance: BTC-USD",
+          "href": "https://finance.yahoo.com/quote/BTC-USD/"
+        }
+      ]
+    },
+    "stocks": [
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "close": 157.05,
+        "changePct": 2.71,
+        "comment": "Nadviazal na stredajší odraz a v skrátenej štvrtkovej seanse viedol rast medzi veľkými AI titulmi."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "close": 466.63,
+        "changePct": 1.4,
+        "comment": "Silný záver pred sviatkami, investori oceňujú stabilný dopyt po cloude Azure."
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "close": 292.91,
+        "changePct": 1.21,
+        "comment": "Vrátil sa k rastu nad hranicu 290 dolárov."
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "close": 345.67,
+        "changePct": 0.95,
+        "comment": "Pokojný predvianočný posun nahor tesne pod percento."
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "close": 736.89,
+        "changePct": 0.91,
+        "comment": "Po stredajšej prestávke znova posilnila a za týždeň pridala vyše 12 percent."
+      },
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "close": 141.83,
+        "changePct": 0.72,
+        "comment": "Mierne pridala po správach o SpaceX, hoci rast brzdila nervozita okolo sprísnenia vývozu čipov do Číny."
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "close": 274.21,
+        "changePct": 0.36,
+        "comment": "Jemný rast v pokojnom predvianočnom obchodovaní."
+      },
+      {
+        "ticker": "PLTR",
+        "name": "Palantir",
+        "close": 208.16,
+        "changePct": 0.16,
+        "comment": "Prakticky na mieste, udržal sa nad hranicou 208 dolárov."
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "close": 393.52,
+        "changePct": -0.13,
+        "comment": "Takmer bez zmeny, tesne pod štyristo dolármi."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "close": 398.38,
+        "changePct": -0.32,
+        "comment": "Mierny výber ziskov po stredajšom raste, ostáva pri štyristo dolároch."
+      },
+      {
+        "ticker": "TSM",
+        "name": "TSMC",
+        "close": 348.11,
+        "changePct": -0.5,
+        "comment": "Ľahký pokles pred sviatkami v rámci opatrnosti okolo exportných pravidiel."
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "close": 481.1,
+        "changePct": -1.34,
+        "comment": "Časť stredajšieho rastu odovzdala, za posledný týždeň však stále drží zisk vyše 15 percent."
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron",
+        "close": 760.19,
+        "changePct": -1.41,
+        "comment": "Pamäťové čipy druhý deň po sebe mierne oslabili."
+      }
+    ],
+    "stocksLinks": [
+      {
+        "label": "AP News: štvrtkový záver Wall Street",
+        "href": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023"
+      },
+      {
+        "label": "Yahoo Finance: Nasdaq",
+        "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+      },
+      {
+        "label": "Yahoo Finance: S&P 500",
+        "href": "https://finance.yahoo.com/quote/%5EGSPC/"
+      }
+    ],
+    "gem": {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "close": 466.63,
+      "changePct": 1.4,
+      "why": "V čase, keď čistí výrobcovia AI čipov čelia výkyvom pre nové americké vývozné obmedzenia smerom do Číny, ponúka Microsoft vyváženejší prístup k AI vlne. Zarába na rastúcom využívaní cloudu Azure aj firemného softvéru bez toho, aby stál na predaji jediného typu čipu.",
+      "risks": "Riziká: obrovské [[kapitálové výdavky|capex]] na dátové centrá s neistou návratnosťou, ostrá konkurencia cloudu od Amazonu a Googlu a možné spomalenie firemných IT rozpočtov.",
+      "links": [
+        {
+          "label": "Yahoo Finance: MSFT",
+          "href": "https://finance.yahoo.com/quote/MSFT/"
+        }
+      ],
+      "disclaimer": "Toto nie je investičná rada."
+    },
+    "terms": [
+      {
+        "key": "fear-greed",
+        "term": "Index strachu a chamtivosti",
+        "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+      },
+      {
+        "key": "bullish",
+        "term": "Býčí (bullish) trend",
+        "explain": "Obdobie, keď ceny dlhodobejšie rastú a investori veria v ďalšie posilňovanie trhu. Opakom je medvedí (bearish) trend."
+      },
+      {
+        "key": "capex",
+        "term": "Kapitálové výdavky (CapEx)",
+        "explain": "Peniaze, ktoré firma investuje do dlhodobého majetku, ako sú dátové centrá, servery a čipy, s cieľom zarábať na nich v budúcich rokoch."
+      }
+    ]
+  }
+}
