@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-26",
+  "label": "Sobota 26. decembra 2026",
+  "shortLabel": "So 26. 12.",
+  "greeting": "Dobré ráno, Samuel. Pekný druhý sviatok vianočný.",
+  "intro": "Aj počas sviatkov prichádzajú výrazné správy z otvorenej AI: čínsky Ant Group uvoľnil pod komerčnou licenciou MIT veľký multimodálny model Ling-3.3-flash a Elon Musk potvrdil prechod pripravovaného Groku 4.8 na novú opakovaciu architektúru. Medzitým Bitcoin v piatok krátko prerazil hranicu 51 000 dolárov, no do sobotného rána sa vrátil pod 49 000 dolárov.",
+  "weekHighlights": [
+    {
+      "date": "pondelok 21. decembra",
+      "text": "Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6 za rovnaké ceny ako predtým. Opus 5.6 vedie rebríček Artificial Analysis so skóre 65,2 bodu a po novom aj dlhodobý výskumný test DeepRSI."
+    },
+    {
+      "date": "pondelok 21. až štvrtok 24. decembra",
+      "text": "Americký Kongres jednomyseľne schválil zákon sprísňujúci vývoz pokročilých AI čipov do Číny a prezident Donald Trump vo štvrtok potvrdil, že ho podpíše. Zároveň chce priamo rozhodovať o licenciách na vývoz čipov do sveta, na čo Peking pohrozil odvetou."
+    },
+    {
+      "date": "streda 23. a štvrtok 24. decembra",
+      "text": "Podľa denníka The New York Times sa SpaceX stalo najväčším zákazníkom Nvidie a v roku 2027 údajne plánuje nakúpiť AI čipy za približne 250 miliárd dolárov. Ide o vyše tretiny očakávaných tržieb Nvidie."
+    },
+    {
+      "date": "utorok 22. a streda 23. decembra",
+      "text": "Šéf OpenAI Sam Altman vyzval na vznik novej federálnej agentúry USA pre dohľad nad najpokročilejšou AI. Biely dom v novom memorande naopak uprednostnil vymáhanie existujúcich zákonov."
+    }
+  ],
+  "highlights": [
+    "Čínsky Ant Group dal zadarmo na stiahnutie model Ling-3.3-flash pod licenciou MIT, ktorý podľa firmy skočil o 11 bodov v kvalite a znížil vymýšľanie faktov o 40 percent.",
+    "Elon Musk potvrdil, že pripravovaný Grok 4.8 preskočí pôvodný 1,7-biliónový návrh a využije nový 1,8-biliónový model s opakovacou architektúrou, zatiaľ čo 3,6-biliónová verzia sa už trénuje.",
+    "Cez jednotné rozhranie OpenRouter sa vývojárom otvorili dva čínske modely: lacný textovo-video model Kimi K3.2 Flash a generátor 3D objektov Tencent HY 3D 3.6.",
+    "Špecializovaný agent Agent V od firmy Inferact dokázal prepísať výpočtový kód pre čipy AMD tak, že v predbežných testoch dorovnáva až prekonáva riešenie GPT-Ada od OpenAI.",
+    "Vyšlo veľké vianočné vydanie open-source motora vLLM 0.36.0, ktoré zjednocuje beh nových otvorených modelov na čipoch Nvidia, AMD aj Intel.",
+    "Bitcoin v piatok počas riedkeho vianočného obchodovania vyskočil nad 51 300 dolárov, no do sobotného rána klesol k 48 928 dolárom pri pretrvávajúcom extrémnom strachu."
+  ],
+  "benchmarks": {
+    "snapshot": "data/benchmarks-2026-12-26.json"
+  },
+  "sections": [
+    {
+      "id": "llm",
+      "title": "Jazykové modely",
+      "icon": "brain",
+      "items": [
+        {
+          "id": "ant-group-ling-3-3-flash",
+          "title": "Čínsky Ant Group vydal zadarmo multimodálny model Ling-3.3-flash s výrazne menším vymýšľaním faktov",
+          "dateText": "v piatok 25. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Otvorené váhy"
+            },
+            {
+              "kind": "bench",
+              "label": "Menej halucinácií"
+            }
+          ],
+          "keyFact": {
+            "value": "41 bodov",
+            "label": "skóre v teste Artificial Analysis podľa výrobcu (+11 bodov)"
+          },
+          "body": [
+            "Výskumná divízia čínskej skupiny Ant Group zverejnila v piatok 25. decembra [[otvorené váhy|open-weights]] nového modelu Ling-3.3-flash pod veľmi voľnou komerčnou licenciou [[MIT|mit-license]]. Model od základu rozumie textu, obrázkom aj videu a dokáže naraz spracovať [[kontextové okno|context-window]] dlhé jeden milión [[tokenov|token]]. Celkovo má 560 miliárd [[parametrov|params]], no vďaka architektúre [[MoE|moe]] pri odpovedaní zapája iba 25 miliárd aktívnych parametrov.",
+            "Podľa oficiálnej technickej karty výrobcu ide o výrazný posun oproti predošlej generácii pri rovnakej veľkosti: v hodnotení [[Artificial Analysis|aa]] stúpol z 30 na 41 bodov a v teste faktickej spoľahlivosti znížil mieru [[halucinácií|hallucination]] o 40 percent, z 34,7 na 20,8 percenta. Výrazne si polepšil aj vo vedeckých a automatizačných úlohách, pričom tieto čísla zatiaľ pochádzajú priamo od tvorcov a čakajú na nezávislé overenie.",
+            "Model od prvého dňa funguje v hlavných nástrojoch na vlastné spustenie vLLM a SGLang a firma pridala aj doplnok DSpark na zrýchlenie odpovedí pomocou [[špekulatívneho dekódovania|speculative-decoding]]. Na plný beh na vlastnom hardvéri však stále potrebuje silný server s ôsmimi čipmi Nvidia H200 alebo B200, prípadne štyrmi čipmi GB300. Keďže špičke uzavretých modelov dominujú americké firmy OpenAI, Anthropic a Google, tento čínsky otvorený model bez obmedzení na komerčné použitie je silnou alternatívou pre firmy, ktoré chcú držať dáta u seba."
+          ],
+          "whyItMatters": "Firmy dostávajú bezplatný a komerčne použiteľný model s veľkým kontextom a výrazne nižšou chybovosťou, ktorý si môžu spustiť na vlastných serveroch bez posielania citlivých údajov do cudzieho cloudu.",
+          "terms": [
+            {
+              "key": "open-weights",
+              "term": "Otvorené váhy (open weights)",
+              "explain": "Model, ktorého naučené čísla si môže ktokoľvek stiahnuť a spustiť na vlastnom serveri bez posielania dát do cudzieho cloudu."
+            },
+            {
+              "key": "mit-license",
+              "term": "Licencia MIT",
+              "explain": "Jedna z najvoľnejších otvorených licencií na svete. Umožňuje model zadarmo používať, upravovať aj predávať vo vlastných komerčných produktoch bez prísnych podmienok."
+            },
+            {
+              "key": "context-window",
+              "term": "Kontextové okno",
+              "explain": "Množstvo textu, obrázkov alebo videa, ktoré si model dokáže naraz zapamätať v jednej konverzácii. Jeden milión tokenov zodpovedá približne niekoľkým celým knihám."
+            },
+            {
+              "key": "params",
+              "term": "Parametre",
+              "explain": "Čísla vo vnútri modelu, ktoré sa naučil počas tréningu. Určujú jeho kapacitu a to, aký silný hardvér potrebuje na beh."
+            },
+            {
+              "key": "moe",
+              "term": "Architektúra MoE (zmes expertov)",
+              "explain": "Model je rozdelený na menšie špecializované časti a pri každom slove zapne iba zlomok z nich. Výsledkom je kvalita veľkého modelu pri rýchlosti a cene menšieho."
+            },
+            {
+              "key": "hallucination",
+              "term": "Halucinácie AI",
+              "explain": "Situácie, keď si jazykový model sebavedomo vymyslí nepravdivý údaj, citát alebo udalosť, hoci ich nemá podložené faktami."
+            },
+            {
+              "key": "speculative-decoding",
+              "term": "Špekulatívne dekódovanie",
+              "explain": "Trik na zrýchlenie odpovedí: malý rýchly pomocník navrhne niekoľko slov dopredu a veľký model ich naraz skontroluje, čím ušetrí čas bez straty kvality."
+            }
+          ],
+          "links": [
+            {
+              "label": "Modelová karta Ling-3.3-flash na Hugging Face",
+              "href": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+            },
+            {
+              "label": "Oznámenie AntLingAGI na X",
+              "href": "https://x.com/AntLingAGI/status/2136550636460405044"
+            }
+          ]
+        },
+        {
+          "id": "xai-grok-4-8-looped",
+          "title": "Elon Musk zmenil plán pre Grok 4.8: preskočí klasický návrh a nasadí novú opakovaciu architektúru",
+          "dateText": "vo štvrtok 24. decembra neskoro večer",
+          "tags": [
+            {
+              "kind": "bench",
+              "label": "Nová architektúra"
+            }
+          ],
+          "keyFact": {
+            "value": "1,8 bilióna",
+            "label": "parametrov v novom modeli Grok 4.8 (3,6-biliónový sa už trénuje)"
+          },
+          "body": [
+            "Šéf spoločnosti xAI Elon Musk vo štvrtok 24. decembra neskoro večer potvrdil zmenu v pláne vydávania nových modelov Grok. Oproti harmonogramu z 18. decembra firma preskakuje pôvodne chystaný 1,7-biliónový klasický model a pre pripravovaný Grok 4.8 rovno nasadí 1,8-biliónový model s takzvanou [[opakovacou architektúrou|looped-model]].",
+            "Podľa Muska totiž nový návrh v testoch výrazne prekonal pôvodnú verziu, hoci má len o niečo viac parametrov. Grok 4.8 sa momentálne nachádza v záverečnej fáze dolaďovania pomocou [[posilňovaného učenia|rl]] a minimálne testovacia beta verzia má vyjsť krátko po Vianociach.",
+            "Súčasne už v dátových centrách xAI prebieha tréning ešte väčšieho 3,6-biliónového modelu rovnakého typu na podstatne väčšom objeme unikátnych dát, pričom jeho dokončenie Musk odhaduje približne o dvadsať dní."
+          ],
+          "whyItMatters": "Potvrdzuje sa, že veľké laboratóriá už nespoliehajú len na hrubé zväčšovanie modelov, ale menia ich vnútornú stavbu tak, aby dokázali hlbšie premýšľať bez extrémneho nárastu pamäte.",
+          "terms": [
+            {
+              "key": "looped-model",
+              "term": "Opakovacia architektúra (looped model)",
+              "explain": "Spôsob návrhu neurónovej siete, pri ktorom model preženie informáciu cez rovnaké vnútorné vrstvy viackrát po sebe. Získa tak hlbšie uvažovanie bez toho, aby musel mať dvojnásobný počet parametrov."
+            },
+            {
+              "key": "rl",
+              "term": "Posilňované učenie (RL)",
+              "explain": "Záverečná fáza tréningu, pri ktorej model rieši zložité úlohy a dostáva odmenu za správny výsledok. Učí sa tým postupne uvažovať a vyhýbať sa chybám."
+            }
+          ],
+          "links": [
+            {
+              "label": "Príspevok Elona Muska na X",
+              "href": "https://x.com/elonmusk/status/2136222634945790377"
+            }
+          ]
+        },
+        {
+          "id": "moonshot-kimi-k3-2-flash-openrouter",
+          "title": "Lacný čínsky model Kimi K3.2 Flash s miliónovým kontextom je po novom verejne dostupný cez OpenRouter",
+          "dateText": "v piatok 25. decembra",
+          "tags": [
+            {
+              "kind": "money",
+              "label": "Nízka cena"
+            }
+          ],
+          "keyFact": {
+            "value": "0,30 / 1,20 $",
+            "label": "cena za milión vstupných a výstupných tokenov na OpenRouteri"
+          },
+          "body": [
+            "Rýchly model Kimi K3.2 Flash od čínskej firmy Moonshot AI, ktorý bol predstavený v utorok 22. decembra, sa v piatok 25. decembra otvoril vývojárom po celom svete cez službu [[OpenRouter|openrouter]]. Zvláda kontextové okno dlhé jeden milión tokenov, priamo rozumie obrázkom aj videu a má trvalo zapnuté [[uvažovanie|reasoning]], pri ktorom si používateľ nastaví hĺbku premýšľania.",
+            "Cez rozhranie [[API|api]] stojí jeden milión vstupných tokenov iba 30 centov a jeden milión výstupných tokenov 1,20 dolára. Pre vývojárov mimo Číny je to zatiaľ najjednoduchšia cesta, ako si tento čínsky model vyskúšať v praxi ešte pred širším otvorením priameho rozhrania od Moonshot AI."
+          ],
+          "whyItMatters": "Uvažujúce modely s obrovským kontextom a podporou videa rýchlo zlacňujú, takže si ich môžu dovoliť aj menšie aplikácie na každodennú analýzu dlhých podkladov.",
+          "terms": [
+            {
+              "key": "openrouter",
+              "term": "OpenRouter",
+              "explain": "Jednotný internetový sprostredkovateľ, cez ktorého môžu vývojári jedným kľúčom a účtom pristupovať k stovkám AI modelov od rôznych firiem."
+            },
+            {
+              "key": "api",
+              "term": "Rozhranie API",
+              "explain": "Technický mostík, cez ktorý aplikácie a programy posielajú požiadavky priamo AI modelu a dostávajú odpovede bez toho, aby človek písal do bežného chatu."
+            }
+          ],
+          "links": [
+            {
+              "label": "Kimi K3.2 Flash na OpenRouteri",
+              "href": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+            },
+            {
+              "label": "Oznámenie OpenRouteru na X",
+              "href": "https://x.com/OpenRouter/status/2136474367517507698"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Obrázky, video a 3D",
+      "icon": "film",
+      "items": [
+        {
+          "id": "tencent-hy-3d-3-6-openrouter",
+          "title": "Nástroj Tencent HY 3D 3.6 na tvorbu 3D objektov s 4K textúrami sa otvoril cez OpenRouter za 1,40 dolára",
+          "dateText": "v piatok 25. decembra",
+          "tags": [
+            {
+              "kind": "video",
+              "label": "3D grafika"
+            }
+          ],
+          "keyFact": {
+            "value": "1,40 dolára",
+            "label": "za vygenerovanie jedného detailného 3D objektu s 4K textúrami"
+          },
+          "body": [
+            "Model HY 3D 3.6 od čínskej spoločnosti Tencent, ktorý premieňa textový popis alebo obyčajnú fotku na hotový trojrozmerný objekt, je od piatka 25. decembra dostupný priamo cez jednotné rozhranie OpenRouter. Za 1,40 dolára vytvorí štandardný 3D súbor vo formáte [[GLB|glb]] s predvolenou detailnosťou dva milióny plôšok a povrchovou kresbou v ostrom rozlíšení 4K.",
+            "Hoci Tencent tento model predstavil už v pondelok 21. decembra, západní vývojári doteraz narážali na zložité zakladanie čínskych cloudových účtov alebo potrebu vlastného výkonného servera. Teraz si ho vedia zapojiť do herných nástrojov, e-shopov či vizualizácií jedným volaním rozhrania."
+          ],
+          "whyItMatters": "Tvorba detailných 3D modelov, ktorá dizajnérom bežne zaberie hodiny, sa stáva dostupnou službou na pár klikov pre akúkoľvek západnú aplikáciu.",
+          "terms": [
+            {
+              "key": "glb",
+              "term": "Formát GLB",
+              "explain": "Štandardný súborový formát pre 3D objekty, ktorý v jednom balíku ukladá tvar modelu aj jeho farby a povrchové textúry. Používajú ho weby, hry aj aplikácie pre rozšírenú realitu."
+            }
+          ],
+          "links": [
+            {
+              "label": "Tencent HY 3D 3.6 na OpenRouteri",
+              "href": "https://openrouter.ai/tencent/hy-3d-3.6"
+            },
+            {
+              "label": "Oznámenie Tencent Hunyuan na X",
+              "href": "https://x.com/TencentHunyuan/status/2136397303116337280"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "AI agenti a nástroje",
+      "icon": "bot",
+      "items": [
+        {
+          "id": "inferact-agent-v-amd-kernels",
+          "title": "Agent od firmy Inferact dokázal zrýchliť AI čipy AMD podobne dobre ako špecializovaný systém od OpenAI",
+          "dateText": "v piatok 25. decembra",
+          "tags": [
+            {
+              "kind": "agent",
+              "label": "AI agent"
+            }
+          ],
+          "keyFact": {
+            "value": "AMD MI355X",
+            "label": "čip, na ktorom Agent V v testoch dorovnal až prekonal GPT-Ada"
+          },
+          "body": [
+            "Len štyri dni po tom, čo OpenAI spolu s analytikmi SemiAnalysis ukázalo, ako ich špecializovaný agent GPT-Ada automaticky zrýchľuje čipy AMD MI355X, prišla s vlastnou odpoveďou menšia firma Inferact. V piatok 25. decembra zverejnila výsledky svojho systému Agent V, ktorý nasadila priamo na otvorený motor vLLM.",
+            "Agent V samostatne prepísal nízkoúrovňové [[výpočtové jadrá|gpu-kernel]] v programovacom nástroji FlyDSL a zladil celý reťazec výpočtu. Podľa predbežných meraní projektu vLLM pri plnej presnosti výpočtu dorovnáva výkon riešenia od OpenAI a v časti záťaže ho dokonca prekonáva, hoci tieto čísla ešte čakajú na nezávislé potvrdenie.",
+            "Pre trh s AI hardvérom ide o dôležitý signál. Doteraz bola hlavnou výhodou Nvidie jej dlhoročná softvérová knižnica CUDA, zatiaľ čo písanie rovnako rýchleho kódu pre konkurenčné čipy AMD stálo obrovské množstvo ručnej práce špecialistov."
+          ],
+          "whyItMatters": "Ak dokážu špecializovaní AI agenti aj mimo najväčších laboratórií automaticky ladiť softvér pre čipy AMD, môže sa výrazne oslabiť doterajší softvérový monopol Nvidie.",
+          "terms": [
+            {
+              "key": "gpu-kernel",
+              "term": "Výpočtové jadro (GPU kernel)",
+              "explain": "Veľmi nízkoúrovňový kus programu, ktorý presne riadi, ako grafický čip násobí a presúva čísla. Malé zlepšenie v tomto kóde dokáže zrýchliť celý AI model o desiatky percent."
+            }
+          ],
+          "links": [
+            {
+              "label": "Oznámenie projektu vLLM na X",
+              "href": "https://x.com/vllm_project/status/2136375615737786449"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Krátky tech prehľad",
+      "icon": "chip",
+      "items": [
+        {
+          "id": "vllm-v0-36-0-release",
+          "title": "Kľúčový open-source motor vLLM dostal veľkú vianočnú verziu pre čipy Nvidia, AMD aj Intel",
+          "dateText": "v piatok 25. decembra",
+          "tags": [
+            {
+              "kind": "open",
+              "label": "Open source"
+            }
+          ],
+          "keyFact": {
+            "value": "1 055 zmien",
+            "label": "od 427 prispievateľov v novom vydaní vLLM 0.36.0"
+          },
+          "body": [
+            "Projekt [[vLLM|vllm]], ktorý patrí medzi najrozšírenejšie bezplatné nástroje na prevádzkovanie AI modelov na firemných serveroch, vydal v piatok 25. decembra veľkú aktualizáciu s označením 0.36.0. Obsahuje 1 055 úprav od 427 vývojárov, z toho 107 úplne nových prispievateľov.",
+            "Aktualizácia zjednocuje podporu pre decembrovú vlnu otvorených modelov vrátane Qwen4 MoE na grafických kartách Nvidia, AMD aj Intel, a pridáva podporu pre novinky ako Amazon-FMR Ergo, Molmo3 či hlasový model Cohere Transcribe 2.0.",
+            "Pod kapotou prináša úspornejšiu osembitovú prácu s krátkodobou pamäťou modelu (takzvanou [[KV cache|kv-cache]]) na čipoch Nvidia Hopper cez knižnicu FlashAttention 4, nový výpočtový motor CAKE aj samostatnú podporu zrýchľovania DSpark. Pre firmy to znamená vyššiu rýchlosť a viac obslúžených používateľov na rovnakom hardvéri."
+          ],
+          "whyItMatters": "Čím lepšie funguje spoločný otvorený softvér na čipoch všetkých troch hlavných výrobcov, tým ľahšie môžu firmy utekať od drahých uzavretých riešení a kombinovať rôzny hardvér.",
+          "terms": [
+            {
+              "key": "vllm",
+              "term": "vLLM",
+              "explain": "Populárny bezplatný program, ktorý na serveroch spúšťa jazykové modely tak, aby dokázali rýchlo a úsporne odpovedať tisícom používateľov naraz."
+            },
+            {
+              "key": "kv-cache",
+              "term": "Krátkodobá pamäť modelu (KV cache)",
+              "explain": "Dočasné úložisko v pamäti grafickej karty, kam si AI ukladá doterajší priebeh rozhovoru, aby ho nemusela pri každom novom slove počítať odznova. Jej zmenšenie šetrí drahú pamäť čipu."
+            }
+          ],
+          "links": [
+            {
+              "label": "Poznámky k vydaniu vLLM 0.36.0 na GitHube",
+              "href": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+            },
+            {
+              "label": "Zhrnutie projektu vLLM na X",
+              "href": "https://x.com/vllm_project/status/2136428406824976432"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "finance": {
+    "asOfText": "Kryptomeny zo soboty 26. decembra okolo 6:15 SEČ (Kraken, alternative.me); americké burzy sú v piatok na sviatok aj cez víkend zatvorené, ceny akcií sú zo skrátenej štvrtkovej seansy 24. decembra (Yahoo Finance).",
+    "summary": "Americké akciové burzy boli v piatok na Prvý sviatok vianočný zatvorené a cez víkend sa neobchoduje, takže platia štvrtkové záverečné ceny (Nasdaq pridal 0,63 percenta na 25 187 bodov a S&P 500 stúpol o 0,71 percenta na 7 431 bodov). Kryptomeny obchodujú nepretržite: Bitcoin v piatok krátko prerazil hranicu 51 300 dolárov vďaka nútenému zatváraniu stávok na pokles, no do sobotného rána oslabil o 1,5 percenta k 48 928 dolárom a nálada ostáva v extrémnom strachu.",
+    "btc": {
+      "priceUsd": 48928,
+      "priceEur": 45757,
+      "changePct": -1.48,
+      "changePctEur": -1.45,
+      "low24h": 48709,
+      "high24h": 51340,
+      "mood": "bearish",
+      "moodLabel": "Krátky výlet nad 51 000 dolárov, no návrat pod 49 000 a stále extrémny strach",
+      "comment": "Bitcoin sa v sobotu ráno obchoduje okolo 48 928 dolárov, teda približne 45 757 eur. Za posledných 24 hodín stratil 1,5 percenta, no za posledných sedem dní ostáva v zisku 4,0 percenta. V piatok počas riedkeho vianočného obchodovania pritom krátko vyskočil až na 51 340 dolárov — pomohli mu štvrtkové prílevy 281,7 milióna dolárov do bitcoinových fondov [[ETF|etf]] aj takzvaný [[short squeeze|short-squeeze]], ktorý zlikvidoval stávky na pokles za zhruba 342 miliónov dolárov. Podobne vychladli aj ostatné veľké kryptomeny: Ethereum stojí okolo 1 558 dolárov (mínus 1,0 percenta za 24 hodín) a Solana približne 59,72 dolára (mínus 3,2 percenta). [[Index strachu a chamtivosti|fear-greed]] sa nepohol z 15 bodov zo 100, takže trh ostáva v extrémnom strachu a zatiaľ nepotvrdzuje návrat k [[býčiemu|bullish]] trendu.",
+      "links": [
+        {
+          "label": "Kraken: Bitcoin",
+          "href": "https://www.kraken.com/prices/bitcoin"
+        },
+        {
+          "label": "Index strachu a chamtivosti",
+          "href": "https://alternative.me/crypto/fear-and-greed-index/"
+        },
+        {
+          "label": "The Crypto Times: vianočný výkyv BTC",
+          "href": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/"
+        }
+      ]
+    },
+    "stocks": [
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "close": 157.05,
+        "changePct": 2.71,
+        "comment": "Nadviazal na stredajší odraz a v skrátenej štvrtkovej seanse viedol rast medzi veľkými AI titulmi."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "close": 466.63,
+        "changePct": 1.4,
+        "comment": "Silný záver pred sviatkami, investori oceňujú stabilný dopyt po cloude Azure."
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "close": 292.91,
+        "changePct": 1.21,
+        "comment": "Vrátil sa k rastu nad hranicu 290 dolárov."
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "close": 345.67,
+        "changePct": 0.95,
+        "comment": "Pokojný predvianočný posun nahor tesne pod percento."
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "close": 736.89,
+        "changePct": 0.91,
+        "comment": "Po stredajšej prestávke znova posilnila a za týždeň pridala vyše 12 percent."
+      },
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "close": 141.83,
+        "changePct": 0.72,
+        "comment": "Mierne pridala po správach o SpaceX, hoci rast brzdila nervozita okolo sprísnenia vývozu čipov do Číny."
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "close": 274.21,
+        "changePct": 0.36,
+        "comment": "Jemný rast v pokojnom predvianočnom obchodovaní."
+      },
+      {
+        "ticker": "PLTR",
+        "name": "Palantir",
+        "close": 208.16,
+        "changePct": 0.16,
+        "comment": "Prakticky na mieste, udržal sa nad hranicou 208 dolárov."
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "close": 393.52,
+        "changePct": -0.13,
+        "comment": "Takmer bez zmeny, tesne pod štyristo dolármi."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "close": 398.38,
+        "changePct": -0.32,
+        "comment": "Mierny výber ziskov po stredajšom raste, ostáva pri štyristo dolároch."
+      },
+      {
+        "ticker": "TSM",
+        "name": "TSMC",
+        "close": 348.11,
+        "changePct": -0.5,
+        "comment": "Ľahký pokles pred sviatkami v rámci opatrnosti okolo exportných pravidiel."
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "close": 481.1,
+        "changePct": -1.34,
+        "comment": "Časť stredajšieho rastu odovzdala, za posledný týždeň však stále drží zisk vyše 15 percent."
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron",
+        "close": 760.19,
+        "changePct": -1.41,
+        "comment": "Pamäťové čipy druhý deň po sebe mierne oslabili."
+      }
+    ],
+    "stocksLinks": [
+      {
+        "label": "AP News: štvrtkový záver Wall Street",
+        "href": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023"
+      },
+      {
+        "label": "Yahoo Finance: Nasdaq",
+        "href": "https://finance.yahoo.com/quote/%5EIXIC/"
+      },
+      {
+        "label": "Yahoo Finance: S&P 500",
+        "href": "https://finance.yahoo.com/quote/%5EGSPC/"
+      }
+    ],
+    "gem": {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "close": 292.91,
+      "changePct": 1.21,
+      "why": "Kým výrobcovia grafických čipov ako Nvidia či AMD sú citliví na nové americké vývozné pravidlá smerom do Číny, materská firma Googlu stojí na širších nohách. Vyvíja vlastné AI čipy TPU, prevádzkuje rastúci cloud a integruje svoje modely priamo do vyhľadávania, YouTube aj Androidu, pričom štvrtkový záver nad 292 dolármi potvrdil stabilný záujem investorov.",
+      "risks": "Riziká: prebiehajúce protikartelové spory v USA aj Európe, vysoké [[kapitálové výdavky|capex]] na dátové centrá a tlak nových AI nástrojov na klasické vyhľadávanie.",
+      "links": [
+        {
+          "label": "Yahoo Finance: GOOGL",
+          "href": "https://finance.yahoo.com/quote/GOOGL/"
+        }
+      ],
+      "disclaimer": "Toto nie je investičná rada."
+    },
+    "terms": [
+      {
+        "key": "etf",
+        "term": "Fond ETF",
+        "explain": "Burzový fond, ktorý sa kupuje rovnako jednoducho ako bežná akcia, ale sleduje cenu iného aktíva — v tomto prípade Bitcoinu — bez nutnosti spravovať vlastnú kryptopeňaženku."
+      },
+      {
+        "key": "short-squeeze",
+        "term": "Short squeeze (nútené vykupovanie)",
+        "explain": "Reťazová reakcia na trhu: keď cena prudko stúpne, obchodníci, ktorí stavili na jej pokles, musia rýchlo nakupovať späť, aby zastavili stratu — a tým cenu vytlačia ešte vyššie."
+      },
+      {
+        "key": "fear-greed",
+        "term": "Index strachu a chamtivosti",
+        "explain": "Číslo od 0 do 100, ktoré meria náladu na kryptotrhu. Pod 25 znamená extrémny strach, nad 75 extrémnu chamtivosť."
+      },
+      {
+        "key": "bullish",
+        "term": "Býčí (bullish) trend",
+        "explain": "Obdobie, keď ceny dlhodobejšie rastú a investori veria v ďalšie posilňovanie trhu. Opakom je medvedí (bearish) trend."
+      },
+      {
+        "key": "capex",
+        "term": "Kapitálové výdavky (CapEx)",
+        "explain": "Peniaze, ktoré firma investuje do dlhodobého majetku, ako sú dátové centrá, servery a čipy, s cieľom zarábať na nich v budúcich rokoch."
+      }
+    ]
+  }
+}
